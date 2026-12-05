@@ -1,0 +1,60 @@
+{
+  "format": "criticaltable-sheet",
+  "name": "Homúnculo Arcano de Guerra",
+  "system": "Tormenta 20",
+  "sections": [
+    {
+      "title": "Status e Defesas",
+      "entries": [
+        { "label": "PV", "value": 336, "max": 336 },
+        { "label": "PM", "value": 9999999, "max": 9999999 },
+        { "label": "Defesa", "value": 46 },
+        { "label": "RD", "value": 0 },
+        { "label": "Iniciativa", "roll": "+17", "kind": "initiative" }
+      ]
+    },
+    {
+      "title": "Atributos",
+      "entries": [
+        { "label": "Força", "roll": "+5" },
+        { "label": "Destreza", "roll": "+5" },
+        { "label": "Constituição", "roll": "+8" },
+        { "label": "Inteligência", "roll": "+10" },
+        { "label": "Sabedoria", "roll": "+1" },
+        { "label": "Carisma", "roll": "-2" }
+      ]
+    },
+    {
+      "title": "Testes de Perícia",
+      "entries": [
+        { "label": "Força (T)", "roll": "+25" },
+        { "label": "Força (N)", "roll": "+17" },
+        { "label": "Des (T)", "roll": "+25" },
+        { "label": "Des (N)", "roll": "+17" },
+        { "label": "Con (T)", "roll": "+28" },
+        { "label": "Con (N)", "roll": "+19" },
+        { "label": "Int (T)", "roll": "+30" },
+        { "label": "Int (N)", "roll": "+22" },
+        { "label": "Sab (T)", "roll": "+21" },
+        { "label": "Sab (N)", "roll": "+13" },
+        { "label": "Car (T)", "roll": "+18" },
+        { "label": "Car (N)", "roll": "+10" }
+      ]
+    },
+    {
+      "title": "Ataques",
+      "entries": [
+        { "label": "Porrada", "kind": "attack", "roll": "+23", "damage": "1d6+11", "threat": "18", "times": "x3" },
+		{ "label": "Manobra (ofensiva)", "kind": "attack", "roll": "+20", "damage": "0", "times": "x1" }
+      ]
+    },
+    {
+      "title": "Magias",
+      "entries": [
+        { "label": "CD de Magias", "value": 32 },
+        { "label": "Magia / Poder 1", "roll": "+0", "damage": "0d0" }
+      ]
+    }
+  ],
+  "notes": "Perícias Treinadas: ... | Raça, Classe, Nível, Origem, Divindade, Poderes e Equipamentos."
+}
