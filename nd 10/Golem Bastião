@@ -1,0 +1,437 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-NZcQ1rkwMa-eHU-DIkY",
+        "name": "Golem Bastião",
+        "avatar": "https://s3.amazonaws.com/files.d20.io/images/306871883/AoNXRLs7a1swht6qlm5HZQ/max.png?1664470778",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "{\"imgsrc\":\"https://s3.amazonaws.com/files.d20.io/images/306871883/AoNXRLs7a1swht6qlm5HZQ/max.png?1664470778\",\"width\":70,\"height\":70}",
+        "tags": "[]",
+        "controlledby": "",
+        "inplayerjournals": "",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-NZcQCCMXI2tu5wFhehm"
+            },
+            {
+                "name": "for_mod",
+                "current": 6,
+                "max": "",
+                "id": "-NZcQCCV4fjtq2wasScM"
+            },
+            {
+                "name": "des_mod",
+                "current": -3,
+                "max": "",
+                "id": "-NZcQCCYFxrxjD0Fs7D3"
+            },
+            {
+                "name": "con_mod",
+                "current": 10,
+                "max": "",
+                "id": "-NZcQCCa8C7OMgBzkGf5"
+            },
+            {
+                "name": "int_mod",
+                "current": 4,
+                "max": "",
+                "id": "-NZcQCCc1RSFBp3qUdFf"
+            },
+            {
+                "name": "sab_mod",
+                "current": -1,
+                "max": "",
+                "id": "-NZcQCCeXf4zJIsPeQyy"
+            },
+            {
+                "name": "car_mod",
+                "current": -3,
+                "max": "",
+                "id": "-NZcQCCfDK4RneANllSj"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 6,
+                "max": "",
+                "id": "-NZcQCCgVxgAjSWNMDOY"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 5,
+                "max": "",
+                "id": "-NZcQCCidv9WJPVcENn5"
+            },
+            {
+                "name": "defesatotal",
+                "current": 46,
+                "max": "",
+                "id": "-NZcQCCjI01I14vG3BV4"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-NZcQCCm-eiBGEsjn_xV"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-NZcQCCn72e_RXzg55OV"
+            },
+            {
+                "name": "charnivel",
+                "current": "35",
+                "max": "",
+                "id": "-NZcQGlzp4yIV1pHW-ZX"
+            },
+            {
+                "name": "vidatotal",
+                "current": "700",
+                "max": "",
+                "id": "-NZcQIosMq0v78cajNRX"
+            },
+            {
+                "name": "vida",
+                "current": "700",
+                "max": 700,
+                "id": "-NZcQIqVkTEURKL9v5_P"
+            },
+            {
+                "name": "manatotal",
+                "current": "105",
+                "max": "",
+                "id": "-NZcQQwa6wNX5W32j-hS"
+            },
+            {
+                "name": "mana",
+                "current": "102",
+                "max": 105,
+                "id": "-NZcQQyIZabNUi7GIJ8-"
+            },
+            {
+                "name": "for",
+                "current": "22",
+                "max": "",
+                "id": "-NZcQT5zzMmNLjJwHRSi"
+            },
+            {
+                "name": "des",
+                "current": "4",
+                "max": "",
+                "id": "-NZcQV4kCPrMK_dPS9eP"
+            },
+            {
+                "name": "con",
+                "current": "30",
+                "max": "",
+                "id": "-NZcQWN79jwM1yPHpuXD"
+            },
+            {
+                "name": "int",
+                "current": "18",
+                "max": "",
+                "id": "-NZcQXqm_PQO_DGqtVPj"
+            },
+            {
+                "name": "sab",
+                "current": "8",
+                "max": "",
+                "id": "-NZcQZ3uwz14mGt_t0SV"
+            },
+            {
+                "name": "car",
+                "current": "4",
+                "max": "",
+                "id": "-NZcQ_-KSkq6H_isYwew"
+            },
+            {
+                "name": "percepcao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcQcnlaWUlAc_sUVvQ"
+            },
+            {
+                "name": "percepcaooutros",
+                "current": "7",
+                "max": "",
+                "id": "-NZcQf5FCsKazr9ALfBH"
+            },
+            {
+                "name": "proficiencias",
+                "current": "Deslocamento 9m\nSentido Sísmico 9m\n\nAprimoramentos máximo 10PMs",
+                "max": "",
+                "id": "-NZcQkDOodqV3J2N7a30"
+            },
+            {
+                "name": "defesadestreza",
+                "current": "0",
+                "max": "",
+                "id": "-NZcQtgfNXlo6jN-iFCS"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "10",
+                "max": "",
+                "id": "-NZcQvCu4w9T8zzq59t6"
+            },
+            {
+                "name": "armadurapenalidade1",
+                "current": "5",
+                "max": "",
+                "id": "-NZcQvhtx65qNtt1fEgH"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "26",
+                "max": "",
+                "id": "-NZcQyVMJCRYsORUrE6n"
+            },
+            {
+                "name": "oficio_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcRAZsk7yb5g6V1sQF"
+            },
+            {
+                "name": "oficionome",
+                "current": "Engenhoqueiro",
+                "max": "",
+                "id": "-NZcRCKueZo0NW6NRHDe"
+            },
+            {
+                "name": "oficiooutros",
+                "current": "4",
+                "max": "",
+                "id": "-NZcRE1UN07zjsG1QR_l"
+            },
+            {
+                "name": "repeating_abilities_-NZcRIOAh0uB81iidsTX_nameability",
+                "current": "Arupuca de Crítico",
+                "max": "",
+                "id": "-NZcRKYRelgfnw03xqgp"
+            },
+            {
+                "name": "repeating_abilities_-NZcRIOAh0uB81iidsTX_abilitydescription",
+                "current": "Ao tomar dano crítico, o Golem Bastião gasta uma reação para lançar 9 setas infalíveis 1d4+4 de dano cada.",
+                "max": "",
+                "id": "-NZcRcbfWEXtOI2Q1XzU"
+            },
+            {
+                "name": "repeating_abilities_-NZcRd3p9w08OMNhDUgA_nameability",
+                "current": "Simulacro de Mago",
+                "max": "",
+                "id": "-NZcRg6_Ru579V-gYcEp"
+            },
+            {
+                "name": "repeating_abilities_-NZcRd3p9w08OMNhDUgA_abilitydescription",
+                "current": "O Golem Bastião pode ativar engenhocas usando os aprimoramentos de magia:\n\n* Magia Acelerada (CD +4)\n* Magia Ampliada (CD +2)",
+                "max": "",
+                "id": "-NZcSA3OPR5XwgREyDuS"
+            },
+            {
+                "name": "repeating_abilities_-NZcSC5UQVvuyqCWj-5E_nameability",
+                "current": "Provocação Petulante - 2 PMs -",
+                "max": "",
+                "id": "-NZcSJ8y-EDryVK0Mpf_"
+            },
+            {
+                "name": "repeating_abilities_-NZcSC5UQVvuyqCWj-5E_abilitydescription",
+                "current": "Postura de Combate: Provocação Petulante. Enquanto esta postura estiver ativa, todos os inimigos\nque iniciarem seus turnos em alcance curto devem fazer um teste de Vontade (CD [[24]]). Se falharem, qualquer ação hostil que realizarem deve ter você como alvo (mas suas outras ações não têm esta restrição). Ações hostis incluem ataques e outras ações que causem dano e/ou condições negativas. Mental.",
+                "max": "",
+                "id": "-NZcSY-XaqkfFDSIH8s-"
+            },
+            {
+                "name": "repeating_powers_-NZcSirtMerZBkWc-JTs_namepower",
+                "current": "Foco em Ofício Engenhoqueiro 1PM",
+                "max": "",
+                "id": "-NZcSmMeVtiKBShvbxK3"
+            },
+            {
+                "name": "repeating_powers_-NZcSnzR5K19EzXEn2WQ_namepower",
+                "current": "Piloto Remoto",
+                "max": "",
+                "id": "-NZcSrqXcKYS_escdwal"
+            },
+            {
+                "name": "repeating_powers_-NZcSnzR5K19EzXEn2WQ_powerdescription",
+                "current": "Toda vez que faz um teste de vontade, o Golem Bastião deve rolar 2 dados e pegar o melhor resultado",
+                "max": "",
+                "id": "-NZcT-1H1IDKTOa6rSQ8"
+            },
+            {
+                "name": "fortitude_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcTCMQsDthzplg1r4o"
+            },
+            {
+                "name": "reflexosoutros",
+                "current": "-7",
+                "max": "",
+                "id": "-NZcTHUdKJicqJL7jAZz"
+            },
+            {
+                "name": "repeating_attacks_-NZcTNUJO9XKydZrLym4_nomeataque",
+                "current": "Espada Longa (Grande)",
+                "max": "",
+                "id": "-NZcTRhCkKuYsAsGhPpW"
+            },
+            {
+                "name": "repeating_attacks_-NZcTNUJO9XKydZrLym4_danoataque",
+                "current": "d10",
+                "max": "",
+                "id": "-NZcTTd-jXK6KvhglyBp"
+            },
+            {
+                "name": "repeating_attacks_-NZcTNUJO9XKydZrLym4_danocriticoataque",
+                "current": "d10 + d10",
+                "max": "",
+                "id": "-NZcTTfAvRHQ0Pmi8Ijq"
+            },
+            {
+                "name": "repeating_attacks_-NZcTNUJO9XKydZrLym4_margemcriticoataque",
+                "current": "18",
+                "max": "",
+                "id": "-NZcTUbt-yzAnTllBjlq"
+            },
+            {
+                "name": "repeating_attacks_-NZcTNUJO9XKydZrLym4_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-NZcTV0SRkpKwjoKAVOi"
+            },
+            {
+                "name": "repeating_attacks_-NZcTVXNVBXF2SLTHVwC_nomeataque",
+                "current": "Espada Longa (Grande) + Investida Destruidora",
+                "max": "",
+                "id": "-NZcT_SUKebGZu-9su3X"
+            },
+            {
+                "name": "repeating_attacks_-NZcTVXNVBXF2SLTHVwC_bonusataque",
+                "current": "4",
+                "max": "",
+                "id": "-NZcT_fKP-Uwo8Qo32kj"
+            },
+            {
+                "name": "repeating_attacks_-NZcTVXNVBXF2SLTHVwC_danoataque",
+                "current": "d10",
+                "max": "",
+                "id": "-NZcTactv1CQ-5ErhNGj"
+            },
+            {
+                "name": "repeating_attacks_-NZcTVXNVBXF2SLTHVwC_danocriticoataque",
+                "current": "d10 + d10",
+                "max": "",
+                "id": "-NZcTaehoWx5XbOqjcfJ"
+            },
+            {
+                "name": "repeating_attacks_-NZcTVXNVBXF2SLTHVwC_margemcriticoataque",
+                "current": "18",
+                "max": "",
+                "id": "-NZcTbLICLnVl_ZrqgDC"
+            },
+            {
+                "name": "repeating_attacks_-NZcTVXNVBXF2SLTHVwC_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-NZcTbpejgC4opzpGiT2"
+            },
+            {
+                "name": "repeating_attacks_-NZcTVXNVBXF2SLTHVwC_ataquedescricao",
+                "current": "+2PM: Causa + [[2d8]] de dano",
+                "max": "",
+                "id": "-NZcTdVqBDQEuCv3Smka"
+            },
+            {
+                "name": "repeating_spells1_-NZcU-CCCIoTsOsmap1I_namespell",
+                "current": "Luz - CD min 21",
+                "max": "",
+                "id": "-NZcU4QIsRWNlQnU0mcc"
+            },
+            {
+                "name": "repeating_spells2_-NZcU85otgA9AvN8YWL5_namespell",
+                "current": "Dissipar Magia - CD min 23",
+                "max": "",
+                "id": "-NZcUFHAFkqPOSG7kGFK"
+            },
+            {
+                "name": "repeating_spells2_-NZcUFPmUbNSuA9JzSSM_namespell",
+                "current": "Velocidade - CD min 23",
+                "max": "",
+                "id": "-NZcUJOLxiMBiXZmxB_R"
+            },
+            {
+                "name": "repeating_spells2_-NZcUJWHdSvdVMrj-pYZ_namespell",
+                "current": "Selo de Mana - CD min 23",
+                "max": "",
+                "id": "-NZcUOVuM0ECILugIQFs"
+            },
+            {
+                "name": "repeating_spells2_-NZcUOdFPFOwVYVAHz2A_namespell",
+                "current": "Silêncio - CD Min 23",
+                "max": "",
+                "id": "-NZcURi0VNsLTc5_yrsm"
+            },
+            {
+                "name": "tlevel",
+                "current": "ND 10",
+                "max": "",
+                "id": "-NdH8MOc5Nj0slUEF6ql"
+            },
+            {
+                "name": "charnotes",
+                "current": "Postura de Combate: Provocação Petulante. Enquanto esta postura estiver ativa, todos os inimigos\nque iniciarem seus turnos em alcance curto devem fazer um teste de Vontade (CD [[24]]). Se falharem, qualquer ação hostil que realizarem deve ter você como alvo (mas suas outras ações não têm esta restrição). Ações hostis incluem ataques e outras ações que causem dano e/ou condições negativas. Mental.",
+                "max": "",
+                "id": "-NePDSrA-iGIRZtEPgiM"
+            },
+            {
+                "name": "repeating_spells2_-NZcUOdFPFOwVYVAHz2A_spelldescription",
+                "current": "Execução: padrão; Alcance: médio;\nÁrea: esfera com 6m de raio; Duração: sustentada.\nUm silêncio sepulcral recai sobre a\nárea e nenhum som é produzido nela.\nEnquanto estiverem na área, todas as\ncriaturas ficam surdas. Além disso,\ncomo lançar magias exige palavras mágicas, normalmente nenhuma magia\npode ser lançada dentro da área.\n+1 PM: muda a área para alvo de 1 objeto. Em vez do normal, o alvo emana\numa área de silêncio com 3m de raio.\nSe lançar a magia num objeto de uma\ncriatura involuntária, ela tem direito a\num teste de Vontade para anulá-la.\n+2 PM: muda a duração para cena. Em\nvez do normal, nenhum som pode deixar a área, mas criaturas dentro da área\npodem falar, ouvir e lançar magias com\npalavras mágicas normalmente. ",
+                "max": "",
+                "id": "-NeVYBT7TbLB5vo75gn0"
+            },
+            {
+                "name": "repeating_spells2_-NZcUFPmUbNSuA9JzSSM_spelldescription",
+                "current": "Arcana 2 (Transmutação)\nExecução: padrão; Alcance: curto;\nAlvo: 1 criatura; Duração: sustentada.\nO alvo pode realizar uma ação padrão\nou de movimento adicional por turno.\nEsta ação não pode ser usada para lançar magias e ativar engenhocas.\n+0 PM: muda a duração para cena.\nA ação adicional que você pode fazer\né apenas de movimento. Uma criatura só pode receber uma ação adicional\npor turno como efeito de Velocidade.\n+7 PM: muda o alvo para criaturas escolhidas no alcance. Requer 4º círculo.\n+7 PM: muda o alcance para pessoal\ne o alvo para você. Você acelera sua\nmente, além de seu corpo. A ação adicional pode ser usada para lançar magias e ativar engenhocas. Requer 4º\ncírculo.",
+                "max": "",
+                "id": "-NeVeKMAnTiRncqN8zkM"
+            }
+        ],
+        "abilities": [
+            {
+                "name": "Sentido Sísmico 9m",
+                "description": "",
+                "istokenaction": true,
+                "action": "",
+                "order": -1
+            },
+            {
+                "name": "Absorve-dano-de-fogo",
+                "description": "",
+                "istokenaction": true,
+                "action": "",
+                "order": -1
+            },
+            {
+                "name": "Cura-Acelerada-5",
+                "description": "",
+                "istokenaction": true,
+                "action": "",
+                "order": -1
+            },
+            {
+                "name": "Piloto-Remoto",
+                "description": "",
+                "istokenaction": true,
+                "action": "",
+                "order": -1
+            }
+        ]
+    }
+}
