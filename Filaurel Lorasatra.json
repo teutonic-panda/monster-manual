@@ -1,0 +1,3355 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-O1m7zZ4KWneFMUbMlIH",
+        "name": "Filaurel Lorasatra",
+        "avatar": "https://s3.amazonaws.com/files.d20.io/images/401998284/74OfSQXIcsGO78-SP5FhDw/med.png?1721680681",
+        "bio": "%3Cp%3EEm%20uma%20realidade%20onde%20a%20magia%20impacta%20a%20vida%20di%E1ria%2C%20uma%20jovem%20elfa%20dedica%20sua%20vida%20%E0%20busca%20pelo%20conhecimento.%20Com%20orelhas%20pontudas%20que%20co%E7am%20a%20meros%20sussurros%20de%20hist%F3ria%20antiga%20e%20olhos%20que%20brilham%20com%20a%20sede%20pela%20compreens%E3o%2C%20ela%20viaja%20por%20esse%20mundo%20medieval%20de%20fantasia.%20Seu%20nome%20%E9%20Filaurel%20Lorasatra%2C%20uma%20estudiosa%20acad%EAmica%20origin%E1ria%20das%20rep%FAblicas%20livres%20de%20Samb%FArdia%2C%20que%20busca%20encontrar%20o%20elo%20entre%20as%20diversas%20culturas%20que%20floresceram%20sob%20as%20copas%20das%20florestas%20sussurrantes%20e%20das%20sombras%20de%20castelos%20elevados.%3C/p%3E%3Cp%3EA%20jornada%20de%20Filaurel%20n%E3o%20%E9%20somente%20uma%20andan%E7a%20f%EDsica%20pelas%20vastas%20paisagens%2C%20mas%20uma%20viagem%20pelo%20rico%20tecido%20das%20cren%E7as%2C%20linguagens%2C%20e%20tradi%E7%F5es%20culturais.%20Seus%20estudos%20n%E3o%20se%20restringem%20a%20pergaminhos%20e%20tomos%20empoeirados%3B%20ela%20aprende%20dos%20mercados%20agitados%2C%20dos%20bosques%20sagrados%2C%20e%20dos%20sal%F5es%20opulentos%20de%20onde%20governantes%20e%20magos%20imp%F5em%20sua%20influ%EAncia.%20Ela%20documenta%20a%20rela%E7%E3o%20simbi%F3tica%20entre%20os%20elementos%20m%E1gicos%20e%20os%20povos%2C%20entendendo%20que%20neste%20mundo%2C%20a%20magia%20n%E3o%20%E9%20s%F3%20uma%20for%E7a%20mas%20um%20estilo%20de%20vida%20que%20molda%20sociedades.%3C/p%3E%3Cp%3ECom%20sua%20pesquisa%2C%20ela%20deseja%20revelar%20os%20intrincados%20rituais%20dos%20an%F5es%2C%20as%20can%E7%F5es%20dos%20centauros%20n%F4mades%2C%20e%20os%20mapas%20celestes%20dos%20feiticeiros.%20Cada%20mist%E9rio%20%E9%20um%20peda%E7o%20do%20quebra-cabe%E7a%2C%20contribuindo%20para%20sua%20tese%20principal%20que%20busca%20unificar%20o%20conhecimento%20da%20realidade%20e%20revelar%20as%20conex%F5es%20impl%EDcitas%20entre%20todos%20os%20seres%2C%20m%E1gicos%20ou%20n%E3o.%3C/p%3E%3Cp%3EO%20trabalho%20de%20Filaurel%20%E9%20mais%20que%20acad%EAmico%3A%20%E9%20uma%20busca%20por%20harmonia%20em%20um%20mundo%20onde%20diferen%E7as%20s%E3o%20comumente%20causa%20de%20conflitos.%20Sua%20espean%E7a%20%E9%20compartilhar%20um%20entendimento%20melhor%20sobre%20os%20v%E1rios%20habitantes%20de%20Arton%2C%20acreditando%20que%20o%20conhecimento%20da%20cultura%20do%20outro%20pode%20levar%20%E0%20paz%20e%20como%20consequ%EAncia%20%E0%20prosperidade%20para%20todos.%20Ela%20sonha%20em%20deixar%20como%20legado%20um%20comp%EAndio%20das%20culturas%2C%20um%20testamento%20da%20unidade%20que%20pode%20ser%20encontrada%20na%20diversidade%2C%20e%20um%20guia%20para%20aqueles%20que%20andar%E3o%20em%20seus%20passos%20de%20aprendizado%20muito%20depois%20de%20ela%20se%20ir.%3C/p%3E",
+        "gmnotes": "",
+        "defaulttoken": "{\"imgsrc\":\"https://s3.amazonaws.com/files.d20.io/images/401998299/BYnuwJXsMpRqjbXzllpkpw/med.png?1721680691\",\"width\":70,\"height\":70,\"layer\":\"objects\",\"name\":\"Filaurel\",\"showname\":true,\"light_multiplier\":null,\"showplayers_bar1\":true,\"playersedit_bar1\":true,\"bar1_num_permission\":\"everyone\",\"bar1_value\":\"16\",\"bar1_max\":\"16\",\"bar1_link\":\"-O1mnKZpXo-gRwEbuzkt\",\"showplayers_bar2\":true,\"playersedit_bar2\":true,\"bar2_num_permission\":\"everyone\",\"bar2_value\":\"16\",\"bar2_max\":\"16\",\"bar2_link\":\"-O1mnKze-hZqd1uIDAOd\"}",
+        "tags": "[]",
+        "controlledby": "all",
+        "inplayerjournals": "all",
+        "attribs": [
+            {
+                "name": "game_system",
+                "current": "tormenta20jda",
+                "max": "",
+                "id": "-O1m7z_ewVUSIqJJPA3h"
+            },
+            {
+                "name": "ficha_monstro",
+                "current": "",
+                "max": "",
+                "id": "-O1m7z_f1rOy0xEuOP30"
+            },
+            {
+                "name": "ficha_dominio",
+                "current": "1",
+                "max": "",
+                "id": "-O1m7z_f1rOy0xEuOP31"
+            },
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-O1m7z_f1rOy0xEuOP32"
+            },
+            {
+                "name": "for_mod",
+                "current": -1,
+                "max": "",
+                "id": "-O1m7z_f1rOy0xEuOP33"
+            },
+            {
+                "name": "fakefor",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7z_f1rOy0xEuOP34"
+            },
+            {
+                "name": "menace_for",
+                "current": -1,
+                "max": "",
+                "id": "-O1m7z_f1rOy0xEuOP35"
+            },
+            {
+                "name": "des_mod",
+                "current": 3,
+                "max": "",
+                "id": "-O1m7z_f1rOy0xEuOP36"
+            },
+            {
+                "name": "fakedes",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7z_f1rOy0xEuOP37"
+            },
+            {
+                "name": "menace_des",
+                "current": 3,
+                "max": "",
+                "id": "-O1m7z_gQ_01WBoqkv4Y"
+            },
+            {
+                "name": "con_mod",
+                "current": 1,
+                "max": "",
+                "id": "-O1m7z_gQ_01WBoqkv4Z"
+            },
+            {
+                "name": "fakecon",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7z_gQ_01WBoqkv4_"
+            },
+            {
+                "name": "menace_con",
+                "current": 1,
+                "max": "",
+                "id": "-O1m7z_gQ_01WBoqkv4a"
+            },
+            {
+                "name": "int_mod",
+                "current": 5,
+                "max": "",
+                "id": "-O1m7z_gQ_01WBoqkv4b"
+            },
+            {
+                "name": "fakeint",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7z_gQ_01WBoqkv4c"
+            },
+            {
+                "name": "menace_int",
+                "current": 5,
+                "max": "",
+                "id": "-O1m7z_gQ_01WBoqkv4d"
+            },
+            {
+                "name": "sab_mod",
+                "current": 1,
+                "max": "",
+                "id": "-O1m7z_gQ_01WBoqkv4e"
+            },
+            {
+                "name": "fakesab",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7z_hNO5bo6NOmVzc"
+            },
+            {
+                "name": "menace_sab",
+                "current": 1,
+                "max": "",
+                "id": "-O1m7z_hNO5bo6NOmVzd"
+            },
+            {
+                "name": "car_mod",
+                "current": 1,
+                "max": "",
+                "id": "-O1m7z_hNO5bo6NOmVze"
+            },
+            {
+                "name": "fakecar",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7z_hNO5bo6NOmVzf"
+            },
+            {
+                "name": "menace_car",
+                "current": 1,
+                "max": "",
+                "id": "-O1m7z_hNO5bo6NOmVzg"
+            },
+            {
+                "name": "condicaomodataquecc",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_hNO5bo6NOmVzh"
+            },
+            {
+                "name": "condicaomodataquedis",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_hNO5bo6NOmVzi"
+            },
+            {
+                "name": "condicaomodataque",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_hNO5bo6NOmVzj"
+            },
+            {
+                "name": "condicaoperfisico",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_id-V2RfTLs9Yk"
+            },
+            {
+                "name": "condicaopermental",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_id-V2RfTLs9Yl"
+            },
+            {
+                "name": "condicaopericia",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_id-V2RfTLs9Ym"
+            },
+            {
+                "name": "condicaopercepcao",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_id-V2RfTLs9Yn"
+            },
+            {
+                "name": "condicaoiniciativa",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_id-V2RfTLs9Yo"
+            },
+            {
+                "name": "condicaodefesa",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_id-V2RfTLs9Yp"
+            },
+            {
+                "name": "condicaoreflexo",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_id-V2RfTLs9Yq"
+            },
+            {
+                "name": "condicaocego",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_id-V2RfTLs9Yr"
+            },
+            {
+                "name": "rollicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7z_id-V2RfTLs9Ys"
+            },
+            {
+                "name": "attackicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7z_jictyw5HAxk7i"
+            },
+            {
+                "name": "skillsicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7z_jictyw5HAxk7j"
+            },
+            {
+                "name": "damageicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7z_jictyw5HAxk7k"
+            },
+            {
+                "name": "defenseicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7z_jictyw5HAxk7l"
+            },
+            {
+                "name": "armoricon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7z_jictyw5HAxk7m"
+            },
+            {
+                "name": "shieldicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7z_jictyw5HAxk7n"
+            },
+            {
+                "name": "resistsicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7z_jictyw5HAxk7o"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 4,
+                "max": "",
+                "id": "-O1m7z_jictyw5HAxk7p"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_kC7KELGybo9hw"
+            },
+            {
+                "name": "defesatotal",
+                "current": 24,
+                "max": "",
+                "id": "-O1m7z_kC7KELGybo9hx"
+            },
+            {
+                "name": "menace_defense",
+                "current": 24,
+                "max": "",
+                "id": "-O1m7z_kC7KELGybo9hy"
+            },
+            {
+                "name": "menace_name",
+                "current": "Filaurel Lorasatra",
+                "max": "",
+                "id": "-O1m7z_kC7KELGybo9hz"
+            },
+            {
+                "name": "menace_hp",
+                "current": 36,
+                "max": "",
+                "id": "-O1m7z_kC7KELGybo9i-"
+            },
+            {
+                "name": "menace_mp",
+                "current": 60,
+                "max": "",
+                "id": "-O1m7z_kC7KELGybo9i0"
+            },
+            {
+                "name": "menace_nd",
+                "current": "9",
+                "max": "",
+                "id": "-O1m7z_kC7KELGybo9i1"
+            },
+            {
+                "name": "menace_init",
+                "current": "+11",
+                "max": "",
+                "id": "-O1m7z_kC7KELGybo9i2"
+            },
+            {
+                "name": "menace_percep",
+                "current": "+11",
+                "max": "",
+                "id": "-O1m7z_kC7KELGybo9i3"
+            },
+            {
+                "name": "menace_fortitude",
+                "current": "+10",
+                "max": "",
+                "id": "-O1m7z_kC7KELGybo9i4"
+            },
+            {
+                "name": "menace_reflex",
+                "current": "+16",
+                "max": "",
+                "id": "-O1m7z_lV6YtfFU4TVUY"
+            },
+            {
+                "name": "menace_will",
+                "current": "+10",
+                "max": "",
+                "id": "-O1m7z_lV6YtfFU4TVUZ"
+            },
+            {
+                "name": "menace_acrobaciatotal",
+                "current": "+11",
+                "max": "",
+                "id": "-O1m7z_lV6YtfFU4TVU_"
+            },
+            {
+                "name": "menace_adestramentototal",
+                "current": "+5",
+                "max": "",
+                "id": "-O1m7z_lV6YtfFU4TVUa"
+            },
+            {
+                "name": "menace_atletismototal",
+                "current": "+3",
+                "max": "",
+                "id": "-O1m7z_lV6YtfFU4TVUb"
+            },
+            {
+                "name": "menace_atuacaototal",
+                "current": "+5",
+                "max": "",
+                "id": "-O1m7z_lV6YtfFU4TVUc"
+            },
+            {
+                "name": "menace_cavalgartotal",
+                "current": "+7",
+                "max": "",
+                "id": "-O1m7z_lV6YtfFU4TVUd"
+            },
+            {
+                "name": "menace_conhecimentototal",
+                "current": "+17",
+                "max": "",
+                "id": "-O1m7z_lV6YtfFU4TVUe"
+            },
+            {
+                "name": "menace_curatotal",
+                "current": "+5",
+                "max": "",
+                "id": "-O1m7z_lV6YtfFU4TVUf"
+            },
+            {
+                "name": "menace_diplomaciatotal",
+                "current": "+5",
+                "max": "",
+                "id": "-O1m7z_mQBTaKBn_Tg21"
+            },
+            {
+                "name": "menace_enganacaototal",
+                "current": "+5",
+                "max": "",
+                "id": "-O1m7z_mQBTaKBn_Tg22"
+            },
+            {
+                "name": "menace_furtividadetotal",
+                "current": "+16",
+                "max": "",
+                "id": "-O1m7z_mQBTaKBn_Tg23"
+            },
+            {
+                "name": "menace_guerratotal",
+                "current": "+13",
+                "max": "",
+                "id": "-O1m7z_mQBTaKBn_Tg24"
+            },
+            {
+                "name": "menace_intimidacaototal",
+                "current": "+5",
+                "max": "",
+                "id": "-O1m7z_mQBTaKBn_Tg25"
+            },
+            {
+                "name": "menace_intuicaototal",
+                "current": "+9",
+                "max": "",
+                "id": "-O1m7z_mQBTaKBn_Tg26"
+            },
+            {
+                "name": "menace_investigacaototal",
+                "current": "+13",
+                "max": "",
+                "id": "-O1m7z_mQBTaKBn_Tg27"
+            },
+            {
+                "name": "menace_jogatinatotal",
+                "current": "+5",
+                "max": "",
+                "id": "-O1m7z_mQBTaKBn_Tg28"
+            },
+            {
+                "name": "menace_ladinagemtotal",
+                "current": "+12",
+                "max": "",
+                "id": "-O1m7z_mQBTaKBn_Tg29"
+            },
+            {
+                "name": "menace_misticismototal",
+                "current": "+15",
+                "max": "",
+                "id": "-O1m7z_ni5kWYywriihN"
+            },
+            {
+                "name": "menace_nobrezatotal",
+                "current": "+13",
+                "max": "",
+                "id": "-O1m7z_ni5kWYywriihO"
+            },
+            {
+                "name": "menace_oficiototal",
+                "current": "+13",
+                "max": "",
+                "id": "-O1m7z_ni5kWYywriihP"
+            },
+            {
+                "name": "menace_oficio2total",
+                "current": "+13",
+                "max": "",
+                "id": "-O1m7z_ni5kWYywriihQ"
+            },
+            {
+                "name": "menace_pilotagemtotal",
+                "current": "+11",
+                "max": "",
+                "id": "-O1m7z_ni5kWYywriihR"
+            },
+            {
+                "name": "menace_religiaototal",
+                "current": "+5",
+                "max": "",
+                "id": "-O1m7z_ni5kWYywriihS"
+            },
+            {
+                "name": "menace_sobrevivenciatotal",
+                "current": "+5",
+                "max": "",
+                "id": "-O1m7z_ni5kWYywriihT"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7z_ni5kWYywriihU"
+            },
+            {
+                "name": "carga",
+                "current": "9",
+                "max": "",
+                "id": "-O1m7z_ni5kWYywriihV"
+            },
+            {
+                "name": "limite",
+                "current": 9,
+                "max": "",
+                "id": "-O1m7z_oUeLBJf39zWjE"
+            },
+            {
+                "name": "maxima",
+                "current": 18,
+                "max": "",
+                "id": "-O1m7z_oUeLBJf39zWjF"
+            },
+            {
+                "name": "menace_treasure",
+                "current": "Coleção de livros em Conhecimento, Mochila, Saco de dormir, Traje de viajante, Adaga, Essência de mana, Armadura de couro (guardada), Luva de Pelica, Símbolo Sagrado Tanna-Toh, Instrumentos de ofício* alquimia, curar ferimentos, pó do desaparecimento, licor de wynna 3d6 de mana, ábaco, traje da corte, carta de recomendação de Bento para Vectorius",
+                "max": "",
+                "id": "-O1m7z_oUeLBJf39zWjG"
+            },
+            {
+                "name": "for",
+                "current": "-1",
+                "max": "",
+                "id": "-O1maJB8_CUQGVTcghfJ"
+            },
+            {
+                "name": "des",
+                "current": "3",
+                "max": "",
+                "id": "-O1maJKG-fT7iXGwDC2Z"
+            },
+            {
+                "name": "con",
+                "current": "1",
+                "max": "",
+                "id": "-O1maJOc0neBlrEfCB60"
+            },
+            {
+                "name": "int",
+                "current": "5",
+                "max": "",
+                "id": "-O1maJUNR9v1qnPX9DyP"
+            },
+            {
+                "name": "sab",
+                "current": "1",
+                "max": "",
+                "id": "-O1maJc7r4xGrRSx23TC"
+            },
+            {
+                "name": "car",
+                "current": "1",
+                "max": "",
+                "id": "-O1maJvjpFyWg9-Qsqr5"
+            },
+            {
+                "name": "charnotes",
+                "current": "========================================= CRIAÇÃO DA PERSONAGEM ========================================\n----------------------------------------------------------------------------------- ATRIBUTOS -----------------------------------------------------------------------------------\nAtributos por rolagem: -1, 2, 2, 2, 1, 1\nAtributos por raça: 0, 1, -1, 2, 0, 0\nAtributos por compra: 0, 0, 0, 0, 0, 0\nAtributos por poder: 0, 0, 0, 1, 0, 0\nAtributos perdidos: 0, 0, 0, 0, 0, 0\nAtributos por item: 0, 0, 0, 0, 0, 0\n\nAtributos totais: -1, 3, 1, 5, 1, 1\n\nAtributos temporários por magia: 0, 0, 0, 0, 0, 0\n\n-------------------------------------------------------------------------------------- PERÍCIAS ------------------------------------------------------------------------------------\nPerícias por classe: Ladinagem*, Reflexos*, Acrobacia, Conhecimento, Furtividade, Iniciativa, Intuição, Investigação, Luta, Percepção\nPerícias por bônus INT: Fortitude, Guerra, Vontade, Ofício (Alquimista), Ofício (Escriba) (Nível 6),\nPerícias por origem: Misticismo\nPerícias por devoção (Conhecimento enciclopédico): Ofício (Artesão), Nobreza\n\nEspecialista em: Conhecimento, Fortitude, Iniciativa, Reflexos, Furtividade\n\n-------------------------------------------------------------------------------------- PODERES -----------------------------------------------------------------------------------\nPoderes por Origem: Palpite Fundamentado\n\n-------------------------------------------------------------------------------------- DINHEIRO -----------------------------------------------------------------------------------\nPobreza\n\n--------------------------------------------------------------------------------------- OUTROS ------------------------------------------------------------------------------------\nDevota de Tanna-Toh. Conhecimento Enciclopédico\n\nCaracterísticas físicas: 1,58m de altura, 42kg peso. Cabelos verdes, usa óculos.\n\nMétodos: Reflexão, Pragmatismo, Estudo; Medrosa, Fugir do Combate, Esconder; Explorar, Curiosidade, Criar\n\n====================================== PLANEJAMENTO DO PERSONAGEM =====================================\nFilaurel é a elfa acadêmica lendária que catalogou diversas das culturas existentes em Arton. Ela criou a metodologia e a epistemologia para fazer a artonpologia, isto é, o estudo das culturas de Arton. Ela também estudou profundamente a magia arcana. Essa é a sua história! Ou o começo...\n\nMas por causa de atributos baixos, ela vai começar como ladina: ladra de tumbas e ruínas. E vai ter muita perícia para compensar a falta de atributos. Vai usar toda a sua inteligência com palpites fundamentados.\n\n--------------------------------------------------------------------------- PROGRESSO POR NÍVEL -------------------------------------------------------------------------\n02 - Arcanista - Mago. Magias: Primor Atlético, Armadura Arcana, Adaga Mental, Visão Mística \n03 - Ladino. Reflexos e Rolamento Defensivo\n04 - Arcanista - Mago. Leque Cromático e Foco em Perícia - Conhecimento\n05 - Arcanista - Mago. Arma Mágica e Magia Discreta\n06 - Arcanista - Mago. Resistência a Energia e Aumento de atributo (NT)\n07 - Arcanista - Mago. Velocidade, Dissipar Magia e Contramágica Aprimorada\n08 - Ladino. Emboscar\n09 - Arcanista - Mago. Invisibilidade e escriba arcano\n10 - Ladino. Mente Criminosa\n11- Ladino. Sombra\n12 - Arcanista - Mago. Alterar Tamanho, tinta de mago\n\nOrganizar ou treinamento:\n\nMago:\n00 Familiar: Coruja\n01 Magia Ampliada\n02 Poder Mágico\n\nLadino:\n01 Mãos Rápidas\n02 Saqueador de Tumbas\n\nComprar vários pergaminhos quando conseguir e material para Escriba Arcano!\n\n================================================== MAGIAS ================================================\n-------------------------------------------------------------------------------------- PRINCÍPIO ----------------------------------------------------------------------------------\n1- O mago sobrevive - o resto depende disso\n2- O mago buffa - aliado não resiste vantagem\n3- O mago desabilita - o inimigo fica menos difícil de lidar\n4- O mago dá dano - daí se sobrar alguém, ajuda no dano\n5- O ladino arcano faz seu trabalho sem ser visto para não ter combate\n\n------------------------------------------------------------------------------------ APRENDIDAS --------------------------------------------------------------------------------\nMarcadas com * estão memorizadas\nMarcadas com ** não precisam ser memorizadas\nMarcadas com d=0 são buffs de toque. Após familiar coruja pode ajudar aliados em alcance curto.\n\n1° Círculo\n\n------------------------------------------------------------------------------------ A APRENDER --------------------------------------------------------------------------------\nClassificaremos as magias entre combate (C) e missão (M). Algumas magias são úteis às duas coisas. Algumas são mais desejadas que outras...\n(*) Já estão planejadas\n(**) Já foram aprendidas\n\n1° Círculo\n00 Primor Atlético (C / M)*\n00 Armadura Arcana (C)*\n00 Adaga Mental (C / M)*\n00 Visão Mística (M)*\n01 Leque Cromático (C / M)*\n02 Arma Mágica (C)*\n03 Resistência a Energia (C)*\n04 Concentração de Combate (C)\n05 Toque Chocante (C)\n06 Queda Suave (M)\n07 Névoa (C / M)\n08 Teia (C / M)\n\n2° Círculo\n01 Velocidade (C / M)*\n02 Dissipar Magia (C / M)*\n03 Invisibilidade (C / M)*\n04 Alterar Tamanho (M)\n05 Mapear (M)\n06 Ligação Telepática (M)\n07 Camuflagem Ilusória (C)\n08 Localização (M)\n\n3° Círculo\n00 Manto de Sombras (C / M)\n01 Dificultar Detecção (M)\n02 Voo (C / M)\n03 Convocação Instantânea (M)\n04 Lendas e Histórias (M)\n\n================================================== ITEMS =================================================\n* Filaurel deixou os instrumentos de ofício na base, a torre residencial\n\n================================================= TREINO =================================================\n\nGOLPE SEMÂNTICO\n\nEm 01/03/2026, Filaurel aproveitou os 3 dias que tinha usado para fazer poções para tentar treinar o poder de devoção Golpe Semântico, para poder usar conhecimento ao invés de diplomacia/intimidação. Bastam 5 sucessos ou mais para o treinamento.\nPassou no primeiro dia com 33;\nPassou no segundo dia com 35;\nPassou no terceiro dia com 34;\nFalhou na quarta tentativa com 10;\nPassou no quinto teste com 37, vinte natural, dois sucessos;\nAprendeu dia 09/08/2026\n\n",
+                "max": "",
+                "id": "-O1maSXlfRESqTPtQ8VV"
+            },
+            {
+                "name": "vontade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1maveR4J-DbIRGJ_H6"
+            },
+            {
+                "name": "misticismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mavzL1oBkFWuCslx4"
+            },
+            {
+                "name": "iniciativa_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1maxVrmzfy_yAJLi_x"
+            },
+            {
+                "name": "percepcao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1maxo5Vkmd-FgvCHMU"
+            },
+            {
+                "name": "reflexos_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1maysNa2hBpRvLinlo"
+            },
+            {
+                "name": "fortitude_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mazpUngL0WiYd3gJP"
+            },
+            {
+                "name": "cura_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-O1mb-R6ctcmWJZyvQU6"
+            },
+            {
+                "name": "investigacao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mb-mbTNS_N0Z9tUE8"
+            },
+            {
+                "name": "conhecimento_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mb07zuwhXQz8bJTRJ"
+            },
+            {
+                "name": "conhecimentooutros",
+                "current": "4",
+                "max": "",
+                "id": "-O1mb1BMelyKEVNHY3Mw"
+            },
+            {
+                "name": "misticismooutros",
+                "current": "2",
+                "max": "",
+                "id": "-O1mb1hUIDve6344uoeh"
+            },
+            {
+                "name": "vontadeoutros",
+                "current": "1",
+                "max": "",
+                "id": "-O1mb3As4qUcVmvjQHno"
+            },
+            {
+                "name": "oficio_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mb3C0Dm-rMCyeReW8"
+            },
+            {
+                "name": "oficionome",
+                "current": "Alquimista",
+                "max": "",
+                "id": "-O1mb3vjvwWxG1ylduor"
+            },
+            {
+                "name": "oficio2_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mb3x7zTYmWSZbneb4"
+            },
+            {
+                "name": "oficio2nome",
+                "current": "Artesão",
+                "max": "",
+                "id": "-O1mb62V0RuFcif7ko2S"
+            },
+            {
+                "name": "repeating_equipment_-O1mb7RjIrX5LLUWylWX_equipname",
+                "current": "Coleção de livros em Conhecimento",
+                "max": "",
+                "id": "-O1mb7h-TnT9XQHzHDrx"
+            },
+            {
+                "name": "repeating_equipment_-O1mb7RjIrX5LLUWylWX_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-O1mb83-8MXHfluebBog"
+            },
+            {
+                "name": "repeating_equipment_-O1mb9g7UnA02Vh0kaTz_equipname",
+                "current": "Mochila",
+                "max": "",
+                "id": "-O1mb9vGXU2c2z5dA_j9"
+            },
+            {
+                "name": "repeating_equipment_-O1mb9g7UnA02Vh0kaTz_equipslot",
+                "current": "0",
+                "max": "",
+                "id": "-O1mbA803t0nJ2gfrWkd"
+            },
+            {
+                "name": "repeating_equipment_-O1mbAycEe1J9PLPlEwG_equipname",
+                "current": "Saco de dormir",
+                "max": "",
+                "id": "-O1mbBBNL2zJb9_Dwvhn"
+            },
+            {
+                "name": "repeating_equipment_-O1mbAycEe1J9PLPlEwG_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-O1mbBUWhZCxK9lJN5wE"
+            },
+            {
+                "name": "repeating_equipment_-O1mbCFGmcDKQt30kPxE_equipname",
+                "current": "Traje de viajante",
+                "max": "",
+                "id": "-O1mbCil_1bE55Rw0xZy"
+            },
+            {
+                "name": "repeating_equipment_-O1mbDp05mTPR3kibz8r_equipname",
+                "current": "Adaga",
+                "max": "",
+                "id": "-O1mbE0Ow8ewKcjm1VfS"
+            },
+            {
+                "name": "repeating_equipment_-O1mbDp05mTPR3kibz8r_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-O1mbEjlgCOQ0aFrpDCn"
+            },
+            {
+                "name": "repeating_powers_-O1mbG-X2YB8qUoy6hY4_namepower",
+                "current": "PODERES DE NÍVEL",
+                "max": "",
+                "id": "-O1mbGB180XufxxF7MTY"
+            },
+            {
+                "name": "deslocamento",
+                "current": "12m",
+                "max": "",
+                "id": "-O1mbHIWVvO9i8c5vcJD"
+            },
+            {
+                "name": "proficiencias",
+                "current": "Guerra tem muita utilidade!\n\nELFA() {\nDeslocamento 12m\nGanha +1 PM por nível\nPercepção sempre +2, Misticismo sempre +2,\nConhecimento +1\n}\n\nPalpite fundamentado 2PM\n\n+2 DEF parceiro Guardião\n\n+ DEF Metade do nível\n\n+ 5 DEF armadura arcana dia",
+                "max": "",
+                "id": "-O1mbIfX8pCWBChdVZHa"
+            },
+            {
+                "name": "repeating_abilities_-O1mbKNAYZzXxikOTxRV_nameability",
+                "current": "HABILIDADES",
+                "max": "",
+                "id": "-O1mbKbHEJB7LK_AfID1"
+            },
+            {
+                "name": "repeating_abilities_-O1mbLb9cy2H9Kk-ikC1_nameability",
+                "current": "=========================",
+                "max": "",
+                "id": "-O1mbLnY0RcDy4-Qjqcd"
+            },
+            {
+                "name": "repeating_abilities_-O1mbMZ2gNqa9vA-YatD_nameability",
+                "current": "RAÇA: ELFO",
+                "max": "",
+                "id": "-O1mbMr9qzKw4K0JL01_"
+            },
+            {
+                "name": "repeating_abilities_-O1mbMxeIgeQUK60q3u1_nameability",
+                "current": "Graça de Glórienn",
+                "max": "",
+                "id": "-O1mbO5efm7dckL8CGCV"
+            },
+            {
+                "name": "repeating_abilities_-O1mbMxeIgeQUK60q3u1_abilitydescription",
+                "current": "Seu deslocamento é 12m (em vez de 9m).",
+                "max": "",
+                "id": "-O1mbPEYULp4ECKjPiJs"
+            },
+            {
+                "name": "repeating_abilities_-O1mbPSP7jLwmpgoXEZ2_nameability",
+                "current": "Sangue Mágico",
+                "max": "",
+                "id": "-O1mbQ_naU_NWIekasm3"
+            },
+            {
+                "name": "repeating_abilities_-O1mbPSP7jLwmpgoXEZ2_abilitydescription",
+                "current": "Você recebe +1 ponto de mana por nível.",
+                "max": "",
+                "id": "-O1mbSLYlCu4fPOzewLj"
+            },
+            {
+                "name": "repeating_abilities_-O1mbScAyc7Qklo48n-X_nameability",
+                "current": "Sentidos Élficos",
+                "max": "",
+                "id": "-O1mbU_QhMM806Q3udjT"
+            },
+            {
+                "name": "repeating_abilities_-O1mbScAyc7Qklo48n-X_abilitydescription",
+                "current": "Você recebe visão na penumbra e +2 em Misticismo e Percepção.",
+                "max": "",
+                "id": "-O1mbV_Rmkl0qsBH4XkA"
+            },
+            {
+                "name": "repeating_abilities_-O1mbZ73nvlulNS2sDqH_nameability",
+                "current": "=========================",
+                "max": "",
+                "id": "-O1mbZSJEMSHYgojZuxI"
+            },
+            {
+                "name": "repeating_abilities_-O1mbZB50KQqInPwxxWx_nameability",
+                "current": "CLASSE: LADINO",
+                "max": "",
+                "id": "-O1mb_ToSKa0w3LpzVg0"
+            },
+            {
+                "name": "repeating_abilities_-O1mbgUSgzvn9VeIOndv_nameability",
+                "current": "=========================",
+                "max": "",
+                "id": "-O1mbglTIhqkqG_MvdNX"
+            },
+            {
+                "name": "repeating_abilities_-O1mbhZTkglKWOTgiht-_nameability",
+                "current": "DEVOÇÃO: TANNA-TOH",
+                "max": "",
+                "id": "-O1mbhvD7VTn5aBixZ77"
+            },
+            {
+                "name": "repeating_abilities_-O1mbiyMz3Y2wzWuuaVh_nameability",
+                "current": "Conhecimento Enciclopédico",
+                "max": "",
+                "id": "-O1mbj9aMt4QdJ1DJUvP"
+            },
+            {
+                "name": "repeating_abilities_-O1mbiyMz3Y2wzWuuaVh_abilitydescription",
+                "current": "Você se torna treinado em duas perícias baseadas em Inteligência a sua escolha.",
+                "max": "",
+                "id": "-O1mbke5O9b0-7aCrPUV"
+            },
+            {
+                "name": "repeating_attacks_-O1mbrLUNfaw1n92i5cy_nomeataque",
+                "current": "Adaga no fígado",
+                "max": "",
+                "id": "-O1mbrgNZ1UyKzIgGunR"
+            },
+            {
+                "name": "repeating_attacks_-O1mbrLUNfaw1n92i5cy_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-O1mbs4VFXNS1gM9yENx"
+            },
+            {
+                "name": "lutaatributo2",
+                "current": "@{des_mod} + @{condicaoperfisico} + @{condicaocego}",
+                "max": "",
+                "id": "-O1mbtCfOfjkHiVww_x-"
+            },
+            {
+                "name": "repeating_attacks_-O1mbrLUNfaw1n92i5cy_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-O1mbv05DTraUCQMuT4I"
+            },
+            {
+                "name": "repeating_attacks_-O1mbrLUNfaw1n92i5cy_danocriticoataque",
+                "current": "1d4 + 1d4 + 0 + 0",
+                "max": "",
+                "id": "-O1mbv1nHJNVL6cstOPE"
+            },
+            {
+                "name": "repeating_attacks_-O1mbrLUNfaw1n92i5cy_danoataque",
+                "current": "1d4",
+                "max": "",
+                "id": "-O1mbx0sf3kMgDFih2Pa"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mkwaHJMKJ5bIwqWRf"
+            },
+            {
+                "name": "vidatotal",
+                "current": "36",
+                "max": "",
+                "id": "-O1mnKY1idqPI-dwQNMG"
+            },
+            {
+                "name": "vida",
+                "current": "36",
+                "max": 36,
+                "id": "-O1mnKZpXo-gRwEbuzkt"
+            },
+            {
+                "name": "manatotal",
+                "current": "60",
+                "max": "",
+                "id": "-O1mnKy0QXRZOuhLbYcv"
+            },
+            {
+                "name": "mana",
+                "current": "60",
+                "max": 60,
+                "id": "-O1mnKze-hZqd1uIDAOd"
+            },
+            {
+                "name": "vidatemp",
+                "current": "0",
+                "max": "",
+                "id": "-O1mnMQmMLMxY6U-iYn2"
+            },
+            {
+                "name": "playername",
+                "current": "Asig",
+                "max": "",
+                "id": "-O1ms9ESw3uZ_fa0F0Kg"
+            },
+            {
+                "name": "trace",
+                "current": "Elfa, 21 anos",
+                "max": "",
+                "id": "-O1ms9dKkul9uNdkJO-y"
+            },
+            {
+                "name": "torigin",
+                "current": "Estudiosa",
+                "max": "",
+                "id": "-O1msA7KTvbAvgGR1yPt"
+            },
+            {
+                "name": "tlevel",
+                "current": "Ladina 4/ Maga 5",
+                "max": "",
+                "id": "-O1msE2gNhtxeOzuTMBs"
+            },
+            {
+                "name": "divindade",
+                "current": "Tanna-Toh",
+                "max": "",
+                "id": "-O1msGJCR0gsYBSp9G58"
+            },
+            {
+                "name": "ts",
+                "current": "712 cheque + 479",
+                "max": "",
+                "id": "-O1mw-NS6W4nn2rwak59"
+            },
+            {
+                "name": "repeating_equipment_-O1n2cMZLvU7HeCaA4FR_equipquantity",
+                "current": "2",
+                "max": "",
+                "id": "-O1n2cmRpU1VJ6_s-K0F"
+            },
+            {
+                "name": "repeating_equipment_-O1n2cMZLvU7HeCaA4FR_equipname",
+                "current": "Essência de mana",
+                "max": "",
+                "id": "-O1n2eXT1gNzL0YvDdpX"
+            },
+            {
+                "name": "repeating_equipment_-O1n2cMZLvU7HeCaA4FR_equipslot",
+                "current": "0.5",
+                "max": "",
+                "id": "-O1n3FsQOgxWO6V9aYej"
+            },
+            {
+                "name": "ladinagem_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1n3MXMVm_nAoZDtEyS"
+            },
+            {
+                "name": "furtividade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1n3YFVjA33XP-xTUIO"
+            },
+            {
+                "name": "diplomacia_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-O1n3v9JMnmriXzulNUL"
+            },
+            {
+                "name": "intuicao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1n4GZNvGzYV3gBL5v1"
+            },
+            {
+                "name": "repeating_abilities_-O1n4bcXCxrILUWStjvk_nameability",
+                "current": "Ataque Furtivo 2d6",
+                "max": "",
+                "id": "-O1n4doXTRSC4iOd_Ihq"
+            },
+            {
+                "name": "repeating_abilities_-O1n4bcXCxrILUWStjvk_abilitydescription",
+                "current": "Você sabe atingir os pontos vitais de inimigos distraídos. Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma\ncriatura que esteja flanqueando, você causa 1d6 pontos de dano extra. A cada dois níveis, esse dano extra aumenta em +1d6. Uma criatura imune a acertos críticos também é imune a ataques furtivos.",
+                "max": "",
+                "id": "-O1n4iZHtkawor3nqZ6p"
+            },
+            {
+                "name": "repeating_abilities_-O1n4io2rSestMVfQkXN_nameability",
+                "current": "Especialista",
+                "max": "",
+                "id": "-O1n4knZfL5aawNHjRNa"
+            },
+            {
+                "name": "repeating_abilities_-O1n4io2rSestMVfQkXN_abilitydescription",
+                "current": "Escolha um número de perícias treinadas igual a sua Inteligência, exceto bônus temporários (mínimo 1). Ao fazer um teste de uma dessas perícias, você pode gastar 1 PM para dobrar seu bônus de treinamento. Você não pode usar esta habilidade em testes de ataque.\n\nConhecimento, Fortitude, Iniciativa, Reflexos, Furtividade",
+                "max": "",
+                "id": "-O1n4oNQCI1h94_hX-I2"
+            },
+            {
+                "name": "_reporder_repeating_abilities",
+                "current": "-O1mbKNAYZzXxikOTxRV,-O1mbLb9cy2H9Kk-ikC1,-O1mbMZ2gNqa9vA-YatD,-O1mbMxeIgeQUK60q3u1,-O1mbPSP7jLwmpgoXEZ2,-O1mbScAyc7Qklo48n-X,-O1mbZ73nvlulNS2sDqH,-O1mbZB50KQqInPwxxWx,-O1n4bcXCxrILUWStjvk,-O1n4io2rSestMVfQkXN,-O6IMHhkecbFf1xCRYGK,-O1mbgUSgzvn9VeIOndv,-O1mbhZTkglKWOTgiht-,-O1mbiyMz3Y2wzWuuaVh,-O2un0zhB7ZCCUShDVCL,-O2un3HZb54gqQf5Il87,-O2unKOFskD2ji9woJkD,-O2unfIJ3ZFbeEAr7oQE,-O2uqQem-XJL9faA0mph,-O1v8WRYnsdtxvDEMJaL,-O1v8Xf7ygjr94Mlarcb,-O1v8Z0YrB2YZeVE6HsF,-O1v8c0t0MXY5II60zom",
+                "max": "",
+                "id": "-O1n4qUBKd4vqAzYGj5o"
+            },
+            {
+                "name": "pilotagem_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1n5CcXsJpo5RZ5KBo-"
+            },
+            {
+                "name": "cstype",
+                "current": "1",
+                "max": "",
+                "id": "-O1nQOy8K742r_KeR3kn"
+            },
+            {
+                "name": "guerra_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1nQoOISZnGmVbbOz71"
+            },
+            {
+                "name": "repeating_equipment_-O1nRqHfX9K-Tge9UV5B_equipname",
+                "current": "Armadura de couro (guardada)",
+                "max": "",
+                "id": "-O1nRr0VHdvEc6M53wMv"
+            },
+            {
+                "name": "repeating_equipment_-O1nRqHfX9K-Tge9UV5B_equipslot",
+                "current": "2",
+                "max": "",
+                "id": "-O1nRrkgMQtizgfJ5bSp"
+            },
+            {
+                "name": "armadura1",
+                "current": "Armadura Arcana",
+                "max": "",
+                "id": "-O1nRsf7iMv0XDtDxnE6"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "5",
+                "max": "",
+                "id": "-O1nRt33HEqAzkeLi1oR"
+            },
+            {
+                "name": "acrobacia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1sej1P-00OKY9Br6MR"
+            },
+            {
+                "name": "repeating_abilities_-O1v8WRYnsdtxvDEMJaL_nameability",
+                "current": "=========================",
+                "max": "",
+                "id": "-O1v8XTsQQO_88COUN-p"
+            },
+            {
+                "name": "repeating_abilities_-O1v8Xf7ygjr94Mlarcb_nameability",
+                "current": "ORIGEM: ESTUDIOSA",
+                "max": "",
+                "id": "-O1v8YqQMhICiLyQjm_P"
+            },
+            {
+                "name": "repeating_abilities_-O1v8Z0YrB2YZeVE6HsF_nameability",
+                "current": "Treinada em Conhecimento",
+                "max": "",
+                "id": "-O1v8a5d1WsmKMabpw8P"
+            },
+            {
+                "name": "repeating_abilities_-O1v8Z0YrB2YZeVE6HsF_abilitydescription",
+                "current": "Treinada em Conhecimento",
+                "max": "",
+                "id": "-O1v8bJ-cysBaxdAaDiV"
+            },
+            {
+                "name": "repeating_abilities_-O1v8c0t0MXY5II60zom_nameability",
+                "current": "Palpite Fundamentado",
+                "max": "",
+                "id": "-O1v8dDlvjIenqrmFVX3"
+            },
+            {
+                "name": "repeating_abilities_-O1v8c0t0MXY5II60zom_abilitydescription",
+                "current": "Você pode gastar 2 PM para substituir um teste de qualquer perícia originalmente baseada em Inteligência ou Sabedoria por um teste de Conhecimento.",
+                "max": "",
+                "id": "-O1v8ih1GoK03Y1rpzr7"
+            },
+            {
+                "name": "percepcaooutros",
+                "current": "2",
+                "max": "",
+                "id": "-O1x6-kpDw00KEmetYml"
+            },
+            {
+                "name": "repeating_attacks_-O1xDTMsq483KGzFKJp4_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-O1xDURFllsygtm5ZeET"
+            },
+            {
+                "name": "repeating_attacks_-O1xDTMsq483KGzFKJp4_danoataque",
+                "current": "1d4",
+                "max": "",
+                "id": "-O1xDV9jvIjfF3w-x5KN"
+            },
+            {
+                "name": "repeating_attacks_-O1xDTMsq483KGzFKJp4_danocriticoataque",
+                "current": "1d4 + 1d4 + 0 + 0",
+                "max": "",
+                "id": "-O1xDVBVd2bqj-jx6RTe"
+            },
+            {
+                "name": "repeating_attacks_-O1xDTMsq483KGzFKJp4_dadoextraataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-O1xDV_bO-CALbOAUTNR"
+            },
+            {
+                "name": "repeating_attacks_-O1xDTMsq483KGzFKJp4_danoextraataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-O1xDW7EtOTfNlgE4npm"
+            },
+            {
+                "name": "repeating_attacks_-O1xDTMsq483KGzFKJp4_nomeataque",
+                "current": "Adaga nas costas + dano elétrico",
+                "max": "",
+                "id": "-O1xDYTGzMRV-ZbuJP-O"
+            },
+            {
+                "name": "repeating_attacks_-O1xDTMsq483KGzFKJp4_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-O1xDcoDCGlcfhZ1IZFA"
+            },
+            {
+                "name": "charnivel",
+                "current": "9",
+                "max": "",
+                "id": "-O271u8EDN3D2kiGXb7v"
+            },
+            {
+                "name": "ladinagemoutros",
+                "current": "1",
+                "max": "",
+                "id": "-O27C6_mSN80Q5jB22YP"
+            },
+            {
+                "name": "repeating_equipment_-O27C9xmyZWN6hGi7owg_equipname",
+                "current": "Luva de Pelica",
+                "max": "",
+                "id": "-O27CB2Pk2ye6sNWvdT7"
+            },
+            {
+                "name": "repeating_equipment_-O27C9xmyZWN6hGi7owg_equipslot",
+                "current": "0",
+                "max": "",
+                "id": "-O27CBvIXHuRRD_0FNz2"
+            },
+            {
+                "name": "repeating_equipment_-O27C9xmyZWN6hGi7owg_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O27CBwg1upwyPlV48M9"
+            },
+            {
+                "name": "repeating_equipment_-O1mbCFGmcDKQt30kPxE_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O27CC9Y6TsVF2Io-OK_"
+            },
+            {
+                "name": "repeating_equipment_-O1mb9g7UnA02Vh0kaTz_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O27CCmwLrQhGg2F3DJ2"
+            },
+            {
+                "name": "repeating_equipment_-O1nRqHfX9K-Tge9UV5B_sobrevivencia_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-O27CDYgo8XS97PzfDBN"
+            },
+            {
+                "name": "nobreza_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O2Lffo9vleM3a1RQy2k"
+            },
+            {
+                "name": "religiao_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-O2LgoCZmGtJGK-uzWnB"
+            },
+            {
+                "name": "repeating_equipment_-O2acZBHDvnFIaelFCnp_equipname",
+                "current": "Símbolo Sagrado Tanna-Toh",
+                "max": "",
+                "id": "-O2acaZ38MRPZ4lni1fl"
+            },
+            {
+                "name": "repeating_equipment_-O2acZBHDvnFIaelFCnp_equipslot",
+                "current": "0",
+                "max": "",
+                "id": "-O2acaxBhYGSrfVP_O50"
+            },
+            {
+                "name": "repeating_equipment_-O2acZBHDvnFIaelFCnp_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O2acrj6PSe-10n9bVA2"
+            },
+            {
+                "name": "iniciativaoutros",
+                "current": "0",
+                "max": "",
+                "id": "-O2uak_waGUw5lVisOQH"
+            },
+            {
+                "name": "repeating_abilities_-O2un0zhB7ZCCUShDVCL_nameability",
+                "current": "=========================",
+                "max": "",
+                "id": "-O2un2FTo_YSmnZ8RLdc"
+            },
+            {
+                "name": "repeating_abilities_-O2un3HZb54gqQf5Il87_nameability",
+                "current": "CLASSE: MAGO",
+                "max": "",
+                "id": "-O2un5fidXDbWcvk9HXa"
+            },
+            {
+                "name": "repeating_abilities_-O2unKOFskD2ji9woJkD_nameability",
+                "current": "Caminho do Arcanista: Mago",
+                "max": "",
+                "id": "-O2unMOn_VMDsE-Bcd3H"
+            },
+            {
+                "name": "repeating_abilities_-O2unKOFskD2ji9woJkD_abilitydescription",
+                "current": "A magia é um poder incrível, capaz de alterar a realidade. Esse poder tem fontes distintas e cada uma opera conforme suas próprias regras.\n\nVocê lança magias através de estudo e memorização de fórmulas arcanas. Você só pode lançar magias memorizadas; suas outras magias não podem ser lançadas, mesmo que você tenha pontos de mana para tal. Para memorizar magias, você precisa estudar seu grimório por uma hora. Quando faz isso, escolhe metade das magias que conhece (por exemplo, se conhece 7 magias, escolhe 3). Essas serão suas magias memorizadas. Você pode memorizar magias uma vez por dia. Caso não possa estudar (por não ter tempo, por ter perdido o grimório...), não poderá trocar suas magias memorizadas. Um grimório tem as mesmas estatísticas de um foco (veja acima) e pode ser recuperado da mesma forma. Você começa com uma magia adicional (para um total de 4) e, sempre que ganha acesso a um novo círculo de magias, aprende uma magia adicional daquele círculo. Seu atributo-chave para magias é Inteligência.",
+                "max": "",
+                "id": "-O2unQP0yFY088D2auRj"
+            },
+            {
+                "name": "repeating_abilities_-O2unfIJ3ZFbeEAr7oQE_nameability",
+                "current": "Magias",
+                "max": "",
+                "id": "-O2ungQw2rXLurXNnH7f"
+            },
+            {
+                "name": "repeating_abilities_-O2unfIJ3ZFbeEAr7oQE_abilitydescription",
+                "current": "Você pode lançar magias arcanas de 1º círculo. A cada quatro níveis, pode lançar magias de um círculo maior (2º círculo no 5º nível, 3º círculo no 9º nível e assim por diante).\n\nVocê começa com três magias de 1º círculo. A cada nível, aprende uma magia de qualquer círculo que possa lançar.\n\nSeu atributo-chave para lançar magias é definido pelo seu Caminho (veja acima) e você soma o bônus do atributo-chave no seu total de PM. Veja o Capítulo 4 para as regras de magia.",
+                "max": "",
+                "id": "-O2unghnTPfXVISJD1H1"
+            },
+            {
+                "name": "repeating_spells1_-O2unnSyUArGl1e2IxFy_namespell",
+                "current": "Adaga Mental (Mago 1) ",
+                "max": "",
+                "id": "-O2unrK5bs4rTz6pl4h0"
+            },
+            {
+                "name": "repeating_spells1_-O2unrjyhe4sYwEUE-o0_namespell",
+                "current": "Armadura Arcana (Mago 1) ",
+                "max": "",
+                "id": "-O2unt9qmhuVt_QlADHP"
+            },
+            {
+                "name": "repeating_spells1_-O2untK9UJu7uKELoE0d_namespell",
+                "current": "Primor Atlético (Mago 1) *",
+                "max": "",
+                "id": "-O2unwcNBjRbTM5b-KUI"
+            },
+            {
+                "name": "repeating_spells1_-O2unwnjse4KxxN3Nrw9_namespell",
+                "current": "Visão Mística (Mago 1) *",
+                "max": "",
+                "id": "-O2uo-WygxN8AtdnPvWh"
+            },
+            {
+                "name": "repeating_spells1_-O2unnSyUArGl1e2IxFy_spelltipo",
+                "current": "Encantamento",
+                "max": "",
+                "id": "-O2uo462AHf2k_r5JndO"
+            },
+            {
+                "name": "repeating_spells1_-O2unnSyUArGl1e2IxFy_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-O2uo4u0uwec86Eu59DJ"
+            },
+            {
+                "name": "repeating_spells1_-O2unnSyUArGl1e2IxFy_spellalcance",
+                "current": "curto",
+                "max": "",
+                "id": "-O2uo7E--l99QvQ_xh9w"
+            },
+            {
+                "name": "repeating_spells1_-O2unnSyUArGl1e2IxFy_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-O2uo7wsornuLnqsXgrp"
+            },
+            {
+                "name": "repeating_spells1_-O2unnSyUArGl1e2IxFy_spellalvoarea",
+                "current": "1 criatura",
+                "max": "",
+                "id": "-O2uo8qk-t5YWqfNQ7w9"
+            },
+            {
+                "name": "repeating_spells1_-O2unnSyUArGl1e2IxFy_spellresistencia",
+                "current": "Vontade parcial.",
+                "max": "",
+                "id": "-O2uo9hGUzCd8zwEzrG6"
+            },
+            {
+                "name": "repeating_spells1_-O2unnSyUArGl1e2IxFy_spelldescription",
+                "current": "Você manifesta e dispara uma adaga imaterial contra a mente do alvo, que sofre [[2d6]] pontos de dano psíquico e fica atordoado por uma rodada. Se passar no teste de resistência, sofre apenas metade do dano e evita a condição. Uma criatura só pode ficar atordoada por esta magia uma vez por cena.\n\n+1 PM: você lança a magia sem gesticular ou pronunciar palavras (o que permite lançar esta magia de armadura) e a adaga se torna invisível. Se o alvo falhar no teste de resistência, não percebe que você lançou uma magia contra ele.\n\n+2 PM: muda a duração para um dia. Além do normal, você “finca” a adaga na mente do alvo. Enquanto a magia durar, você sabe a direção e localização do alvo, desde que ele esteja no mesmo mundo.\n\n+2 PM: aumenta o dano em +[[1d6]].",
+                "max": "",
+                "id": "-O2uoB5lbGcSrlHLvmxy"
+            },
+            {
+                "name": "repeating_spells1_-O2unrjyhe4sYwEUE-o0_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-O2uoEguu5qppBYV4fcK"
+            },
+            {
+                "name": "repeating_spells1_-O2unrjyhe4sYwEUE-o0_spelltipo",
+                "current": "Abjuração",
+                "max": "",
+                "id": "-O2uoGNPTIcE-gx6vPf7"
+            },
+            {
+                "name": "repeating_spells1_-O2unrjyhe4sYwEUE-o0_spellalcance",
+                "current": "pessoal",
+                "max": "",
+                "id": "-O2uoHEXAuFJ4xzmdA4Y"
+            },
+            {
+                "name": "repeating_spells1_-O2unrjyhe4sYwEUE-o0_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-O2uoI6PeuKc2Ysxi2Kk"
+            },
+            {
+                "name": "repeating_spells1_-O2unrjyhe4sYwEUE-o0_spellalvoarea",
+                "current": "você",
+                "max": "",
+                "id": "-O2uoIhOrEd9baZzac9E"
+            },
+            {
+                "name": "repeating_spells1_-O2unrjyhe4sYwEUE-o0_spellresistencia",
+                "current": "nenhuma",
+                "max": "",
+                "id": "-O2uoJKnRz3ehZIRMniS"
+            },
+            {
+                "name": "repeating_spells1_-O2unrjyhe4sYwEUE-o0_spelldescription",
+                "current": "Esta magia cria uma película protetora invisível, mas tangível, fornecendo +5 na Defesa. Esse bônus é cumulativo com outras magias, mas não com bônus fornecido por armaduras.\n\n+1 PM: muda a execução para reação. Em vez do normal, quando sofre um ataque, você cria um escudo mágico que fornece +5 na Defesa contra esse ataque (cumulativo com o bônus do efeito básico desta magia e de armaduras).\n\n+2 PM: aumenta o bônus na Defesa em +1.\n\n+2 PM: muda a duração para um dia.",
+                "max": "",
+                "id": "-O2uoKSnKrJDLkd5WMM9"
+            },
+            {
+                "name": "repeating_spells1_-O2untK9UJu7uKELoE0d_spelltipo",
+                "current": "Transmutação",
+                "max": "",
+                "id": "-O2uoU0RBqqu1tZmkJfh"
+            },
+            {
+                "name": "repeating_spells1_-O2untK9UJu7uKELoE0d_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-O2uoUsZlY57o0Atmzrk"
+            },
+            {
+                "name": "repeating_spells1_-O2untK9UJu7uKELoE0d_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-O2uoVaJLNdPm6Yy65dQ"
+            },
+            {
+                "name": "repeating_spells1_-O2untK9UJu7uKELoE0d_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-O2uoWF3fktXLxcje5L6"
+            },
+            {
+                "name": "repeating_spells1_-O2untK9UJu7uKELoE0d_spellalvoarea",
+                "current": "1 criatura",
+                "max": "",
+                "id": "-O2uoXAJb1VQgTVMgC12"
+            },
+            {
+                "name": "repeating_spells1_-O2untK9UJu7uKELoE0d_spellresistencia",
+                "current": "nenhuma",
+                "max": "",
+                "id": "-O2uoXoZLJIOsPY7_fn5"
+            },
+            {
+                "name": "repeating_spells1_-O2untK9UJu7uKELoE0d_spelldescription",
+                "current": "Você modifica os limites físicos do alvo, que recebe deslocamento +9m e +10 em testes de Atletismo.\n\n+1 PM: além do normal, o alvo recebe um bônus adicional de +20 em testes de Atletismo para saltar (para um bônus total de +30).\n\n+1 PM: além do normal, o alvo pode escalar paredes e tetos sem precisar fazer testes de Atletismo. Para isso, precisa estar com as mãos livres, mas pode usar uma única mão se ficar parado no lugar. O alvo não fica desprevenido enquanto escala.\n\n+1 PM: muda a execução para ação de movimento, o alcance para pessoal, o alvo para você e a duração para instantânea. Você salta muito alto e pousa em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua arma causa um dado extra de dano do mesmo tipo durante este ataque.\n\n+3 PM: além do normal, ao fazer testes de perícias baseadas em Força, Destreza ou Constituição, o alvo pode rolar dois dados e escolher o melhor. Não afeta testes de ataque ou resistência. Requer 2º círculo.",
+                "max": "",
+                "id": "-O2uoYYKUYSrm50RMDpW"
+            },
+            {
+                "name": "repeating_spells1_-O2unwnjse4KxxN3Nrw9_spelltipo",
+                "current": "Adivinhação",
+                "max": "",
+                "id": "-O2uobF_ocfTMc-x4auS"
+            },
+            {
+                "name": "repeating_spells1_-O2unwnjse4KxxN3Nrw9_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-O2uobrD1Y84A-raBjzL"
+            },
+            {
+                "name": "repeating_spells1_-O2unwnjse4KxxN3Nrw9_spellalcance",
+                "current": "pessoal",
+                "max": "",
+                "id": "-O2uocg_U83_97WlKaIo"
+            },
+            {
+                "name": "repeating_spells1_-O2unwnjse4KxxN3Nrw9_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-O2uodIqhi0fTw-R8pw_"
+            },
+            {
+                "name": "repeating_spells1_-O2unwnjse4KxxN3Nrw9_spellalvoarea",
+                "current": "você",
+                "max": "",
+                "id": "-O2uoe1qm-W_vx_3MlXS"
+            },
+            {
+                "name": "repeating_spells1_-O2unwnjse4KxxN3Nrw9_spellresistencia",
+                "current": "nenhuma",
+                "max": "",
+                "id": "-O2uoec5A4amtDyVFsk_"
+            },
+            {
+                "name": "repeating_spells1_-O2unwnjse4KxxN3Nrw9_spelldescription",
+                "current": "Seus olhos brilham com uma luz azul e passam a enxergar auras mágicas. Este efeito é similar ao uso de Misticismo para detectar magia, mas você detecta todas as auras mágicas em alcance médio e recebe todas as informações sobre elas sem gastar ações. Além disso, você pode gastar uma ação de movimento para descobrir se uma criatura que possa perceber em alcance médio é capaz de lançar magias e qual a aura gerada pelas magias de círculo mais alto que ela pode lançar.\n\n+1 PM: recebe visão no escuro.\n\n+2 PM: muda a duração para um dia.\n\n+2 PM: também pode enxergar objetos e criaturas invisíveis. Eles aparecem como formas translúcidas.",
+                "max": "",
+                "id": "-O2uog66eC3N8UY0vdzz"
+            },
+            {
+                "name": "repeating_abilities_-O2uqQem-XJL9faA0mph_nameability",
+                "current": "Magias estudadas com *",
+                "max": "",
+                "id": "-O2uqSQ2qjZ3YR71529k"
+            },
+            {
+                "name": "manatemp",
+                "current": "0",
+                "max": "",
+                "id": "-O5KqJWgNfYX3-Zfeudf"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "6",
+                "max": "",
+                "id": "-O6HvQzr6U-PSmKvwQE4"
+            },
+            {
+                "name": "repeating_powers_-O6HzzQ4rkvd2zXBWQ3F_powerdescription",
+                "current": "21 - suspeitei que a névoa tinha alguma poeira de encantamento",
+                "max": "",
+                "id": "-O6HzzsPeUN1dpxtbRn9"
+            },
+            {
+                "name": "repeating_powers_-O6HzzQ4rkvd2zXBWQ3F_namepower",
+                "current": "21 no forte Calvin",
+                "max": "",
+                "id": "-O6I--zPs0Tr8qe7KoRc"
+            },
+            {
+                "name": "repeating_equipment_-O1mbDp05mTPR3kibz8r_equipquantity",
+                "current": "1",
+                "max": "",
+                "id": "-O6I346k_xeIKfQzmdEq"
+            },
+            {
+                "name": "repeating_powers_-O6IMD5yJkfCHIQvQqfN_namepower",
+                "current": "Rolamento Defensivo (Ladino 2 PJ 3)",
+                "max": "",
+                "id": "-O6IMHQ-UPzsIB6MPXpl"
+            },
+            {
+                "name": "repeating_abilities_-O6IMHhkecbFf1xCRYGK_nameability",
+                "current": "Evasão (2)",
+                "max": "",
+                "id": "-O6IMJ5krBVTIdVbKqoc"
+            },
+            {
+                "name": "repeating_abilities_-O6IMHhkecbFf1xCRYGK_abilitydescription",
+                "current": "A partir do 2º nível, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, você não sofre dano algum se passar. Você ainda sofre dano normal se falhar no teste de Reflexos. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel.",
+                "max": "",
+                "id": "-O6IMVU9XRSG96DgRaw8"
+            },
+            {
+                "name": "repeating_powers_-O6IMD5yJkfCHIQvQqfN_powerdescription",
+                "current": "Sempre que sofre dano, você pode gastar 2 PM para reduzir esse dano à metade. Após usar este poder, você fica caído. Pré-requisito: treinado em Reflexos.",
+                "max": "",
+                "id": "-O6IMe-y6Mw42Z-6C4Si"
+            },
+            {
+                "name": "reflexosoutros",
+                "current": "5",
+                "max": "",
+                "id": "-O7LA6Mk1CQOoax1mkkP"
+            },
+            {
+                "name": "armaduradefesa2",
+                "current": "0",
+                "max": "",
+                "id": "-OAnO4g1UIXdmxrbgrbp"
+            },
+            {
+                "name": "repeating_powers_-OKw94KWyUySNDCcxPe6_namepower",
+                "current": "Foco em Perícia Conhecimento (Mago 2 PJ 4 )",
+                "max": "",
+                "id": "-OKw97gCYDqIxzvWVvBv"
+            },
+            {
+                "name": "repeating_powers_-OKw94KWyUySNDCcxPe6_powerdescription",
+                "current": "Escolha uma perícia. Quando faz um teste dessa perícia, você pode gastar 1 PM para rolar dois dados e usar o melhor resultado. Você pode escolher este poder outras vezes para perícias diferentes. Este poder não pode ser aplicado em Luta e Pontaria (mas veja Foco em Arma). Pré-requisito: treinado na perícia escolhida.",
+                "max": "",
+                "id": "-OKw9IpxsyS_ebvtGjkg"
+            },
+            {
+                "name": "repeating_spells1_-OKw9MzxPNeHK3nt5Ngf_namespell",
+                "current": "Leque Cromático (Mago 2) ",
+                "max": "",
+                "id": "-OKw9PIyTWrT-UvzFW9Z"
+            },
+            {
+                "name": "repeating_spells1_-OKw9MzxPNeHK3nt5Ngf_spelltipo",
+                "current": "ilusão",
+                "max": "",
+                "id": "-OKw9TKhYL7Ov5IhnKj7"
+            },
+            {
+                "name": "repeating_spells1_-OKw9MzxPNeHK3nt5Ngf_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-OKw9U2hF-zShnW5yNB5"
+            },
+            {
+                "name": "repeating_spells1_-OKw9MzxPNeHK3nt5Ngf_spellalcance",
+                "current": "pessoal",
+                "max": "",
+                "id": "-OKw9UdpQSDDm5MQzajO"
+            },
+            {
+                "name": "repeating_spells1_-OKw9MzxPNeHK3nt5Ngf_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-OKw9Vjpwfzy7wWQ0lom"
+            },
+            {
+                "name": "repeating_spells1_-OKw9MzxPNeHK3nt5Ngf_spellalvoarea",
+                "current": "cone 4,5m",
+                "max": "",
+                "id": "-OKw9Wn_oZqbitUUgcgs"
+            },
+            {
+                "name": "repeating_spells1_-OKw9MzxPNeHK3nt5Ngf_spellresistencia",
+                "current": "vontade parcial",
+                "max": "",
+                "id": "-OKw9Y8aKi3lpJbU6YU6"
+            },
+            {
+                "name": "repeating_spells1_-OKw9MzxPNeHK3nt5Ngf_spelldescription",
+                "current": "Um cone de luzes brilhantes surge das suas mãos, deixando os animais e humanoides na área atordoados por 1 rodada e ofuscados pela cena. Caso passem na resistência, não ficam atordoados e não podem mais ser atordoados por esta magia até o fim da cena. Esta magia não afeta criaturas cegas.\n\n+2 PM: além do normal, as criaturas afetadas ficam vulneráveis pela cena.\n\n+2 PM: também afeta espíritos e monstros na área. Requer 2º círculo.\n\n+5 PM: também afeta construtos, espíritos, monstros e mortos-vivos na área. Requer 3º círculo.",
+                "max": "",
+                "id": "-OKw9eDwtNkp-iHZsD55"
+            },
+            {
+                "name": "repeating_powers_-OjHjysbjDslkK-XHw2V_namepower",
+                "current": "Magia Discreta (Mago 3 PJ 5)",
+                "max": "",
+                "id": "-OjHk0R5zuRI0sM_Pq0U"
+            },
+            {
+                "name": "repeating_powers_-OjHkCvUPUDEI8imVU5q_namepower",
+                "current": "Aumento INT (Mago 4 PJ 6)",
+                "max": "",
+                "id": "-OjHkGKa2u3wIcMZpC7t"
+            },
+            {
+                "name": "repeating_powers_-OjHkGUEq4SREyjxA4aQ_namepower",
+                "current": "Contramágica Aprimorada (Mago 5 PJ 7)",
+                "max": "",
+                "id": "-OjHkNBbgC3P1dhZd-S4"
+            },
+            {
+                "name": "repeating_spells1_-OjHkNRT0QD6rZmC5ITn_namespell",
+                "current": "Arma Mágica (Mago 3) ",
+                "max": "",
+                "id": "-OjHkQB6jhknBEyPIV9A"
+            },
+            {
+                "name": "repeating_spells1_-OjHkQML1iSDH1kXZmPw_namespell",
+                "current": "Resistência a Energia (Mago 4)",
+                "max": "",
+                "id": "-OjHkT9b1chrCNT3yWDa"
+            },
+            {
+                "name": "repeating_spells2_-OjHkTMiL9T8yFzobNTm_namespell",
+                "current": "Velocidade (Mago 5) *",
+                "max": "",
+                "id": "-OjHkVKTKhmWrKcGpIiT"
+            },
+            {
+                "name": "repeating_spells2_-OjHkVWa05J4LbDyZfOt_namespell",
+                "current": "Dissipar Magia (Mago 5) *",
+                "max": "",
+                "id": "-OjHkY30Ip0Ya5m3ZGCf"
+            },
+            {
+                "name": "repeating_powers_-OjHkCvUPUDEI8imVU5q_powerdescription",
+                "current": "Aumentou INT e assim obteve ofício escriba",
+                "max": "",
+                "id": "-OjHkssiwprTNDqlAvUk"
+            },
+            {
+                "name": "repeating_powers_-OjHkGUEq4SREyjxA4aQ_powerdescription",
+                "current": "Uma vez por rodada, você pode fazer uma contramágica como uma reação (veja a página 173). Pré-requisito: Dissipar Magia.",
+                "max": "",
+                "id": "-OjHkwfyVWQtijRtQ6PU"
+            },
+            {
+                "name": "repeating_powers_-OjHjysbjDslkK-XHw2V_powerdescription",
+                "current": "Você lança a magia sem gesticular e falar, usando apenas concentração. Isso permite lançar magias com as mãos presas, amordaçado etc. Também permite lançar magias arcanas usando armadura sem teste de Misticismo. Outros personagens só percebem que você lançou uma magia se passarem num teste de Misticismo (CD 20). Custo: +2 PM",
+                "max": "",
+                "id": "-OjHl2558yUP12nAWyk9"
+            },
+            {
+                "name": "repeating_spells1_-OjHkNRT0QD6rZmC5ITn_spelltipo",
+                "current": "transmutação",
+                "max": "",
+                "id": "-OjHl6Tp8Ej57L4tj90k"
+            },
+            {
+                "name": "repeating_spells1_-OjHkNRT0QD6rZmC5ITn_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-OjHl7GSvJ17764uft0Q"
+            },
+            {
+                "name": "repeating_spells1_-OjHkNRT0QD6rZmC5ITn_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-OjHl8TxnxSa7hLMzsRU"
+            },
+            {
+                "name": "repeating_spells1_-OjHkNRT0QD6rZmC5ITn_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-OjHl97xM-33JuL5j3ws"
+            },
+            {
+                "name": "repeating_spells1_-OjHkNRT0QD6rZmC5ITn_spellalvoarea",
+                "current": "1 arma empunhada",
+                "max": "",
+                "id": "-OjHlA3KA5xEohJYzgnC"
+            },
+            {
+                "name": "repeating_spells1_-OjHkNRT0QD6rZmC5ITn_spelldescription",
+                "current": "A arma fornece +1 nos testes de ataque e rolagens de dano e é considerada mágica (não cumulativo com bônus de encantos). Caso você esteja empunhando a arma, pode usar seu atributo-chave de magias em vez do atributo original nos testes de ataque (não cumulativo com efeitos que somam este atributo).\n\n+2 PM: aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n\n+2 PM: a arma passa a causar +1d6 de dano de ácido, eletricidade, fogo ou frio, escolhido no momento em que a magia é lançada.",
+                "max": "",
+                "id": "-OjHlHVavYFRnG9w1nHP"
+            },
+            {
+                "name": "repeating_spells1_-OjHkQML1iSDH1kXZmPw_spelltipo",
+                "current": "abjiração",
+                "max": "",
+                "id": "-OjHlL0V6TsT8xu9nE-V"
+            },
+            {
+                "name": "repeating_spells1_-OjHkQML1iSDH1kXZmPw_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-OjHlLfK_cPN2LxppDuJ"
+            },
+            {
+                "name": "repeating_spells1_-OjHkQML1iSDH1kXZmPw_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-OjHlMP4bYztuOf01AJ8"
+            },
+            {
+                "name": "repeating_spells1_-OjHkQML1iSDH1kXZmPw_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-OjHlMvhlO2BTcU0okRb"
+            },
+            {
+                "name": "repeating_spells1_-OjHkQML1iSDH1kXZmPw_spellalvoarea",
+                "current": "1 criatura",
+                "max": "",
+                "id": "-OjHlNipOQ2shTVpaux9"
+            },
+            {
+                "name": "repeating_spells1_-OjHkQML1iSDH1kXZmPw_spelldescription",
+                "current": "Ao lançar esta magia, escolha entre ácido, eletricidade, fogo, frio, luz ou trevas. O alvo recebe redução de dano 10 contra o tipo de dano escolhido.\n\n+2 PM: aumenta a redução de dano em +5.\n\n+2 PM: muda a duração para 1 dia. Requer 2º círculo.\n\n+5 PM: muda o alcance para curto e o alvo para criaturas escolhidas. Requer 3º círculo.\n\n+5 PM: muda o efeito para redução de dano contra todos os tipos listados na magia. Requer 3º círculo.\n\n+9 PM: muda o efeito para imunidade a um tipo listado na magia. Requer 4º círculo.",
+                "max": "",
+                "id": "-OjHlVkUzFNTr9bbPHtg"
+            },
+            {
+                "name": "repeating_spells2_-OjHkTMiL9T8yFzobNTm_spelltipo",
+                "current": "transmutação",
+                "max": "",
+                "id": "-OjHlZe5bURABFUcbKzd"
+            },
+            {
+                "name": "repeating_spells2_-OjHkTMiL9T8yFzobNTm_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-OjHl_LC18D31djLWqSH"
+            },
+            {
+                "name": "repeating_spells2_-OjHkTMiL9T8yFzobNTm_spellalcance",
+                "current": "curto",
+                "max": "",
+                "id": "-OjHnjgPzUcBtBHrWquf"
+            },
+            {
+                "name": "repeating_spells2_-OjHkVWa05J4LbDyZfOt_spelltipo",
+                "current": "abjuração",
+                "max": "",
+                "id": "-OjHnrijV40TiSl7XUWn"
+            },
+            {
+                "name": "repeating_spells2_-OjHkVWa05J4LbDyZfOt_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-OjHo2Bizm4GhCP7spts"
+            },
+            {
+                "name": "repeating_spells2_-OjHkVWa05J4LbDyZfOt_spellalcance",
+                "current": "médio",
+                "max": "",
+                "id": "-OjHo2TaS2Wu_w5zDxvL"
+            },
+            {
+                "name": "repeating_spells2_-OjHkVWa05J4LbDyZfOt_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-OjHo3Zik5YDEi7W9wjQ"
+            },
+            {
+                "name": "repeating_spells2_-OjHkVWa05J4LbDyZfOt_spellalvoarea",
+                "current": "1 criatura ou um objeto mágico ou esfera com 3m de raio",
+                "max": "",
+                "id": "-OjHo8mHCJtd5gFA7a9_"
+            },
+            {
+                "name": "repeating_spells2_-OjHkVWa05J4LbDyZfOt_spelldescription",
+                "current": "Você dissipa outras magias que estejam ativas, como se sua duração tivesse acabado. Note que efeitos de magias instantâneas não podem ser dissipados (não se pode dissipar uma Bola de Fogo ou Relâmpago depois que já causaram dano...). Se lançar essa magia em uma criatura ou área, faça um teste de Misticismo; você dissipa as magias com CD igual ou menor que o resultado do teste. Se lançada contra um item mágico, o transforma em um item mundano por 1d6 rodadas (sem teste de resistência).\n\n+12 PM: muda a área para esfera com 9m de raio. Em vez do normal, cria um efeito de disjunção. Todas as magias na área são automaticamente dissipadas e todos os itens mágicos na área, exceto aqueles que você estiver carregando, viram itens mundanos por uma cena (com direito a um teste de Vontade para evitar esse efeito). Requer 5º círculo.",
+                "max": "",
+                "id": "-OjHoJbNZuom-cb9EmY2"
+            },
+            {
+                "name": "repeating_spells2_-OjHkTMiL9T8yFzobNTm_spellduracao",
+                "current": "sustentada",
+                "max": "",
+                "id": "-OjHoP0TOPFyPuziFJdc"
+            },
+            {
+                "name": "repeating_spells2_-OjHkTMiL9T8yFzobNTm_spellalvoarea",
+                "current": "1 criatura",
+                "max": "",
+                "id": "-OjHoPjD0NZBXlofEXwq"
+            },
+            {
+                "name": "repeating_spells2_-OjHkTMiL9T8yFzobNTm_spelldescription",
+                "current": "O alvo pode realizar uma ação padrão ou de movimento adicional por turno. Esta ação não pode ser usada para lançar magias e ativar engenhocas. +0 PM: muda a duração para cena. A ação adicional que você pode fazer é apenas de movimento. Uma criatura só pode receber uma ação adicional por turno como efeito de Velocidade.\n\n+7 PM: muda o alvo para criaturas escolhidas no alcance. Requer 4º círculo. \n\n+7 PM: muda o alcance para pessoal e o alvo para você. Você acelera sua mente, além de seu corpo. A ação adicional pode ser usada para lançar magias e ativar engenhocas. Requer 4º círculo.",
+                "max": "",
+                "id": "-OjHom1ExO8lpv2wLYtx"
+            },
+            {
+                "name": "repeating_powers_-OkPW1qRp3lmAnRqPYl-_namepower",
+                "current": "Golpe Semântico (Treino 20260809)",
+                "max": "",
+                "id": "-OkPW4hQiaODkBPYAWCK"
+            },
+            {
+                "name": "fortitudeoutros",
+                "current": "1",
+                "max": "",
+                "id": "-OkPZYUxLmUEtfT_ULbM"
+            },
+            {
+                "name": "furtividadeoutros",
+                "current": "5",
+                "max": "",
+                "id": "-OlXaPAcNzIEnMt_MD_o"
+            },
+            {
+                "name": "repeating_skills_-OlXyWNYZErx9Z33GJSl_periciaextratreinada",
+                "current": "1",
+                "max": "",
+                "id": "-OlXyWgZF_-MqbB8u3ke"
+            },
+            {
+                "name": "repeating_skills_-OlXyWNYZErx9Z33GJSl_periciaextra",
+                "current": "Escriba",
+                "max": "",
+                "id": "-OlXyY-vkHPwbMrJelT1"
+            },
+            {
+                "name": "repeating_skills_-OlXyWNYZErx9Z33GJSl_periciaextraatributo2",
+                "current": "@{int_mod} + @{condicaopermental}",
+                "max": "",
+                "id": "-OlXyYDJB2j7KD9vAVr-"
+            },
+            {
+                "name": "repeating_equipment_-OlXzBdRFXUqrW8JV5rT_equipquantity",
+                "current": "3",
+                "max": "",
+                "id": "-OlXzCAfZ-p-w_rXHYob"
+            },
+            {
+                "name": "repeating_equipment_-OlXzBdRFXUqrW8JV5rT_equipname",
+                "current": "Instrumentos de ofício* alquimia",
+                "max": "",
+                "id": "-OlXzDe2L8Gmiz1LjXU4"
+            },
+            {
+                "name": "repeating_equipment_-OlXzBdRFXUqrW8JV5rT_equipslot",
+                "current": "0",
+                "max": "",
+                "id": "-OlXzE-YkR_UxnFkLLsA"
+            },
+            {
+                "name": "repeating_equipment_-OlY90Lk71dWnxJTZyR9_equipquantity",
+                "current": "2",
+                "max": "",
+                "id": "-OlY90sMnsLWAckek9k3"
+            },
+            {
+                "name": "repeating_equipment_-OlY90Lk71dWnxJTZyR9_equipname",
+                "current": "curar ferimentos",
+                "max": "",
+                "id": "-OlY91XzpuuEB87oRTCv"
+            },
+            {
+                "name": "repeating_equipment_-OlY90Lk71dWnxJTZyR9_equipslot",
+                "current": "0.5",
+                "max": "",
+                "id": "-OlY91wszlwjhrCGD24Z"
+            },
+            {
+                "name": "repeating_equipment_-OlY9Gb1UZQvalUE7ep1_equipname",
+                "current": "pó do desaparecimento",
+                "max": "",
+                "id": "-OlY9IDJor0h7rVTbcsC"
+            },
+            {
+                "name": "repeating_equipment_-OlY9Gb1UZQvalUE7ep1_equipslot",
+                "current": "0.5",
+                "max": "",
+                "id": "-OlY9Ignjn-We4TnQQL7"
+            },
+            {
+                "name": "atletismooutros",
+                "current": "0",
+                "max": "",
+                "id": "-OlgmLD-oF2ljoO3N8kH"
+            },
+            {
+                "name": "repeating_equipment_-O1mbCFGmcDKQt30kPxE_equipslot",
+                "current": "0",
+                "max": "",
+                "id": "-OoS18Uj9XN5MjuzuB5O"
+            },
+            {
+                "name": "repeating_equipment_-OlY9Gb1UZQvalUE7ep1_equipquantity",
+                "current": "0",
+                "max": "",
+                "id": "-OrA7DY0s5LXlhuXsGzR"
+            },
+            {
+                "name": "diplomaciaoutros",
+                "current": "0",
+                "max": "",
+                "id": "-OrAcuCTa2FQ2IazazUL"
+            },
+            {
+                "name": "repeating_powers_-OrAd2kMCa00FuNBrJYh_namepower",
+                "current": "Sorriso sob pressão (Sessão 26/04/2026)",
+                "max": "",
+                "id": "-OrAd7Ji-tidRp8CfOLv"
+            },
+            {
+                "name": "repeating_powers_-OrAd2kMCa00FuNBrJYh_powerdescription",
+                "current": "Toda vez que você precisa tirar mais de 10 em um teste de diplomacia, tem +2 nesse teste.",
+                "max": "",
+                "id": "-OrAdESDgxFGSbzvgCSz"
+            },
+            {
+                "name": "repeating_powers_-OrAe3dEn-NSk5HCZZQf_namepower",
+                "current": "Surto Heroico (Ladino 3 PJ 8)",
+                "max": "",
+                "id": "-OrAeATFgFcKUlNWGXbE"
+            },
+            {
+                "name": "repeating_powers_-OrAe3dEn-NSk5HCZZQf_powerdescription",
+                "current": "Uma vez por rodada, você pode gastar 5 PM para realizar uma ação padrão ou de movimento adicional.",
+                "max": "",
+                "id": "-OrAe_Viqn-Ar1FEbT0V"
+            },
+            {
+                "name": "repeating_equipment_-OtQNSOdmKZuzDSXZ07I_equipname",
+                "current": "licor de wynna 3d6 de mana",
+                "max": "",
+                "id": "-OtQNUMV52fyPn-tsIII"
+            },
+            {
+                "name": "repeating_equipment_-OtQNSOdmKZuzDSXZ07I_equipslot",
+                "current": "0.5",
+                "max": "",
+                "id": "-OtQNUsUmZx8-T16_b7V"
+            },
+            {
+                "name": "repeating_equipment_-OtQbdvINZaR3AnjoyHt_equipname",
+                "current": "ábaco",
+                "max": "",
+                "id": "-OtQbeo9zAz2jhFrNTnW"
+            },
+            {
+                "name": "repeating_equipment_-OtQbdvINZaR3AnjoyHt_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-OtQbf9mjz9LDihQlObI"
+            },
+            {
+                "name": "armadurapenalidade1",
+                "current": "0",
+                "max": "",
+                "id": "-OtQkYd-WVy1VFVzuiLS"
+            },
+            {
+                "name": "repeating_attacks_-O1mbrLUNfaw1n92i5cy_bonusataque",
+                "current": "2",
+                "max": "",
+                "id": "-OvfOIb6aL24-t40eVUS"
+            },
+            {
+                "name": "repeating_attacks_-OvfOQd9mmU71xaeohl0_nomeataque",
+                "current": "Adaga arma mágica 1 e ataque furtivo flanqueando",
+                "max": "",
+                "id": "-OvfOTmc7o24zktHduks"
+            },
+            {
+                "name": "repeating_attacks_-OvfOQd9mmU71xaeohl0_bonusataque",
+                "current": "2",
+                "max": "",
+                "id": "-OvfOUAMTTFSPhM4VHl7"
+            },
+            {
+                "name": "repeating_attacks_-OvfOQd9mmU71xaeohl0_danoataque",
+                "current": "1d4",
+                "max": "",
+                "id": "-OvfOW0q6cpLAxCji08y"
+            },
+            {
+                "name": "repeating_attacks_-OvfOQd9mmU71xaeohl0_danocriticoataque",
+                "current": "1d4 + 1d4 + 0 + 0",
+                "max": "",
+                "id": "-OvfOW2ji2-Klolqppvk"
+            },
+            {
+                "name": "repeating_attacks_-OvfOQd9mmU71xaeohl0_danoextraataque",
+                "current": "3d6",
+                "max": "",
+                "id": "-OvfOXAT-5qWFCZEGo4H"
+            },
+            {
+                "name": "repeating_attacks_-OvfOQd9mmU71xaeohl0_dadoextraataque",
+                "current": "0",
+                "max": "",
+                "id": "-OvfOXMUeOEkdyn9cNZU"
+            },
+            {
+                "name": "repeating_attacks_-OvfOQd9mmU71xaeohl0_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-OvfOXis_EIz-JW5D58I"
+            },
+            {
+                "name": "repeating_attacks_-OvfOQd9mmU71xaeohl0_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-OvfOYY-hwc-aCFt2Cvu"
+            },
+            {
+                "name": "repeating_equipment_-OtQNSOdmKZuzDSXZ07I_equipquantity",
+                "current": "0",
+                "max": "",
+                "id": "-OvfZ2IdFabP6DkEcA6v"
+            },
+            {
+                "name": "to",
+                "current": "30",
+                "max": "",
+                "id": "-Ovfrq6CzkXri8jH17wB"
+            },
+            {
+                "name": "repeating_equipment_-OxMx75jLIOa8EkTi7rN_equipname",
+                "current": "traje da corte",
+                "max": "",
+                "id": "-OxMx8VLepcJbf_pTKrS"
+            },
+            {
+                "name": "repeating_equipment_-OxMx75jLIOa8EkTi7rN_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-OxMx8mi3Z5CdeTMYVHp"
+            },
+            {
+                "name": "repeating_equipment_-OxMx75jLIOa8EkTi7rN_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OxMx8nlaRLvQZi2QK0C"
+            },
+            {
+                "name": "repeating_equipment_-OyV81Lg5pnBFZA9EMPt_equipquantity",
+                "current": "1",
+                "max": "",
+                "id": "-OyV824XRwGlh_UVNJdO"
+            },
+            {
+                "name": "repeating_equipment_-OyV81Lg5pnBFZA9EMPt_equipname",
+                "current": "carta de recomendação de Bento para Vectorius",
+                "max": "",
+                "id": "-OyV84hHDw0fNt8qwafo"
+            },
+            {
+                "name": "repeating_powers_-OkPW1qRp3lmAnRqPYl-_powerdescription",
+                "current": "Você pode substituir testes de Diplomacia e Intimidação por Conhecimento.",
+                "max": "",
+                "id": "-Ozc3lDumPB-uTj-uMdD"
+            },
+            {
+                "name": "xp",
+                "current": "0/9",
+                "max": "",
+                "id": "-P37VWrvwprjoz3CbbuS"
+            },
+            {
+                "name": "repeating_powers_-P37W9r2NIKzIuIFrFZM_namepower",
+                "current": "Mente Criminosa (Ladino 4 PJ 9 04/10/2026)",
+                "max": "",
+                "id": "-P37WDQYSihS6tHbYDa4"
+            },
+            {
+                "name": "repeating_powers_-P37W9r2NIKzIuIFrFZM_powerdescription",
+                "current": "Você soma sua Inteligência em Ladinagem e Furtividade. Pré-requisito: Int 1",
+                "max": "",
+                "id": "-P37WGyLnh9HeyN-ySPR"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nV_menacenameability",
+                "current": "HABILIDADES",
+                "max": "",
+                "id": "-P7y1sZOmcJqdiqH8Hkw"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nV_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZZ4KpusbHvg30h"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nV_menacenameabilityinput",
+                "current": "HABILIDADES",
+                "max": "",
+                "id": "-P7y1sZ_DWhADEgTu0eo"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nV_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZ_DWhADEgTu0ep"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nW_menacenameability",
+                "current": "=========================",
+                "max": "",
+                "id": "-P7y1sZa4mcptkzmwjKh"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nW_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZa4mcptkzmwjKi"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nW_menacenameabilityinput",
+                "current": "=========================",
+                "max": "",
+                "id": "-P7y1sZbD2Vs6UYvLYuV"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nW_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZbD2Vs6UYvLYuW"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nX_menacenameability",
+                "current": "RAÇA: ELFO",
+                "max": "",
+                "id": "-P7y1sZc-V20wDMBD868"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nX_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZc-V20wDMBD869"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nX_menacenameabilityinput",
+                "current": "RAÇA: ELFO",
+                "max": "",
+                "id": "-P7y1sZdp1Cv65k3vIB_"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nX_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZdp1Cv65k3vIBa"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nY_menacenameability",
+                "current": "Graça de Glórienn",
+                "max": "",
+                "id": "-P7y1sZeb2ovTqMwYx-n"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nY_menaceabilitydescription",
+                "current": "Seu deslocamento é 12m (em vez de 9m).",
+                "max": "",
+                "id": "-P7y1sZeb2ovTqMwYx-o"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nY_menacenameabilityinput",
+                "current": "Graça de Glórienn",
+                "max": "",
+                "id": "-P7y1sZfiZjtfWB1pOoL"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nY_menaceabilitydescriptioninput",
+                "current": "Seu deslocamento é 12m (em vez de 9m).",
+                "max": "",
+                "id": "-P7y1sZfiZjtfWB1pOoM"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nZ_menacenameability",
+                "current": "Sentidos Élficos",
+                "max": "",
+                "id": "-P7y1sZgttoX9EAXNlGm"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nZ_menaceabilitydescription",
+                "current": "Você recebe visão na penumbra e +2 em Misticismo e Percepção.",
+                "max": "",
+                "id": "-P7y1sZhuZoktanMLwZw"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nZ_menacenameabilityinput",
+                "current": "Sentidos Élficos",
+                "max": "",
+                "id": "-P7y1sZhuZoktanMLwZx"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nZ_menaceabilitydescriptioninput",
+                "current": "Você recebe visão na penumbra e +2 em Misticismo e Percepção.",
+                "max": "",
+                "id": "-P7y1sZi-blZ6BO8oFub"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7na_menacenameability",
+                "current": "=========================",
+                "max": "",
+                "id": "-P7y1sZkbn1QwSpTA48y"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7na_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZlDkrJn36yUs_O"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7na_menacenameabilityinput",
+                "current": "=========================",
+                "max": "",
+                "id": "-P7y1sZlDkrJn36yUs_P"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7na_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZmnKVfx5D3vNfP"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nb_menacenameability",
+                "current": "CLASSE: LADINO",
+                "max": "",
+                "id": "-P7y1sZmnKVfx5D3vNfQ"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nb_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZnCEtjIOeRZ0f9"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nb_menacenameabilityinput",
+                "current": "CLASSE: LADINO",
+                "max": "",
+                "id": "-P7y1sZnCEtjIOeRZ0fA"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nb_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZoMmfjvZvwA5om"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nc_menacenameability",
+                "current": "=========================",
+                "max": "",
+                "id": "-P7y1sZoMmfjvZvwA5on"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nc_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZprmpyqgvoyBKH"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nc_menacenameabilityinput",
+                "current": "=========================",
+                "max": "",
+                "id": "-P7y1sZprmpyqgvoyBKI"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nc_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZqzjjCTkngf5CB"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nd_menacenameability",
+                "current": "DEVOÇÃO: TANNA-TOH",
+                "max": "",
+                "id": "-P7y1sZqzjjCTkngf5CC"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nd_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZrqqgihA6D_Y4A"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nd_menacenameabilityinput",
+                "current": "DEVOÇÃO: TANNA-TOH",
+                "max": "",
+                "id": "-P7y1sZrqqgihA6D_Y4B"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nd_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sZs8mqZnnNK6xQi"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ne_menacenameability",
+                "current": "Conhecimento Enciclopédico",
+                "max": "",
+                "id": "-P7y1sZs8mqZnnNK6xQj"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ne_menaceabilitydescription",
+                "current": "Você se torna treinado em duas perícias baseadas em Inteligência a sua escolha.",
+                "max": "",
+                "id": "-P7y1sZuZNcq8ZJ5eoNh"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ne_menacenameabilityinput",
+                "current": "Conhecimento Enciclopédico",
+                "max": "",
+                "id": "-P7y1sZuZNcq8ZJ5eoNi"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ne_menaceabilitydescriptioninput",
+                "current": "Você se torna treinado em duas perícias baseadas em Inteligência a sua escolha.",
+                "max": "",
+                "id": "-P7y1sZvLw0xfuRxb56E"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nf_menacenameability",
+                "current": "Ataque Furtivo 2d6",
+                "max": "",
+                "id": "-P7y1sZw-ScZ4X_s28QU"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nf_menaceabilitydescription",
+                "current": "Você sabe atingir os pontos vitais de inimigos distraídos. Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma\ncriatura que esteja flanqueando, você causa 1d6 pontos de dano extra. A cada dois níveis, esse dano extra aumenta em +1d6. Uma criatura imune a acertos críticos também é imune a ataques furtivos.",
+                "max": "",
+                "id": "-P7y1sZw-ScZ4X_s28QV"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nf_menacenameabilityinput",
+                "current": "Ataque Furtivo 2d6",
+                "max": "",
+                "id": "-P7y1sZxt5WwtEOHBVsU"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nf_menaceabilitydescriptioninput",
+                "current": "Você sabe atingir os pontos vitais de inimigos distraídos. Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma\ncriatura que esteja flanqueando, você causa 1d6 pontos de dano extra. A cada dois níveis, esse dano extra aumenta em +1d6. Uma criatura imune a acertos críticos também é imune a ataques furtivos.",
+                "max": "",
+                "id": "-P7y1sZxt5WwtEOHBVsV"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ng_menacenameability",
+                "current": "Especialista",
+                "max": "",
+                "id": "-P7y1sZy-zdJeDYwIW1a"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ng_menaceabilitydescription",
+                "current": "Escolha um número de perícias treinadas igual a sua Inteligência, exceto bônus temporários (mínimo 1). Ao fazer um teste de uma dessas perícias, você pode gastar 1 PM para dobrar seu bônus de treinamento. Você não pode usar esta habilidade em testes de ataque.\n\nConhecimento, Fortitude, Iniciativa, Reflexos, Furtividade",
+                "max": "",
+                "id": "-P7y1sZzb8th6v0-33v4"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ng_menacenameabilityinput",
+                "current": "Especialista",
+                "max": "",
+                "id": "-P7y1sZzb8th6v0-33v5"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ng_menaceabilitydescriptioninput",
+                "current": "Escolha um número de perícias treinadas igual a sua Inteligência, exceto bônus temporários (mínimo 1). Ao fazer um teste de uma dessas perícias, você pode gastar 1 PM para dobrar seu bônus de treinamento. Você não pode usar esta habilidade em testes de ataque.\n\nConhecimento, Fortitude, Iniciativa, Reflexos, Furtividade",
+                "max": "",
+                "id": "-P7y1s_-o6bGXoFX5yC4"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nh_menacenameability",
+                "current": "=========================",
+                "max": "",
+                "id": "-P7y1s_-o6bGXoFX5yC5"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nh_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_0VrDDIlJyTv8-"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nh_menacenameabilityinput",
+                "current": "=========================",
+                "max": "",
+                "id": "-P7y1s_0VrDDIlJyTv80"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nh_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_1vbDRm4pombjj"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ni_menacenameability",
+                "current": "ORIGEM: ESTUDIOSA",
+                "max": "",
+                "id": "-P7y1s_1vbDRm4pombjk"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ni_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_2rN7pZn-2w0DT"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ni_menacenameabilityinput",
+                "current": "ORIGEM: ESTUDIOSA",
+                "max": "",
+                "id": "-P7y1s_2rN7pZn-2w0DU"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7ni_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_3ts5hdRhzqHaJ"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nj_menacenameability",
+                "current": "Treinada em Conhecimento",
+                "max": "",
+                "id": "-P7y1s_3ts5hdRhzqHaK"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nj_menaceabilitydescription",
+                "current": "Treinada em Conhecimento",
+                "max": "",
+                "id": "-P7y1s_4LTH-59ACBBEq"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nj_menacenameabilityinput",
+                "current": "Treinada em Conhecimento",
+                "max": "",
+                "id": "-P7y1s_4LTH-59ACBBEr"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nj_menaceabilitydescriptioninput",
+                "current": "Treinada em Conhecimento",
+                "max": "",
+                "id": "-P7y1s_5BsHRJxFNyFcu"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nk_menacenameability",
+                "current": "Palpite Fundamentado",
+                "max": "",
+                "id": "-P7y1s_6hbJZiFxDw-W_"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nk_menaceabilitydescription",
+                "current": "Você pode gastar 2 PM para substituir um teste de qualquer perícia originalmente baseada em Inteligência ou Sabedoria por um teste de Conhecimento.",
+                "max": "",
+                "id": "-P7y1s_6hbJZiFxDw-Wa"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nk_menacenameabilityinput",
+                "current": "Palpite Fundamentado",
+                "max": "",
+                "id": "-P7y1s_73bwVWtaNnSXK"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nk_menaceabilitydescriptioninput",
+                "current": "Você pode gastar 2 PM para substituir um teste de qualquer perícia originalmente baseada em Inteligência ou Sabedoria por um teste de Conhecimento.",
+                "max": "",
+                "id": "-P7y1s_8T0tyJeS5e3L-"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nl_menacenameability",
+                "current": "=========================",
+                "max": "",
+                "id": "-P7y1s_8T0tyJeS5e3L0"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nl_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_96bUq6cMsNTzx"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nl_menacenameabilityinput",
+                "current": "=========================",
+                "max": "",
+                "id": "-P7y1s_96bUq6cMsNTzy"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nl_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_AUIOSyZLKRKZA"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nm_menacenameability",
+                "current": "CLASSE: MAGO",
+                "max": "",
+                "id": "-P7y1s_AUIOSyZLKRKZB"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nm_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_Bpx4wlBDbjret"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nm_menacenameabilityinput",
+                "current": "CLASSE: MAGO",
+                "max": "",
+                "id": "-P7y1s_Bpx4wlBDbjreu"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nm_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_CYdlCvnitLJ7q"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nn_menacenameability",
+                "current": "Caminho do Arcanista: Mago",
+                "max": "",
+                "id": "-P7y1s_CYdlCvnitLJ7r"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nn_menaceabilitydescription",
+                "current": "A magia é um poder incrível, capaz de alterar a realidade. Esse poder tem fontes distintas e cada uma opera conforme suas próprias regras.\n\nVocê lança magias através de estudo e memorização de fórmulas arcanas. Você só pode lançar magias memorizadas; suas outras magias não podem ser lançadas, mesmo que você tenha pontos de mana para tal. Para memorizar magias, você precisa estudar seu grimório por uma hora. Quando faz isso, escolhe metade das magias que conhece (por exemplo, se conhece 7 magias, escolhe 3). Essas serão suas magias memorizadas. Você pode memorizar magias uma vez por dia. Caso não possa estudar (por não ter tempo, por ter perdido o grimório...), não poderá trocar suas magias memorizadas. Um grimório tem as mesmas estatísticas de um foco (veja acima) e pode ser recuperado da mesma forma. Você começa com uma magia adicional (para um total de 4) e, sempre que ganha acesso a um novo círculo de magias, aprende uma magia adicional daquele círculo. Seu atributo-chave para magias é Inteligência.",
+                "max": "",
+                "id": "-P7y1s_D4m4quNeCxUyi"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nn_menacenameabilityinput",
+                "current": "Caminho do Arcanista: Mago",
+                "max": "",
+                "id": "-P7y1s_EPZy6vdGO0Tz_"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nn_menaceabilitydescriptioninput",
+                "current": "A magia é um poder incrível, capaz de alterar a realidade. Esse poder tem fontes distintas e cada uma opera conforme suas próprias regras.\n\nVocê lança magias através de estudo e memorização de fórmulas arcanas. Você só pode lançar magias memorizadas; suas outras magias não podem ser lançadas, mesmo que você tenha pontos de mana para tal. Para memorizar magias, você precisa estudar seu grimório por uma hora. Quando faz isso, escolhe metade das magias que conhece (por exemplo, se conhece 7 magias, escolhe 3). Essas serão suas magias memorizadas. Você pode memorizar magias uma vez por dia. Caso não possa estudar (por não ter tempo, por ter perdido o grimório...), não poderá trocar suas magias memorizadas. Um grimório tem as mesmas estatísticas de um foco (veja acima) e pode ser recuperado da mesma forma. Você começa com uma magia adicional (para um total de 4) e, sempre que ganha acesso a um novo círculo de magias, aprende uma magia adicional daquele círculo. Seu atributo-chave para magias é Inteligência.",
+                "max": "",
+                "id": "-P7y1s_EPZy6vdGO0Tza"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7no_menacenameability",
+                "current": "Magias",
+                "max": "",
+                "id": "-P7y1s_Fzo4DiObVAySt"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7no_menaceabilitydescription",
+                "current": "Você pode lançar magias arcanas de 1º círculo. A cada quatro níveis, pode lançar magias de um círculo maior (2º círculo no 5º nível, 3º círculo no 9º nível e assim por diante).\n\nVocê começa com três magias de 1º círculo. A cada nível, aprende uma magia de qualquer círculo que possa lançar.\n\nSeu atributo-chave para lançar magias é definido pelo seu Caminho (veja acima) e você soma o bônus do atributo-chave no seu total de PM. Veja o Capítulo 4 para as regras de magia.",
+                "max": "",
+                "id": "-P7y1s_GZriyPFGN14-d"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7no_menacenameabilityinput",
+                "current": "Magias",
+                "max": "",
+                "id": "-P7y1s_GZriyPFGN14-e"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7no_menaceabilitydescriptioninput",
+                "current": "Você pode lançar magias arcanas de 1º círculo. A cada quatro níveis, pode lançar magias de um círculo maior (2º círculo no 5º nível, 3º círculo no 9º nível e assim por diante).\n\nVocê começa com três magias de 1º círculo. A cada nível, aprende uma magia de qualquer círculo que possa lançar.\n\nSeu atributo-chave para lançar magias é definido pelo seu Caminho (veja acima) e você soma o bônus do atributo-chave no seu total de PM. Veja o Capítulo 4 para as regras de magia.",
+                "max": "",
+                "id": "-P7y1s_HzwqL0fFZudoz"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7np_menacenameability",
+                "current": "Magias estudadas com *",
+                "max": "",
+                "id": "-P7y1s_HzwqL0fFZudp-"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7np_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_IlJtWUKLTajZ4"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7np_menacenameabilityinput",
+                "current": "Magias estudadas com *",
+                "max": "",
+                "id": "-P7y1s_IlJtWUKLTajZ5"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7np_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_JEsvLHvzwP9QG"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nq_menacenameability",
+                "current": "Evasão (2)",
+                "max": "",
+                "id": "-P7y1s_JEsvLHvzwP9QH"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nq_menaceabilitydescription",
+                "current": "A partir do 2º nível, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, você não sofre dano algum se passar. Você ainda sofre dano normal se falhar no teste de Reflexos. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel.",
+                "max": "",
+                "id": "-P7y1s_KThG1GsC2tHr8"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nq_menacenameabilityinput",
+                "current": "Evasão (2)",
+                "max": "",
+                "id": "-P7y1s_Legs7zahfPPC8"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYwcu4Zvz8RW7nq_menaceabilitydescriptioninput",
+                "current": "A partir do 2º nível, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, você não sofre dano algum se passar. Você ainda sofre dano normal se falhar no teste de Reflexos. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel.",
+                "max": "",
+                "id": "-P7y1s_Legs7zahfPPC9"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDZ_menacenameability",
+                "current": "PODERES DE NÍVEL",
+                "max": "",
+                "id": "-P7y1s_MFKSYxGoAERuY"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDZ_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_NWQ49y0pTxPbo"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDZ_menacenameabilityinput",
+                "current": "PODERES DE NÍVEL",
+                "max": "",
+                "id": "-P7y1s_NWQ49y0pTxPbp"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDZ_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1s_OfDP2vTrZw4K_"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDa_menacenameability",
+                "current": "21 no forte Calvin",
+                "max": "",
+                "id": "-P7y1s_OfDP2vTrZw4Ka"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDa_menaceabilitydescription",
+                "current": "21 - suspeitei que a névoa tinha alguma poeira de encantamento",
+                "max": "",
+                "id": "-P7y1s_PJinGTfhXPgXR"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDa_menacenameabilityinput",
+                "current": "21 no forte Calvin",
+                "max": "",
+                "id": "-P7y1s_PJinGTfhXPgXS"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDa_menaceabilitydescriptioninput",
+                "current": "21 - suspeitei que a névoa tinha alguma poeira de encantamento",
+                "max": "",
+                "id": "-P7y1s_QOaJjsuRfwKJX"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDb_menacenameability",
+                "current": "Rolamento Defensivo (Ladino 2 PJ 3)",
+                "max": "",
+                "id": "-P7y1s_QOaJjsuRfwKJY"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDb_menaceabilitydescription",
+                "current": "Sempre que sofre dano, você pode gastar 2 PM para reduzir esse dano à metade. Após usar este poder, você fica caído. Pré-requisito: treinado em Reflexos.",
+                "max": "",
+                "id": "-P7y1s_R1N8rjKDmGjEG"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDb_menacenameabilityinput",
+                "current": "Rolamento Defensivo (Ladino 2 PJ 3)",
+                "max": "",
+                "id": "-P7y1s_SQLO-Gthsm5zr"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDb_menaceabilitydescriptioninput",
+                "current": "Sempre que sofre dano, você pode gastar 2 PM para reduzir esse dano à metade. Após usar este poder, você fica caído. Pré-requisito: treinado em Reflexos.",
+                "max": "",
+                "id": "-P7y1s_SQLO-Gthsm5zs"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDc_menacenameability",
+                "current": "Foco em Perícia Conhecimento (Mago 2 PJ 4 )",
+                "max": "",
+                "id": "-P7y1s_T1E-XGuTAjmLd"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDc_menaceabilitydescription",
+                "current": "Escolha uma perícia. Quando faz um teste dessa perícia, você pode gastar 1 PM para rolar dois dados e usar o melhor resultado. Você pode escolher este poder outras vezes para perícias diferentes. Este poder não pode ser aplicado em Luta e Pontaria (mas veja Foco em Arma). Pré-requisito: treinado na perícia escolhida.",
+                "max": "",
+                "id": "-P7y1s_UtVSOfxxJHthr"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDc_menacenameabilityinput",
+                "current": "Foco em Perícia Conhecimento (Mago 2 PJ 4 )",
+                "max": "",
+                "id": "-P7y1s_UtVSOfxxJHths"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDc_menaceabilitydescriptioninput",
+                "current": "Escolha uma perícia. Quando faz um teste dessa perícia, você pode gastar 1 PM para rolar dois dados e usar o melhor resultado. Você pode escolher este poder outras vezes para perícias diferentes. Este poder não pode ser aplicado em Luta e Pontaria (mas veja Foco em Arma). Pré-requisito: treinado na perícia escolhida.",
+                "max": "",
+                "id": "-P7y1s_VwQQTzW07Htf_"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDd_menacenameability",
+                "current": "Magia Discreta (Mago 3 PJ 5)",
+                "max": "",
+                "id": "-P7y1s_VwQQTzW07Htfa"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDd_menaceabilitydescription",
+                "current": "Você lança a magia sem gesticular e falar, usando apenas concentração. Isso permite lançar magias com as mãos presas, amordaçado etc. Também permite lançar magias arcanas usando armadura sem teste de Misticismo. Outros personagens só percebem que você lançou uma magia se passarem num teste de Misticismo (CD 20). Custo: +2 PM",
+                "max": "",
+                "id": "-P7y1s_W6jC5QqyekPKj"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDd_menacenameabilityinput",
+                "current": "Magia Discreta (Mago 3 PJ 5)",
+                "max": "",
+                "id": "-P7y1s_XqsXOSUyMQHlt"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDd_menaceabilitydescriptioninput",
+                "current": "Você lança a magia sem gesticular e falar, usando apenas concentração. Isso permite lançar magias com as mãos presas, amordaçado etc. Também permite lançar magias arcanas usando armadura sem teste de Misticismo. Outros personagens só percebem que você lançou uma magia se passarem num teste de Misticismo (CD 20). Custo: +2 PM",
+                "max": "",
+                "id": "-P7y1s_YLWw_9J_WvDVC"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDe_menacenameability",
+                "current": "Aumento INT (Mago 4 PJ 6)",
+                "max": "",
+                "id": "-P7y1s_YLWw_9J_WvDVD"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDe_menaceabilitydescription",
+                "current": "Aumentou INT e assim obteve ofício escriba",
+                "max": "",
+                "id": "-P7y1s_ZniCVTcd_ibBD"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDe_menacenameabilityinput",
+                "current": "Aumento INT (Mago 4 PJ 6)",
+                "max": "",
+                "id": "-P7y1s__m12dAXnLj7yV"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDe_menaceabilitydescriptioninput",
+                "current": "Aumentou INT e assim obteve ofício escriba",
+                "max": "",
+                "id": "-P7y1s_ahe_yaeMpm2sd"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDf_menacenameability",
+                "current": "Contramágica Aprimorada (Mago 5 PJ 7)",
+                "max": "",
+                "id": "-P7y1s_ahe_yaeMpm2se"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDf_menaceabilitydescription",
+                "current": "Uma vez por rodada, você pode fazer uma contramágica como uma reação (veja a página 173). Pré-requisito: Dissipar Magia.",
+                "max": "",
+                "id": "-P7y1s_bgtBtSmJdrgYf"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDf_menacenameabilityinput",
+                "current": "Contramágica Aprimorada (Mago 5 PJ 7)",
+                "max": "",
+                "id": "-P7y1s_cynfWtLNsq_LC"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDf_menaceabilitydescriptioninput",
+                "current": "Uma vez por rodada, você pode fazer uma contramágica como uma reação (veja a página 173). Pré-requisito: Dissipar Magia.",
+                "max": "",
+                "id": "-P7y1s_cynfWtLNsq_LD"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDg_menacenameability",
+                "current": "Golpe Semântico (Treino 20260809)",
+                "max": "",
+                "id": "-P7y1s_d52UD2bzIHF5X"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDg_menaceabilitydescription",
+                "current": "Você pode substituir testes de Diplomacia e Intimidação por Conhecimento.",
+                "max": "",
+                "id": "-P7y1s_epAHh4C9gMOUz"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDg_menacenameabilityinput",
+                "current": "Golpe Semântico (Treino 20260809)",
+                "max": "",
+                "id": "-P7y1s_epAHh4C9gMOV-"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDg_menaceabilitydescriptioninput",
+                "current": "Você pode substituir testes de Diplomacia e Intimidação por Conhecimento.",
+                "max": "",
+                "id": "-P7y1s_fA5uYgTfBzVMZ"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDh_menacenameability",
+                "current": "Sorriso sob pressão (Sessão 26/04/2026)",
+                "max": "",
+                "id": "-P7y1s_gRVvBWL6BOlmM"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDh_menaceabilitydescription",
+                "current": "Toda vez que você precisa tirar mais de 10 em um teste de diplomacia, tem +2 nesse teste.",
+                "max": "",
+                "id": "-P7y1s_iiPmrHZEcK2DR"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDh_menacenameabilityinput",
+                "current": "Sorriso sob pressão (Sessão 26/04/2026)",
+                "max": "",
+                "id": "-P7y1s_iiPmrHZEcK2DS"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDh_menaceabilitydescriptioninput",
+                "current": "Toda vez que você precisa tirar mais de 10 em um teste de diplomacia, tem +2 nesse teste.",
+                "max": "",
+                "id": "-P7y1s_jobUbnDrlWTVA"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDi_menacenameability",
+                "current": "Surto Heroico (Ladino 3 PJ 8)",
+                "max": "",
+                "id": "-P7y1s_kG3UapepjQJ9H"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDi_menaceabilitydescription",
+                "current": "Uma vez por rodada, você pode gastar 5 PM para realizar uma ação padrão ou de movimento adicional.",
+                "max": "",
+                "id": "-P7y1s_kG3UapepjQJ9I"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDi_menacenameabilityinput",
+                "current": "Surto Heroico (Ladino 3 PJ 8)",
+                "max": "",
+                "id": "-P7y1s_lhn8SQ_pZHsg4"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDi_menaceabilitydescriptioninput",
+                "current": "Uma vez por rodada, você pode gastar 5 PM para realizar uma ação padrão ou de movimento adicional.",
+                "max": "",
+                "id": "-P7y1s_lhn8SQ_pZHsg5"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDj_menacenameability",
+                "current": "Mente Criminosa (Ladino 4 PJ 9 04/10/2026)",
+                "max": "",
+                "id": "-P7y1s_mkIVJAw8_wpS7"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDj_menaceabilitydescription",
+                "current": "Você soma sua Inteligência em Ladinagem e Furtividade. Pré-requisito: Int 1",
+                "max": "",
+                "id": "-P7y1s_nVoXcxOPMB2lq"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDj_menacenameabilityinput",
+                "current": "Mente Criminosa (Ladino 4 PJ 9 04/10/2026)",
+                "max": "",
+                "id": "-P7y1s_nVoXcxOPMB2lr"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1sYxKJOSQKVbvXDj_menaceabilitydescriptioninput",
+                "current": "Você soma sua Inteligência em Ladinagem e Furtividade. Pré-requisito: Int 1",
+                "max": "",
+                "id": "-P7y1s_oLH9UoFinqTTl"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0G_menacenamespells",
+                "current": "Adaga Mental (Mago 1) ",
+                "max": "",
+                "id": "-P7y1s_pQB2wfPvE45og"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0G_menaceaspellsdescription",
+                "current": "Você manifesta e dispara uma adaga imaterial contra a mente do alvo, que sofre [[2d6]] pontos de dano psíquico e fica atordoado por uma rodada. Se passar no teste de resistência, sofre apenas metade do dano e evita a condição. Uma criatura só pode ficar atordoada por esta magia uma vez por cena.\n\n+1 PM: você lança a magia sem gesticular ou pronunciar palavras (o que permite lançar esta magia de armadura) e a adaga se torna invisível. Se o alvo falhar no teste de resistência, não percebe que você lançou uma magia contra ele.\n\n+2 PM: muda a duração para um dia. Além do normal, você “finca” a adaga na mente do alvo. Enquanto a magia durar, você sabe a direção e localização do alvo, desde que ele esteja no mesmo mundo.\n\n+2 PM: aumenta o dano em +[[1d6]].",
+                "max": "",
+                "id": "-P7y1s_qaVT9rqVLsQkK"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0G_menacenamespellsinput",
+                "current": "Adaga Mental (Mago 1) ",
+                "max": "",
+                "id": "-P7y1s_qaVT9rqVLsQkL"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0G_menaceaspellsdescriptioninput",
+                "current": "Você manifesta e dispara uma adaga imaterial contra a mente do alvo, que sofre [[2d6]] pontos de dano psíquico e fica atordoado por uma rodada. Se passar no teste de resistência, sofre apenas metade do dano e evita a condição. Uma criatura só pode ficar atordoada por esta magia uma vez por cena.\n\n+1 PM: você lança a magia sem gesticular ou pronunciar palavras (o que permite lançar esta magia de armadura) e a adaga se torna invisível. Se o alvo falhar no teste de resistência, não percebe que você lançou uma magia contra ele.\n\n+2 PM: muda a duração para um dia. Além do normal, você “finca” a adaga na mente do alvo. Enquanto a magia durar, você sabe a direção e localização do alvo, desde que ele esteja no mesmo mundo.\n\n+2 PM: aumenta o dano em +[[1d6]].",
+                "max": "",
+                "id": "-P7y1s_rpvOKEj0Hn2qK"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0H_menacenamespells",
+                "current": "Armadura Arcana (Mago 1) ",
+                "max": "",
+                "id": "-P7y1sa2qWCaig8sct4G"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0H_menaceaspellsdescription",
+                "current": "Esta magia cria uma película protetora invisível, mas tangível, fornecendo +5 na Defesa. Esse bônus é cumulativo com outras magias, mas não com bônus fornecido por armaduras.\n\n+1 PM: muda a execução para reação. Em vez do normal, quando sofre um ataque, você cria um escudo mágico que fornece +5 na Defesa contra esse ataque (cumulativo com o bônus do efeito básico desta magia e de armaduras).\n\n+2 PM: aumenta o bônus na Defesa em +1.\n\n+2 PM: muda a duração para um dia.",
+                "max": "",
+                "id": "-P7y1sa3JiZcZJBvO3uY"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0H_menacenamespellsinput",
+                "current": "Armadura Arcana (Mago 1) ",
+                "max": "",
+                "id": "-P7y1sa4fDWCuDcNAeiQ"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0H_menaceaspellsdescriptioninput",
+                "current": "Esta magia cria uma película protetora invisível, mas tangível, fornecendo +5 na Defesa. Esse bônus é cumulativo com outras magias, mas não com bônus fornecido por armaduras.\n\n+1 PM: muda a execução para reação. Em vez do normal, quando sofre um ataque, você cria um escudo mágico que fornece +5 na Defesa contra esse ataque (cumulativo com o bônus do efeito básico desta magia e de armaduras).\n\n+2 PM: aumenta o bônus na Defesa em +1.\n\n+2 PM: muda a duração para um dia.",
+                "max": "",
+                "id": "-P7y1sa5KYbe3gpHCnHn"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0I_menacenamespells",
+                "current": "Primor Atlético (Mago 1) *",
+                "max": "",
+                "id": "-P7y1sa6NBvAjKF-9AV3"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0I_menaceaspellsdescription",
+                "current": "Você modifica os limites físicos do alvo, que recebe deslocamento +9m e +10 em testes de Atletismo.\n\n+1 PM: além do normal, o alvo recebe um bônus adicional de +20 em testes de Atletismo para saltar (para um bônus total de +30).\n\n+1 PM: além do normal, o alvo pode escalar paredes e tetos sem precisar fazer testes de Atletismo. Para isso, precisa estar com as mãos livres, mas pode usar uma única mão se ficar parado no lugar. O alvo não fica desprevenido enquanto escala.\n\n+1 PM: muda a execução para ação de movimento, o alcance para pessoal, o alvo para você e a duração para instantânea. Você salta muito alto e pousa em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua arma causa um dado extra de dano do mesmo tipo durante este ataque.\n\n+3 PM: além do normal, ao fazer testes de perícias baseadas em Força, Destreza ou Constituição, o alvo pode rolar dois dados e escolher o melhor. Não afeta testes de ataque ou resistência. Requer 2º círculo.",
+                "max": "",
+                "id": "-P7y1sa8w9CL9VTJ20Ci"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0I_menacenamespellsinput",
+                "current": "Primor Atlético (Mago 1) *",
+                "max": "",
+                "id": "-P7y1sa8w9CL9VTJ20Cj"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0I_menaceaspellsdescriptioninput",
+                "current": "Você modifica os limites físicos do alvo, que recebe deslocamento +9m e +10 em testes de Atletismo.\n\n+1 PM: além do normal, o alvo recebe um bônus adicional de +20 em testes de Atletismo para saltar (para um bônus total de +30).\n\n+1 PM: além do normal, o alvo pode escalar paredes e tetos sem precisar fazer testes de Atletismo. Para isso, precisa estar com as mãos livres, mas pode usar uma única mão se ficar parado no lugar. O alvo não fica desprevenido enquanto escala.\n\n+1 PM: muda a execução para ação de movimento, o alcance para pessoal, o alvo para você e a duração para instantânea. Você salta muito alto e pousa em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua arma causa um dado extra de dano do mesmo tipo durante este ataque.\n\n+3 PM: além do normal, ao fazer testes de perícias baseadas em Força, Destreza ou Constituição, o alvo pode rolar dois dados e escolher o melhor. Não afeta testes de ataque ou resistência. Requer 2º círculo.",
+                "max": "",
+                "id": "-P7y1sa9gSgJuoXItiRd"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0J_menacenamespells",
+                "current": "Visão Mística (Mago 1) *",
+                "max": "",
+                "id": "-P7y1saAoOx0VqCcd-g7"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0J_menaceaspellsdescription",
+                "current": "Seus olhos brilham com uma luz azul e passam a enxergar auras mágicas. Este efeito é similar ao uso de Misticismo para detectar magia, mas você detecta todas as auras mágicas em alcance médio e recebe todas as informações sobre elas sem gastar ações. Além disso, você pode gastar uma ação de movimento para descobrir se uma criatura que possa perceber em alcance médio é capaz de lançar magias e qual a aura gerada pelas magias de círculo mais alto que ela pode lançar.\n\n+1 PM: recebe visão no escuro.\n\n+2 PM: muda a duração para um dia.\n\n+2 PM: também pode enxergar objetos e criaturas invisíveis. Eles aparecem como formas translúcidas.",
+                "max": "",
+                "id": "-P7y1saBq56Wh22kTIhG"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0J_menacenamespellsinput",
+                "current": "Visão Mística (Mago 1) *",
+                "max": "",
+                "id": "-P7y1saCn6tOjpVnHLWe"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0J_menaceaspellsdescriptioninput",
+                "current": "Seus olhos brilham com uma luz azul e passam a enxergar auras mágicas. Este efeito é similar ao uso de Misticismo para detectar magia, mas você detecta todas as auras mágicas em alcance médio e recebe todas as informações sobre elas sem gastar ações. Além disso, você pode gastar uma ação de movimento para descobrir se uma criatura que possa perceber em alcance médio é capaz de lançar magias e qual a aura gerada pelas magias de círculo mais alto que ela pode lançar.\n\n+1 PM: recebe visão no escuro.\n\n+2 PM: muda a duração para um dia.\n\n+2 PM: também pode enxergar objetos e criaturas invisíveis. Eles aparecem como formas translúcidas.",
+                "max": "",
+                "id": "-P7y1saDBHvQLWqGlA8z"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0K_menacenamespells",
+                "current": "Leque Cromático (Mago 2) ",
+                "max": "",
+                "id": "-P7y1saDBHvQLWqGlA9-"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0K_menaceaspellsdescription",
+                "current": "Um cone de luzes brilhantes surge das suas mãos, deixando os animais e humanoides na área atordoados por 1 rodada e ofuscados pela cena. Caso passem na resistência, não ficam atordoados e não podem mais ser atordoados por esta magia até o fim da cena. Esta magia não afeta criaturas cegas.\n\n+2 PM: além do normal, as criaturas afetadas ficam vulneráveis pela cena.\n\n+2 PM: também afeta espíritos e monstros na área. Requer 2º círculo.\n\n+5 PM: também afeta construtos, espíritos, monstros e mortos-vivos na área. Requer 3º círculo.",
+                "max": "",
+                "id": "-P7y1saEmbNHTblY_lVY"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0K_menacenamespellsinput",
+                "current": "Leque Cromático (Mago 2) ",
+                "max": "",
+                "id": "-P7y1saFbQc2wL6sav0T"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0K_menaceaspellsdescriptioninput",
+                "current": "Um cone de luzes brilhantes surge das suas mãos, deixando os animais e humanoides na área atordoados por 1 rodada e ofuscados pela cena. Caso passem na resistência, não ficam atordoados e não podem mais ser atordoados por esta magia até o fim da cena. Esta magia não afeta criaturas cegas.\n\n+2 PM: além do normal, as criaturas afetadas ficam vulneráveis pela cena.\n\n+2 PM: também afeta espíritos e monstros na área. Requer 2º círculo.\n\n+5 PM: também afeta construtos, espíritos, monstros e mortos-vivos na área. Requer 3º círculo.",
+                "max": "",
+                "id": "-P7y1saIwMuyw4Lqh_LQ"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0L_menacenamespells",
+                "current": "Arma Mágica (Mago 3) ",
+                "max": "",
+                "id": "-P7y1saKJw8vAvO-vvJk"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0L_menaceaspellsdescription",
+                "current": "A arma fornece +1 nos testes de ataque e rolagens de dano e é considerada mágica (não cumulativo com bônus de encantos). Caso você esteja empunhando a arma, pode usar seu atributo-chave de magias em vez do atributo original nos testes de ataque (não cumulativo com efeitos que somam este atributo).\n\n+2 PM: aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n\n+2 PM: a arma passa a causar +1d6 de dano de ácido, eletricidade, fogo ou frio, escolhido no momento em que a magia é lançada.",
+                "max": "",
+                "id": "-P7y1saLQ5HKXnfZQJYy"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0L_menacenamespellsinput",
+                "current": "Arma Mágica (Mago 3) ",
+                "max": "",
+                "id": "-P7y1saN_HytIQD5qbvR"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0L_menaceaspellsdescriptioninput",
+                "current": "A arma fornece +1 nos testes de ataque e rolagens de dano e é considerada mágica (não cumulativo com bônus de encantos). Caso você esteja empunhando a arma, pode usar seu atributo-chave de magias em vez do atributo original nos testes de ataque (não cumulativo com efeitos que somam este atributo).\n\n+2 PM: aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n\n+2 PM: a arma passa a causar +1d6 de dano de ácido, eletricidade, fogo ou frio, escolhido no momento em que a magia é lançada.",
+                "max": "",
+                "id": "-P7y1saO6sWl147j-cZl"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0M_menacenamespells",
+                "current": "Resistência a Energia (Mago 4)",
+                "max": "",
+                "id": "-P7y1saPpZ6cVrbemaPy"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0M_menaceaspellsdescription",
+                "current": "Ao lançar esta magia, escolha entre ácido, eletricidade, fogo, frio, luz ou trevas. O alvo recebe redução de dano 10 contra o tipo de dano escolhido.\n\n+2 PM: aumenta a redução de dano em +5.\n\n+2 PM: muda a duração para 1 dia. Requer 2º círculo.\n\n+5 PM: muda o alcance para curto e o alvo para criaturas escolhidas. Requer 3º círculo.\n\n+5 PM: muda o efeito para redução de dano contra todos os tipos listados na magia. Requer 3º círculo.\n\n+9 PM: muda o efeito para imunidade a um tipo listado na magia. Requer 4º círculo.",
+                "max": "",
+                "id": "-P7y1saQahDUNPhWYVd6"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0M_menacenamespellsinput",
+                "current": "Resistência a Energia (Mago 4)",
+                "max": "",
+                "id": "-P7y1saRSNOZESRPkftT"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0M_menaceaspellsdescriptioninput",
+                "current": "Ao lançar esta magia, escolha entre ácido, eletricidade, fogo, frio, luz ou trevas. O alvo recebe redução de dano 10 contra o tipo de dano escolhido.\n\n+2 PM: aumenta a redução de dano em +5.\n\n+2 PM: muda a duração para 1 dia. Requer 2º círculo.\n\n+5 PM: muda o alcance para curto e o alvo para criaturas escolhidas. Requer 3º círculo.\n\n+5 PM: muda o efeito para redução de dano contra todos os tipos listados na magia. Requer 3º círculo.\n\n+9 PM: muda o efeito para imunidade a um tipo listado na magia. Requer 4º círculo.",
+                "max": "",
+                "id": "-P7y1saRSNOZESRPkftU"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0N_menacenamespells",
+                "current": "Velocidade (Mago 5) *",
+                "max": "",
+                "id": "-P7y1saTtiGjqH8KqH3B"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0N_menaceaspellsdescription",
+                "current": "O alvo pode realizar uma ação padrão ou de movimento adicional por turno. Esta ação não pode ser usada para lançar magias e ativar engenhocas. +0 PM: muda a duração para cena. A ação adicional que você pode fazer é apenas de movimento. Uma criatura só pode receber uma ação adicional por turno como efeito de Velocidade.\n\n+7 PM: muda o alvo para criaturas escolhidas no alcance. Requer 4º círculo. \n\n+7 PM: muda o alcance para pessoal e o alvo para você. Você acelera sua mente, além de seu corpo. A ação adicional pode ser usada para lançar magias e ativar engenhocas. Requer 4º círculo.",
+                "max": "",
+                "id": "-P7y1saU3pfNadbwbne9"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0N_menacenamespellsinput",
+                "current": "Velocidade (Mago 5) *",
+                "max": "",
+                "id": "-P7y1saWBVyUE2S-m1kH"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0N_menaceaspellsdescriptioninput",
+                "current": "O alvo pode realizar uma ação padrão ou de movimento adicional por turno. Esta ação não pode ser usada para lançar magias e ativar engenhocas. +0 PM: muda a duração para cena. A ação adicional que você pode fazer é apenas de movimento. Uma criatura só pode receber uma ação adicional por turno como efeito de Velocidade.\n\n+7 PM: muda o alvo para criaturas escolhidas no alcance. Requer 4º círculo. \n\n+7 PM: muda o alcance para pessoal e o alvo para você. Você acelera sua mente, além de seu corpo. A ação adicional pode ser usada para lançar magias e ativar engenhocas. Requer 4º círculo.",
+                "max": "",
+                "id": "-P7y1saXDOi3OB21N0-7"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0O_menacenamespells",
+                "current": "Dissipar Magia (Mago 5) *",
+                "max": "",
+                "id": "-P7y1saYPvjK7RXSAfPw"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0O_menaceaspellsdescription",
+                "current": "Você dissipa outras magias que estejam ativas, como se sua duração tivesse acabado. Note que efeitos de magias instantâneas não podem ser dissipados (não se pode dissipar uma Bola de Fogo ou Relâmpago depois que já causaram dano...). Se lançar essa magia em uma criatura ou área, faça um teste de Misticismo; você dissipa as magias com CD igual ou menor que o resultado do teste. Se lançada contra um item mágico, o transforma em um item mundano por 1d6 rodadas (sem teste de resistência).\n\n+12 PM: muda a área para esfera com 9m de raio. Em vez do normal, cria um efeito de disjunção. Todas as magias na área são automaticamente dissipadas e todos os itens mágicos na área, exceto aqueles que você estiver carregando, viram itens mundanos por uma cena (com direito a um teste de Vontade para evitar esse efeito). Requer 5º círculo.",
+                "max": "",
+                "id": "-P7y1sa_k6VcvrFtx_Bz"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0O_menacenamespellsinput",
+                "current": "Dissipar Magia (Mago 5) *",
+                "max": "",
+                "id": "-P7y1saaZ8SMuGhYJlaS"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1sZ136ZKLYmJ1v0O_menaceaspellsdescriptioninput",
+                "current": "Você dissipa outras magias que estejam ativas, como se sua duração tivesse acabado. Note que efeitos de magias instantâneas não podem ser dissipados (não se pode dissipar uma Bola de Fogo ou Relâmpago depois que já causaram dano...). Se lançar essa magia em uma criatura ou área, faça um teste de Misticismo; você dissipa as magias com CD igual ou menor que o resultado do teste. Se lançada contra um item mágico, o transforma em um item mundano por 1d6 rodadas (sem teste de resistência).\n\n+12 PM: muda a área para esfera com 9m de raio. Em vez do normal, cria um efeito de disjunção. Todas as magias na área são automaticamente dissipadas e todos os itens mágicos na área, exceto aqueles que você estiver carregando, viram itens mundanos por uma cena (com direito a um teste de Vontade para evitar esse efeito). Requer 5º círculo.",
+                "max": "",
+                "id": "-P7y1saben80R09R_CXg"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_melee_list",
+                "current": "Adaga no fígado",
+                "max": "",
+                "id": "-P7y1sacqTgKu5qz16BE"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_meleedescription",
+                "current": "+13 (1d4+0, 19)",
+                "max": "",
+                "id": "-P7y1sadALoyqwfUUcJe"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_nomeataque",
+                "current": "Adaga no fígado",
+                "max": "",
+                "id": "-P7y1saeGoyAPSF5b7EV"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_bonusataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1safwNPWEXVyj_2L"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_danoataque",
+                "current": "1d4",
+                "max": "",
+                "id": "-P7y1sagRNRjQxFr28Hq"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_danoextraataque",
+                "current": 0,
+                "max": "",
+                "id": "-P7y1sah-dbEHSmC3ng1"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_dadoextraataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1sajUGbWK2KL5fUI"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-P7y1sakAvil0cpRNlq6"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_multiplicadorcriticoataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1salKhT3HiZHI1Xa"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_danocriticoataque",
+                "current": "1d4 + 1d4 + 0 + 0",
+                "max": "",
+                "id": "-P7y1samgeb0w07f6P_E"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1sanHOYV9M_SjvVt"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_ataquetipodedano",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sanHOYV9M_SjvVu"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P7y1sao1vSyh1LUZ_qr"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrq_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sapJ046DcyJCl15"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_melee_list",
+                "current": "Adaga nas costas + dano elétrico",
+                "max": "",
+                "id": "-P7y1saq3al50P5_c-xI"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_meleedescription",
+                "current": "+11 (1d4+1d6+1, 19)",
+                "max": "",
+                "id": "-P7y1saq3al50P5_c-xJ"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_nomeataque",
+                "current": "Adaga nas costas + dano elétrico",
+                "max": "",
+                "id": "-P7y1sarnV_IkKyOYZTA"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1sarnV_IkKyOYZTB"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_danoataque",
+                "current": "1d4",
+                "max": "",
+                "id": "-P7y1sasl7gd90ngq1dG"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_danoextraataque",
+                "current": 1,
+                "max": "",
+                "id": "-P7y1sasl7gd90ngq1dH"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_dadoextraataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-P7y1satHJ6C2OI_c2Tf"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-P7y1satHJ6C2OI_c2Tg"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_multiplicadorcriticoataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1sau5aKxn8-FFKxG"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_danocriticoataque",
+                "current": "1d4 + 1d4 + 0 + 0",
+                "max": "",
+                "id": "-P7y1sav5thMs_gxXOwr"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1sav5thMs_gxXOws"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_ataquetipodedano",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sawdpz-ETu5ysbg"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P7y1sawdpz-ETu5ysbh"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrr_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sax0zrecq-VAwKb"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_melee_list",
+                "current": "Adaga arma mágica 1 e ataque furtivo flanqueando",
+                "max": "",
+                "id": "-P7y1sayyEKb9LIb1jiJ"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_meleedescription",
+                "current": "+13 (1d4+0+3, 19)",
+                "max": "",
+                "id": "-P7y1sazl6diSjumeMWW"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_nomeataque",
+                "current": "Adaga arma mágica 1 e ataque furtivo flanqueando",
+                "max": "",
+                "id": "-P7y1sb1hXnukoxGgk-m"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_bonusataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1sb7_gdCj1bp5wG7"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_danoataque",
+                "current": "1d4",
+                "max": "",
+                "id": "-P7y1sb8swrqv4bljaD6"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_danoextraataque",
+                "current": 3,
+                "max": "",
+                "id": "-P7y1sb9tlsXdSsY4c2m"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_dadoextraataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1sb9tlsXdSsY4c2n"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-P7y1sbAxTsC8mcIr8YP"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_multiplicadorcriticoataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1sbBabG3xbhyTakN"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_danocriticoataque",
+                "current": "1d4 + 1d4 + 0 + 0",
+                "max": "",
+                "id": "-P7y1sbBabG3xbhyTakO"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1sbCXYsSZxKpRVir"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_ataquetipodedano",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sbCXYsSZxKpRVis"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P7y1sbDJIa1pIgT4Bbk"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1sZ8jtZSygkuVyrs_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1sbECR1Hd0cjp6lJ"
+            }
+        ],
+        "abilities": [
+            {
+                "name": "Iniciativa",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:default} {{name=Teste de iniciativa da @{selected|token_name}:}} {{Resultado=[[1d20+@{iniciativatotal}&{tracker}]]}}",
+                "order": -1
+            },
+            {
+                "name": "Adaga-Mental",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:default} {{name= Adaga Mental}} {{Dano=[[2d6]]}} {{CD [[14]]}}",
+                "order": -1
+            },
+            {
+                "name": "1Pericias",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:t20}{{character=@{character_name}}}{{rollname=Teste de Perícia}}{{theroll=?{Perícia: |Acrobacia,Acrobacia[[1d20+@{acrobaciatotal}]]| Adestramento,Adestramento[[1d20+@{adestramentototal}]]| Atletismo,Atletismo[[1d20+@{atletismototal}]]| Atuação,Atuação[[1d20+@{atuacaototal}]]| Cavalgar,Cavalgar[[1d20+@{cavalgartotal}]]| Conhecimento,Conhecimento[[1d20+@{conhecimentototal}]]| Cura,Cura[[1d20+@{curatotal}]]| Diplomacia,Diplomacia[[1d20+@{diplomaciatotal}]]| Enganação,Enganação[[1d20+@{enganacaototal}]]|  Furtividade,Furtividade[[1d20+@{furtividadetotal}]]| Guerra,Guerra[[1d20+@{guerratotal}]]| Intimidação,Intimidação[[1d20+@{intimidacaototal}]]| Intuição,Intuição[[1d20+@{intuicaototal}]]| Investigação,Investigação[[1d20+@{investigacaototal}]]| Jogatina,Jogatina[[1d20+@{jogatinatotal}]]| Ladinagem,Ladinagem[[1d20+@{ladinagemtotal}]]| Luta,Luta[[1d20+@{lutatotal}]]| Misticismo,Misticismo[[1d20+@{misticismototal}]]| Nobreza,Nobreza[[1d20+@{nobrezatotal}]]| Ofício,Oficio [[1d20+@{oficiototal}]]|Ofício2,Oficio2[[1d20+@{oficio2total}]]| Percepção,Percepção[[1d20+@{percepcaototal}]]| Pilotagem,Pilotagem[[1d20+@{pilotagemtotal}]]| Pontaria,Pontaria[[1d20+@{pontariatotal}]]|\nReligião,Religião[[1d20+@{religiaototal}]]| Sobrevivência,Sobrevivência[[1d20+@{sobrevivenciatotal}]]}}}",
+                "order": -1
+            },
+            {
+                "name": "2Resistências",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:t20}{{character=@{character_name}}}{{rollname=Teste de Perícia}}{{theroll=?{Perícia: | Fortitude,Fortitude[[1d20+@{fortitudetotal}]]|\nReflexos,Reflexos[[1d20+@{reflexostotal}]]| Vontade,Vontade[[1d20+@{vontadetotal}]]}}}",
+                "order": -1
+            },
+            {
+                "name": "0Atributos",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:t20}{{character=@{character_name}}}{{rollname=Teste de Atributo}}{{theroll=?{Atributo: |Força,Força[[1d20+@{for_mod}]]| Destreza,Destreza[[1d20+@{des_mod}]]| Constituição,Constituição[[1d20+@{con_mod}]]| Inteligência,Inteligência[[1d20+@{int_mod}]]| Sabedoria,Sabedoria[[1d20+@{sab_mod}]]| Carisma,Carisma[[1d20+@{car_mod}]]}}}",
+                "order": -1
+            },
+            {
+                "name": "Conhecimento-Foco",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:default} {{name= Conhecimento}} {{Teste 1=[[1d20+@{conhecimentototal}]]}} {{Teste 2=[[1d20+@{conhecimentototal}]]}}",
+                "order": -1
+            }
+        ]
+    }
+}

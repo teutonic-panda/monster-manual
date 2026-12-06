@@ -1,0 +1,3924 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-714180497_8470728",
+        "name": "Oliver, O Escriba Sombrio",
+        "avatar": "https://files.d20.io/images/500246611/Zu4xp9hYQE8nGAEsbREjQA/med.jpg?1788806217",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "{\"imgsrc\":\"https://files.d20.io/images/500246789/OFF4k8oO6luRYaxdewTgJQ/med.png?1788806300\",\"width\":70,\"height\":70}",
+        "tags": "[]",
+        "controlledby": "-O1mVQQIoVfw2gf737lH,all",
+        "inplayerjournals": "-O1mVQQIoVfw2gf737lH,all",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-O43McGB880PtdhLJVnj"
+            },
+            {
+                "name": "for_mod",
+                "current": 0,
+                "max": "",
+                "id": "-O43McK9WSel1nxKb0EP"
+            },
+            {
+                "name": "fakefor",
+                "current": " ",
+                "max": "",
+                "id": "-O43McKLJ6V59gjge3qE"
+            },
+            {
+                "name": "menace_for",
+                "current": 0,
+                "max": "",
+                "id": "-O43McKTNHtINpl7AvNV"
+            },
+            {
+                "name": "des_mod",
+                "current": -1,
+                "max": "",
+                "id": "-O43McKeVtwf-THebg__"
+            },
+            {
+                "name": "fakedes",
+                "current": " ",
+                "max": "",
+                "id": "-O43McQuMvQJywF1Xl3v"
+            },
+            {
+                "name": "menace_des",
+                "current": -1,
+                "max": "",
+                "id": "-O43McR21VLa1AWzDUT1"
+            },
+            {
+                "name": "con_mod",
+                "current": 2,
+                "max": "",
+                "id": "-O43McR9DSrfgbpkZKGi"
+            },
+            {
+                "name": "fakecon",
+                "current": " ",
+                "max": "",
+                "id": "-O43McRGzqRSwznbmEXG"
+            },
+            {
+                "name": "menace_con",
+                "current": 2,
+                "max": "",
+                "id": "-O43McRXsfWtU4omQW7E"
+            },
+            {
+                "name": "int_mod",
+                "current": 5,
+                "max": "",
+                "id": "-O43McRimZklKTRfN15H"
+            },
+            {
+                "name": "fakeint",
+                "current": " ",
+                "max": "",
+                "id": "-O43McRrK0ZucC6MAwme"
+            },
+            {
+                "name": "menace_int",
+                "current": 5,
+                "max": "",
+                "id": "-O43McRy_YFvf_YqiCOj"
+            },
+            {
+                "name": "sab_mod",
+                "current": 6,
+                "max": "",
+                "id": "-O43McS6nXx64fS4VABV"
+            },
+            {
+                "name": "fakesab",
+                "current": " ",
+                "max": "",
+                "id": "-O43McTEhhDFQHHJq5k0"
+            },
+            {
+                "name": "menace_sab",
+                "current": 6,
+                "max": "",
+                "id": "-O43McTLG32hkG7IOFAu"
+            },
+            {
+                "name": "car_mod",
+                "current": 2,
+                "max": "",
+                "id": "-O43McTVdZXNv9jk3BUa"
+            },
+            {
+                "name": "fakecar",
+                "current": " ",
+                "max": "",
+                "id": "-O43McTdqbdxlWluAdcO"
+            },
+            {
+                "name": "menace_car",
+                "current": 2,
+                "max": "",
+                "id": "-O43McTkqjZ2Es0SlOsJ"
+            },
+            {
+                "name": "condicaomodataquecc",
+                "current": 0,
+                "max": "",
+                "id": "-O43McU1uk5PciIbSykK"
+            },
+            {
+                "name": "condicaomodataquedis",
+                "current": 0,
+                "max": "",
+                "id": "-O43McU7svTW3E1KpAu_"
+            },
+            {
+                "name": "condicaomodataque",
+                "current": 0,
+                "max": "",
+                "id": "-O43McUHGcc_VgkalGHP"
+            },
+            {
+                "name": "condicaoperfisico",
+                "current": 0,
+                "max": "",
+                "id": "-O43McUNL8IBsSwfXvZR"
+            },
+            {
+                "name": "condicaopermental",
+                "current": 0,
+                "max": "",
+                "id": "-O43McUUh24fd5zUR1TN"
+            },
+            {
+                "name": "condicaopericia",
+                "current": 0,
+                "max": "",
+                "id": "-O43McUaohYfcavGKN2Y"
+            },
+            {
+                "name": "condicaopercepcao",
+                "current": 0,
+                "max": "",
+                "id": "-O43McUkfh-g4EhZMZKq"
+            },
+            {
+                "name": "condicaoiniciativa",
+                "current": 0,
+                "max": "",
+                "id": "-O43McUpc0P_cF2rdcOf"
+            },
+            {
+                "name": "condicaodefesa",
+                "current": 0,
+                "max": "",
+                "id": "-O43McUwbk_7rocffx1o"
+            },
+            {
+                "name": "condicaoreflexo",
+                "current": 0,
+                "max": "",
+                "id": "-O43McV1DME93yvB_dl8"
+            },
+            {
+                "name": "condicaocego",
+                "current": 0,
+                "max": "",
+                "id": "-O43McV71XVexRV8M51E"
+            },
+            {
+                "name": "rollicon",
+                "current": "",
+                "max": "",
+                "id": "-O43McVEvWwiPAguj2CW"
+            },
+            {
+                "name": "attackicon",
+                "current": "",
+                "max": "",
+                "id": "-O43McVIGdDisunZBBWn"
+            },
+            {
+                "name": "skillsicon",
+                "current": "",
+                "max": "",
+                "id": "-O43McVMznbKVDjzPI5L"
+            },
+            {
+                "name": "damageicon",
+                "current": "",
+                "max": "",
+                "id": "-O43McVQO12uaPRq2XbN"
+            },
+            {
+                "name": "defenseicon",
+                "current": "",
+                "max": "",
+                "id": "-O43McVV_-6bOwshjwzX"
+            },
+            {
+                "name": "armoricon",
+                "current": "",
+                "max": "",
+                "id": "-O43McVZELeOmJez0qmB"
+            },
+            {
+                "name": "shieldicon",
+                "current": "",
+                "max": "",
+                "id": "-O43McVcG3H3iez91Qti"
+            },
+            {
+                "name": "resistsicon",
+                "current": "",
+                "max": "",
+                "id": "-O43McVgi_jyG3Qah5mR"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 4,
+                "max": "",
+                "id": "-O43McWbyyqnHFzWqvw4"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 3,
+                "max": "",
+                "id": "-O43McWi7S8v9tOamfYc"
+            },
+            {
+                "name": "defesatotal",
+                "current": 21,
+                "max": "",
+                "id": "-O43McWwzJ9dFpGk0pdd"
+            },
+            {
+                "name": "menace_defense",
+                "current": 21,
+                "max": "",
+                "id": "-O43McX5cyAie8V_gZ86"
+            },
+            {
+                "name": "menace_name",
+                "current": "Oliver, O Escriba Sombrio",
+                "max": "",
+                "id": "-O43McXEGQFzI48zaLJ6"
+            },
+            {
+                "name": "menace_hp",
+                "current": 57,
+                "max": "",
+                "id": "-O43McXLvpmw4eo-LopE"
+            },
+            {
+                "name": "menace_mp",
+                "current": 60,
+                "max": "",
+                "id": "-O43McXS5kE846sLSjIc"
+            },
+            {
+                "name": "menace_nd",
+                "current": "9",
+                "max": "",
+                "id": "-O43McXZQXqeUytwlP2d"
+            },
+            {
+                "name": "menace_init",
+                "current": "+3",
+                "max": "",
+                "id": "-O43McXf-QAOMzikiwfH"
+            },
+            {
+                "name": "menace_percep",
+                "current": "+20",
+                "max": "",
+                "id": "-O43McXj3Lx71FuKxgwE"
+            },
+            {
+                "name": "menace_fortitude",
+                "current": "+11",
+                "max": "",
+                "id": "-O43McXpSEaogosCYgSK"
+            },
+            {
+                "name": "menace_reflex",
+                "current": "+4",
+                "max": "",
+                "id": "-O43McXsrdw7BYn9lGbt"
+            },
+            {
+                "name": "menace_will",
+                "current": "+15",
+                "max": "",
+                "id": "-O43McXvmbkTd1GJRnE3"
+            },
+            {
+                "name": "menace_acrobaciatotal",
+                "current": "+3",
+                "max": "",
+                "id": "-O43McY_LbHrtFrA_dsC"
+            },
+            {
+                "name": "menace_adestramentototal",
+                "current": "+6",
+                "max": "",
+                "id": "-O43McYdz2UuONHiPKII"
+            },
+            {
+                "name": "menace_atletismototal",
+                "current": "+4",
+                "max": "",
+                "id": "-O43McYinQ6pFt8Yftgg"
+            },
+            {
+                "name": "menace_atuacaototal",
+                "current": "+6",
+                "max": "",
+                "id": "-O43McYoHBnkcc7HvNeb"
+            },
+            {
+                "name": "menace_cavalgartotal",
+                "current": "+3",
+                "max": "",
+                "id": "-O43McYvMqCmj9pCvwFa"
+            },
+            {
+                "name": "menace_conhecimentototal",
+                "current": "+9",
+                "max": "",
+                "id": "-O43McZ-K5pjgtoCoZ9u"
+            },
+            {
+                "name": "menace_curatotal",
+                "current": "+15",
+                "max": "",
+                "id": "-O43McZ5SbalQv7-7yWD"
+            },
+            {
+                "name": "menace_diplomaciatotal",
+                "current": "+6",
+                "max": "",
+                "id": "-O43McZACT_-XLIDkkIZ"
+            },
+            {
+                "name": "menace_enganacaototal",
+                "current": "+6",
+                "max": "",
+                "id": "-O43McZGItb-30xUUGux"
+            },
+            {
+                "name": "menace_furtividadetotal",
+                "current": "+3",
+                "max": "",
+                "id": "-O43McZOLurF96-yRB14"
+            },
+            {
+                "name": "menace_guerratotal",
+                "current": "+9",
+                "max": "",
+                "id": "-O43McZT2xZA1DSagq5o"
+            },
+            {
+                "name": "menace_intimidacaototal",
+                "current": "+6",
+                "max": "",
+                "id": "-O43McZXpl92tf-ikoTP"
+            },
+            {
+                "name": "menace_intuicaototal",
+                "current": "+19",
+                "max": "",
+                "id": "-O43McZcYcZ_LiShE1pw"
+            },
+            {
+                "name": "menace_investigacaototal",
+                "current": "+15",
+                "max": "",
+                "id": "-O43McZhLURxG1wmaJAV"
+            },
+            {
+                "name": "menace_jogatinatotal",
+                "current": "+6",
+                "max": "",
+                "id": "-O43McZlr-MA347wh5WT"
+            },
+            {
+                "name": "menace_ladinagemtotal",
+                "current": "+3",
+                "max": "",
+                "id": "-O43McZqZwN5KHRCEUcS"
+            },
+            {
+                "name": "menace_misticismototal",
+                "current": "+13",
+                "max": "",
+                "id": "-O43Mc_06ed6INGD2-LD"
+            },
+            {
+                "name": "menace_nobrezatotal",
+                "current": "+23",
+                "max": "",
+                "id": "-O43Mc_5DspGXWcHCKbz"
+            },
+            {
+                "name": "menace_oficiototal",
+                "current": "+13",
+                "max": "",
+                "id": "-O43Mc_VdmmfnMKSrBWd"
+            },
+            {
+                "name": "menace_oficio2total",
+                "current": "+14",
+                "max": "",
+                "id": "-O43Mc_l6PqHuPzJj0zn"
+            },
+            {
+                "name": "menace_pilotagemtotal",
+                "current": "+3",
+                "max": "",
+                "id": "-O43Mca3gzHJlnevLYYU"
+            },
+            {
+                "name": "menace_religiaototal",
+                "current": "+14",
+                "max": "",
+                "id": "-O43Mca9hOVUxyH_pZMn"
+            },
+            {
+                "name": "menace_sobrevivenciatotal",
+                "current": "+14",
+                "max": "",
+                "id": "-O43McaFvPD8nIi4JifC"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-O43McfBxIvWedwOQsq2"
+            },
+            {
+                "name": "carga",
+                "current": "8.5",
+                "max": "",
+                "id": "-O43McfJ6ZdGoQac9lJO"
+            },
+            {
+                "name": "limite",
+                "current": 12,
+                "max": "",
+                "id": "-O43McfQkQLMLLbciJC1"
+            },
+            {
+                "name": "maxima",
+                "current": 24,
+                "max": "",
+                "id": "-O43McfTWE2QYrn73jhG"
+            },
+            {
+                "name": "menace_treasure",
+                "current": "Apito, Insígnia da Milícia, Traje de viajante, Símbolo sagrado, Instrumentos de Escriba, Organizador de pergaminhos, Pergaminho de Cura (2d8+2), Maleta de Medicamentos Aprimorado, Relicário com foto de família, Gibão de Pele, Mochila de Aventureiro, Instrumentos de CozinheiroAprimorado, Ábaco",
+                "max": "",
+                "id": "-O43McfegarTO8kEuT-3"
+            },
+            {
+                "name": "sab",
+                "current": "6",
+                "max": "",
+                "id": "-O43Mm1XEnFbEV8rkf0D"
+            },
+            {
+                "name": "int",
+                "current": "5",
+                "max": "",
+                "id": "-O43MnSTentIV0gEKKng"
+            },
+            {
+                "name": "con",
+                "current": "2",
+                "max": "",
+                "id": "-O43MuHhdawS1XMOburq"
+            },
+            {
+                "name": "car",
+                "current": "2",
+                "max": "",
+                "id": "-O43MvEIgCRBfNXLRFDw"
+            },
+            {
+                "name": "des",
+                "current": "-1",
+                "max": "",
+                "id": "-O43N9aXNQ4ttttF2fJv"
+            },
+            {
+                "name": "for",
+                "current": "0",
+                "max": "",
+                "id": "-O43NB5pXux49to_ZlOu"
+            },
+            {
+                "name": "trace",
+                "current": "Humano",
+                "max": "",
+                "id": "-O43U8OiTLXcy6wLNlUG"
+            },
+            {
+                "name": "tlevel",
+                "current": "Frade",
+                "max": "",
+                "id": "-O43V-FLVCYlfZfHK2JQ"
+            },
+            {
+                "name": "religiao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O43V8ehK1ygy7Og5mja"
+            },
+            {
+                "name": "vontade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O43V9S1sTD10Urgvh1P"
+            },
+            {
+                "name": "percepcao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O43VHV6PPTbnY6sBI2n"
+            },
+            {
+                "name": "furtividade_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-O43VMXmT6fViuQamYQf"
+            },
+            {
+                "name": "fortitude_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O43VN4B3Kl9oJZSVkqu"
+            },
+            {
+                "name": "oficio_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O43VOscGkvZDPwiQ79R"
+            },
+            {
+                "name": "oficionome",
+                "current": "Escriba",
+                "max": "",
+                "id": "-O43VRXJJbBFvP12KX4a"
+            },
+            {
+                "name": "misticismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O43VRXYj8r0Hjhws9rG"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O43VmQO1GYigO1Fnk6U"
+            },
+            {
+                "name": "charnivel",
+                "current": "9",
+                "max": "",
+                "id": "-O43WzB8vp8ji6DRA9Oy"
+            },
+            {
+                "name": "manatemp",
+                "current": "0",
+                "max": "",
+                "id": "-O43X-AH2lN3SXByN0fR"
+            },
+            {
+                "name": "cura_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O43X-AZuZS5t6fGRaP3"
+            },
+            {
+                "name": "mana",
+                "current": "60",
+                "max": 60,
+                "id": "-O43X-CPbpCnVvTzMv2f"
+            },
+            {
+                "name": "torigin",
+                "current": "Guarda",
+                "max": "",
+                "id": "-O43YWwAa5P_mb7jFqlB"
+            },
+            {
+                "name": "oficio2_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O43iTvqQr-j0FgPBA6M"
+            },
+            {
+                "name": "oficio2nome",
+                "current": "Cozinheiro",
+                "max": "",
+                "id": "-O43iWwR-QZAK6nLNGu7"
+            },
+            {
+                "name": "armadura2",
+                "current": "Escudo",
+                "max": "",
+                "id": "-O43ieuTDaLJC_Cwyc4Z"
+            },
+            {
+                "name": "sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O43ixGx1DHqm_gL9Ci0"
+            },
+            {
+                "name": "extraslot",
+                "current": "2",
+                "max": "",
+                "id": "-O43oNfBKwhYvyRKoLmR"
+            },
+            {
+                "name": "repeating_equipment_-O43pIoszpYhWqPFV3pS_equipname",
+                "current": "Apito",
+                "max": "",
+                "id": "-O43pLiyA4630vb_vIV1"
+            },
+            {
+                "name": "repeating_equipment_-O43pIoszpYhWqPFV3pS_equipslot",
+                "current": "0",
+                "max": "",
+                "id": "-O43pNaoeFZV8gsl6fmx"
+            },
+            {
+                "name": "intuicao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O44-vRJ4vyzJ2URhuqD"
+            },
+            {
+                "name": "iniciativa_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-O4402goES4ym9-_41fm"
+            },
+            {
+                "name": "deslocamento",
+                "current": "9 metros",
+                "max": "",
+                "id": "-O440AzU12famKtMCLoo"
+            },
+            {
+                "name": "cdatributo",
+                "current": "@{sab_mod} + @{condicaopermental}",
+                "max": "",
+                "id": "-O440BJ1mVq4ab550Sth"
+            },
+            {
+                "name": "repeating_abilities_-O440SLakakPXS8qkCYG_abilitydescription",
+                "current": "Você se torna treinado em duas perícias a sua escolha (não precisam ser da sua classe). Você pode trocar uma dessas perícias por um poder geral a sua escolha.\nCura\nEscrever Pergaminho",
+                "max": "",
+                "id": "-O440U9gPD3bCcSWjobM"
+            },
+            {
+                "name": "repeating_abilities_-O440SLakakPXS8qkCYG_nameability",
+                "current": "Versátil",
+                "max": "",
+                "id": "-O440_Crny7nAQxh-ACM"
+            },
+            {
+                "name": "investigacao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O440bqhe96hnBSYklt0"
+            },
+            {
+                "name": "intimidacao_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-O440njS1RR1gQFqo_Ml"
+            },
+            {
+                "name": "repeating_abilities_-O453rkLHThlibhw4xCu_abilitydescription",
+                "current": "Você pode usar a perícia Ofício (escriba) para fabricar pergaminhos com magias que conheça. Veja a página 121 para a regra de fabricar itens e as páginas 333 e 341 para as regras de pergaminhos. De acordo com o mestre, você pode usar objetos similares, como runas, tabuletas de argila etc. Pré-requisitos: habilidade de classe Magias, treinado em Ofício (escriba).",
+                "max": "",
+                "id": "-O454-4OdNKnfx1d5h9u"
+            },
+            {
+                "name": "repeating_abilities_-O453rkLHThlibhw4xCu_nameability",
+                "current": "Raça - Escrever Pergaminhos",
+                "max": "",
+                "id": "-O4541mSaRna5Y_wuCaU"
+            },
+            {
+                "name": "enganacao_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-O454EoQ7-TOzTzQOvcM"
+            },
+            {
+                "name": "repeating_abilities_-O46S-RVbiIUDEMmaVmF_abilitydescription",
+                "current": "Você recebe +2 em Investigação e soma sua Inteligência em Intuição. Pré-requisito: Int 1.",
+                "max": "",
+                "id": "-O46S2zPTuHPtENWLz2_"
+            },
+            {
+                "name": "repeating_abilities_-O46S-RVbiIUDEMmaVmF_nameability",
+                "current": "Origem - Investigador",
+                "max": "",
+                "id": "-O46S5N-PrEB5du126o3"
+            },
+            {
+                "name": "nobreza_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O46lEBRGuInnv2ftGzn"
+            },
+            {
+                "name": "diplomacia_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-O46ltcCnKNhk_0zP-02"
+            },
+            {
+                "name": "cstype",
+                "current": "0",
+                "max": "",
+                "id": "-O47DW8RjxZIH9U1HHD0"
+            },
+            {
+                "name": "divindade",
+                "current": "Tenebra",
+                "max": "",
+                "id": "-O47ZXdNO9KOTwpKelA3"
+            },
+            {
+                "name": "repeating_equipment_-O48CPcuAOCrIMInKLhH_equipname",
+                "current": "Insígnia da Milícia",
+                "max": "",
+                "id": "-O48CU-BBTpgV3f5prXc"
+            },
+            {
+                "name": "investigacaooutros",
+                "current": "2",
+                "max": "",
+                "id": "-O4CcSDwLPlKrvy4htvG"
+            },
+            {
+                "name": "intuicaooutros",
+                "current": "5",
+                "max": "",
+                "id": "-O4CcTZFoGqD8JE836VH"
+            },
+            {
+                "name": "proficiencias",
+                "current": "",
+                "max": "",
+                "id": "-O4CcYmIL_zcl5L4bxpl"
+            },
+            {
+                "name": "ts",
+                "current": "562",
+                "max": "",
+                "id": "-O4CdAN55Z3FgeZGmFl3"
+            },
+            {
+                "name": "repeating_abilities_-O4CdeGGtss6-U7BP0k0_abilitydescription",
+                "current": "Você pode gastar 1 PM e uma ação padrão para cobrir sua mão com energia negativa e tocar uma criatura em alcance corpo a corpo. A criatura sofre [[2d6]] pontos de dano de trevas (Fortitude CD Sab reduz à metade) e você recupera PV iguais à metade do dano causado. Você pode aprender Toque Vampírico como uma magia divina. Se fizer isso, o custo dela diminui em –1 PM. e",
+                "max": "",
+                "id": "-O4Cdjm_sgF60_BBchCC"
+            },
+            {
+                "name": "repeating_abilities_-O4CdeGGtss6-U7BP0k0_nameability",
+                "current": "Tenebra - Carícia Sombria",
+                "max": "",
+                "id": "-O4Cdt4ZDfnYCV_kXcV5"
+            },
+            {
+                "name": "repeating_abilities_-O4CeAoAiqVZv1O1EUeU_abilitydescription",
+                "current": "Você enxerga perfeitamente no escuro, incluindo em magias de escuridão.",
+                "max": "",
+                "id": "-O4CeCv0qJBQG9BXLmBs"
+            },
+            {
+                "name": "repeating_abilities_-O4CeAoAiqVZv1O1EUeU_nameability",
+                "current": "Tenebra - Visão nas Trevas ",
+                "max": "",
+                "id": "-O4CeHDgiN88kIswpj3Q"
+            },
+            {
+                "name": "repeating_spells1_-O4Ch8mmjQopjGFRsr9q_spelldescription",
+                "current": "Você canaliza energia negativa contra um alvo, causando 2d8+2 pontos de dano de trevas (ou curando 2d8+2 PV, Se for um morto-vivo). Infligir Ferimentos anula Curar Ferimentos.\n+1 PM: além do normal, se falhar na resistência, o alvo fica fraco pela cena.\n+2 PM: aumenta o dano em 1d8+1.\n+2 PM: muda a resistência para nenhum. Como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e o efeito da magia.\n+5 PM: muda o alcance para curto e o alvo para criaturas escolhidas.",
+                "max": "",
+                "id": "-O4ChHSO1DZg8CXOyepj"
+            },
+            {
+                "name": "repeating_spells1_-O4Ch8mmjQopjGFRsr9q_namespell",
+                "current": "N1 Infligir Ferimentos +1 PM",
+                "max": "",
+                "id": "-O4Cj4wZeUoEIRsKVFf8"
+            },
+            {
+                "name": "repeating_spells1_-O4Ch8mmjQopjGFRsr9q_spelltipo",
+                "current": "(Necromancia)",
+                "max": "",
+                "id": "-O4Cj6JeosUiSzA6Hb_f"
+            },
+            {
+                "name": "repeating_spells1_-O4Ch8mmjQopjGFRsr9q_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-O4Cj7uBOMIkeAzjgLjn"
+            },
+            {
+                "name": "repeating_spells1_-O4Ch8mmjQopjGFRsr9q_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-O4CjApU1krybVi_Gbrc"
+            },
+            {
+                "name": "repeating_spells1_-O4Ch8mmjQopjGFRsr9q_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-O4CjCNQzPIqGJ4etQUD"
+            },
+            {
+                "name": "repeating_spells1_-O4Ch8mmjQopjGFRsr9q_spellalvoarea",
+                "current": "1 criatura",
+                "max": "",
+                "id": "-O4CjFUPhKTEFRj3lITg"
+            },
+            {
+                "name": "repeating_spells1_-O4Ch8mmjQopjGFRsr9q_spellresistencia",
+                "current": "Fortitude reduz à metade.",
+                "max": "",
+                "id": "-O4CjIdb4EdAKKWM2WpM"
+            },
+            {
+                "name": "repeating_spells1_-O4DgiEriJwEKc0ZIV5o_spelldescription",
+                "current": "Você canaliza luz que recupera [[2d8+2]] pontos de vida na criatura\ntocada.\nTruque: muda o alvo para 1 morto-vivo. Em vez do normal, causa 1d8 pontos de dano de luz (Vontade reduz à metade).\n+1 PM: aumenta a cura em +1d8+1.\n+2 PM: também remove uma condição de fadiga do alvo.\n+2 PM: muda o alcance para curto.\n+5 PM: muda o alcance para curto e o alvo para criaturas escolhidas.",
+                "max": "",
+                "id": "-O4Dgm69-tq3e_OxCvc2"
+            },
+            {
+                "name": "repeating_spells1_-O4DgiEriJwEKc0ZIV5o_namespell",
+                "current": "N1 Curar Ferimentos+1 PM",
+                "max": "",
+                "id": "-O4Dgmq83rBUTWu4NtD-"
+            },
+            {
+                "name": "repeating_spells1_-O4DgiEriJwEKc0ZIV5o_spelltipo",
+                "current": "Evocação",
+                "max": "",
+                "id": "-O4Dgo5wwGipaIOX02i3"
+            },
+            {
+                "name": "repeating_spells1_-O4DgiEriJwEKc0ZIV5o_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-O4Dgpd3aDbdquqIFSOI"
+            },
+            {
+                "name": "repeating_spells1_-O4DgiEriJwEKc0ZIV5o_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-O4DgrQ9Vc6kBOi-nPSJ"
+            },
+            {
+                "name": "repeating_spells1_-O4DgiEriJwEKc0ZIV5o_spellalvoarea",
+                "current": "1 criatura",
+                "max": "",
+                "id": "-O4DgtvX4DE8S7Fen1u9"
+            },
+            {
+                "name": "repeating_spells1_-O4DgiEriJwEKc0ZIV5o_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-O4Dgv6Z5GLJ_FGXt80Y"
+            },
+            {
+                "name": "repeating_spells1_-O4HiG050EaNZp6YFGSa_spelldescription",
+                "current": "Você invoca a arma preferida de sua divindade (caso sua divindade possua uma), que surge flutuando a seu lado. Uma vez por rodada, quando você sofre um ataque corpo a corpo, pode usar uma reação para que a arma cause automaticamente [[2d6]] pontos de dano do tipo da arma — por exemplo, uma espada longa causa dano de corte — no oponente que fez o ataque. Esta magia se dissipa se você morrer. \n+1 PM: além do normal, a arma o protege. Você recebe +1 na Defesa.\n+2 PM: aumenta o bônus na Defesa\nem +1.\n+2 PM: muda a duração para sustentada. Além do normal, uma vez por rodada, você pode gastar uma ação livre para fazer a arma acertar automaticamente um alvo adjacente. Se a arma atacar, não poderá contra-atacar até seu próximo turno. Requer 2º círculo.\n+2 PM: muda o tipo do dano para essência. Requer 2º círculo.\n+2 PM: aumenta o dano causado pela arma em +1d6 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n+5 PM: invoca duas armas, permitindo que você contra-ataque (ou ataque, se usar o aprimoramento acima) duas vezes por rodada. Requer 3º círculo.",
+                "max": "",
+                "id": "-O4HiIJhaDsaHiDh2nni"
+            },
+            {
+                "name": "repeating_spells1_-O4HiG050EaNZp6YFGSa_namespell",
+                "current": "N1 Arma Espiritual +1 PM",
+                "max": "",
+                "id": "-O4HiOnQV0pFLRJ8lgmc"
+            },
+            {
+                "name": "repeating_spells1_-O4HiG050EaNZp6YFGSa_spelltipo",
+                "current": "Convocação",
+                "max": "",
+                "id": "-O4HiPn5eFasT20eSzys"
+            },
+            {
+                "name": "repeating_spells1_-O4HiG050EaNZp6YFGSa_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-O4HiRL9apzlltIEi3OB"
+            },
+            {
+                "name": "repeating_spells1_-O4HiG050EaNZp6YFGSa_spellalcance",
+                "current": "pessoal",
+                "max": "",
+                "id": "-O4HiSsAl3xAK217SDWw"
+            },
+            {
+                "name": "repeating_spells1_-O4HiG050EaNZp6YFGSa_spellalvoarea",
+                "current": "você",
+                "max": "",
+                "id": "-O4HiXifx-Iz-Ayh9OiQ"
+            },
+            {
+                "name": "repeating_spells1_-O4HiG050EaNZp6YFGSa_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-O4HiYxPxRWecFUtQj0f"
+            },
+            {
+                "name": "repeating_powers_-O4Hl9H1KKf7rOebqyxd_namepower",
+                "current": "N2 Aumento de Sabedoria",
+                "max": "",
+                "id": "-O4HlCTrOOkAMoiqNAXh"
+            },
+            {
+                "name": "manatotal",
+                "current": "60",
+                "max": "",
+                "id": "-O4HmGv86m54PiZc1O6r"
+            },
+            {
+                "name": "repeating_spells1_-O695Bq26XgoeShA3Jk3_spelldescription",
+                "current": "Envia um aviso telepático para uma criatura, mesmo que não possa vê-la nem tenha linha de efeito. Escolha um: \nAlerta: o alvo recebe +5 em seu próximo teste de Iniciativa e de Percepção dentro da cena.\n\nMensagem: o alvo recebe uma mensagem sua de até 25 palavras. Vocês devem ter um idioma em comum para o alvo poder entendê-lo.\n\n Localização: o alvo sabe onde você está naquele momento. Se você mudar de posição, ele não saberá.\n+1 PM: aumenta o alcance em um fator de 10 (90m para 900m, 900m para 9km e assim por diante).\n+1 PM: se escolher mensagem, o alvo pode enviar uma resposta de até 25 palavras para você até o fim de seu próximo turno.\n+2 PM: se escolher localização, muda a duração para cena. O alvo sabe onde você está mesmo que você mude de posição.\n+3 PM: aumenta o número de alvos em +1.",
+                "max": "",
+                "id": "-O695GnV6dUT6G8U-blj"
+            },
+            {
+                "name": "repeating_spells1_-O695Bq26XgoeShA3Jk3_namespell",
+                "current": "N3 Aviso  +1 PM",
+                "max": "",
+                "id": "-O695HLn64UqX56iqCxW"
+            },
+            {
+                "name": "repeating_spells1_-O695Bq26XgoeShA3Jk3_spelltipo",
+                "current": "Adivinhação",
+                "max": "",
+                "id": "-O695IWz3yJd0yQ_zPzA"
+            },
+            {
+                "name": "repeating_spells1_-O695Bq26XgoeShA3Jk3_spellexecucao",
+                "current": "movimento",
+                "max": "",
+                "id": "-O695JasfwC25EjxgpWS"
+            },
+            {
+                "name": "repeating_spells1_-O695Bq26XgoeShA3Jk3_spellalcance",
+                "current": "longo",
+                "max": "",
+                "id": "-O695KSQZEeZ0Rsd6XNJ"
+            },
+            {
+                "name": "repeating_spells1_-O695Bq26XgoeShA3Jk3_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-O695OOSGgfgKd1NHeYv"
+            },
+            {
+                "name": "repeating_spells1_-O695Bq26XgoeShA3Jk3_spellalvoarea",
+                "current": "1 criatura",
+                "max": "",
+                "id": "-O695RvuAMAKFygEXdBI"
+            },
+            {
+                "name": "repeating_abilities_-O6TbxU9ZctZtTedNb2O_abilitydescription",
+                "current": "Quando faz um teste de perícia, você pode gastar uma quantidade de PM a sua escolha (limitado pela sua Inteligência). Para cada PM que gastar, recebe +2 no teste. Você não pode usar esta habilidade em testes de ataque.",
+                "max": "",
+                "id": "-O6TbyfVhJDrLRcJLk1x"
+            },
+            {
+                "name": "repeating_abilities_-O6TbxU9ZctZtTedNb2O_nameability",
+                "current": "Erudição",
+                "max": "",
+                "id": "-O6Tc0mm_uk8QHHolWtp"
+            },
+            {
+                "name": "repeating_abilities_-O6TcGLCFImEm87jdin9_abilitydescription",
+                "current": "No 2º nível, você recebe um versiculário, um livro de anotações religiosas pessoais. Uma vez por dia, você pode gastar 1 hora estudando suas anotações no versiculário. Quando faz isso, escolha uma quantidade de magias igual à sua Inteligência (limitada por seu nível). Até o próximo dia, quando lança uma dessas magias, você recebe +1 PM para gastar em aprimoramentos. Se perder seu versiculário, você pode escrever outro com 1 semana de trabalho e o gasto de T$ 100.",
+                "max": "",
+                "id": "-O6TcJ9-EWwWfy5nlGgF"
+            },
+            {
+                "name": "repeating_abilities_-O6TcGLCFImEm87jdin9_nameability",
+                "current": "Versiculário",
+                "max": "",
+                "id": "-O6TcJkEglS1eSLl9hzb"
+            },
+            {
+                "name": "repeating_spells1_-O6Td9NKKtARMJLKUN37_spelldescription",
+                "current": "Abençoa seus aliados, que recebem +1 em testes de ataque e rolagens de dano. Bênção anula Perdição.\n+1 PM: muda o alvo para 1 cadáver e a duração para 1 semana. O cadáver não se decompõe nem pode ser transformado em morto-vivo.\n+2 PM: aumenta os bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).",
+                "max": "",
+                "id": "-O6TdBUneVoCwc0GqjzC"
+            },
+            {
+                "name": "repeating_spells1_-O6Td9NKKtARMJLKUN37_namespell",
+                "current": "N2 Bênção",
+                "max": "",
+                "id": "-O6TdBtdKD6gEQu-oJZy"
+            },
+            {
+                "name": "repeating_spells1_-O6Td9NKKtARMJLKUN37_spelltipo",
+                "current": "Encantamento",
+                "max": "",
+                "id": "-O6TdCivmkFCsGl4ucJJ"
+            },
+            {
+                "name": "repeating_spells1_-O6Td9NKKtARMJLKUN37_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-O6TdDkHzimamcGeSaQ5"
+            },
+            {
+                "name": "repeating_spells1_-O6Td9NKKtARMJLKUN37_spellalcance",
+                "current": "curto",
+                "max": "",
+                "id": "-O6TdEyv40TcyPKOroT3"
+            },
+            {
+                "name": "repeating_spells1_-O6Td9NKKtARMJLKUN37_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-O6TdG8A2DucsXjSjbm0"
+            },
+            {
+                "name": "repeating_spells1_-O6Td9NKKtARMJLKUN37_spellalvoarea",
+                "current": "aliados",
+                "max": "",
+                "id": "-O6TdHHnfEYFxH2GfzBo"
+            },
+            {
+                "name": "_reporder_repeating_spells1",
+                "current": "-O4Ch8mmjQopjGFRsr9q,-O4DgiEriJwEKc0ZIV5o,-O4HiG050EaNZp6YFGSa,-O6Td9NKKtARMJLKUN37,-O695Bq26XgoeShA3Jk3",
+                "max": "",
+                "id": "-O6TdQg1AbE3tW_MT9Fm"
+            },
+            {
+                "name": "repeating_powers_-O6XXxXXSBHNbfwYYJbM_powerdescription",
+                "current": "Você pode criar pergaminhos, como se tivesse o poder Escrever Pergaminho. Se tiver ambos, pode fabricar o dobro de pergaminhos ao mesmo tempo (pagando o custo de matéria-prima de ambos). Pré-requisito: treinado em Ofício (escriba).",
+                "max": "",
+                "id": "-O6XXyxMaX6AJ4uoDE5h"
+            },
+            {
+                "name": "repeating_powers_-O6XXxXXSBHNbfwYYJbM_namepower",
+                "current": "N3 Copista",
+                "max": "",
+                "id": "-O6XY3hkFN_qC6UwlZbG"
+            },
+            {
+                "name": "vidatotal",
+                "current": "57",
+                "max": "",
+                "id": "-O6XY_jdu6PuKBLrg0iE"
+            },
+            {
+                "name": "vida",
+                "current": "57",
+                "max": 57,
+                "id": "-O6XY_vCPEGH4o0lP_R4"
+            },
+            {
+                "name": "conhecimento_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-O6bO1Q031mVXHpU8Hpp"
+            },
+            {
+                "name": "percepcaooutros",
+                "current": "6",
+                "max": "",
+                "id": "-O6dJlgiQ3x-BEodQ5y3"
+            },
+            {
+                "name": "vontadeoutros",
+                "current": "1",
+                "max": "",
+                "id": "-O6dJm90_cuZw0apTRUf"
+            },
+            {
+                "name": "repeating_equipment_-O7Pu9f3Z-3XOC8rzZ7k_equipname",
+                "current": "Traje de viajante",
+                "max": "",
+                "id": "-O7PuB-aaPoroMrCbv34"
+            },
+            {
+                "name": "repeating_equipment_-O7PuM8KDS7Z63QM2aNK_equipname",
+                "current": "Símbolo sagrado",
+                "max": "",
+                "id": "-O7PuNM2-AsZZ1Fuem9U"
+            },
+            {
+                "name": "repeating_equipment_-O7PuM8KDS7Z63QM2aNK_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-O7PuOWR2O9CeXRperBe"
+            },
+            {
+                "name": "repeating_equipment_-O7PuM8KDS7Z63QM2aNK_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O7PuOd4eEmiJbWIyeXO"
+            },
+            {
+                "name": "repeating_equipment_-O7PuWDeqwQO1sPDXpeW_equipname",
+                "current": "Instrumentos de Escriba",
+                "max": "",
+                "id": "-O7PuYaLrCz8ybUpfcoT"
+            },
+            {
+                "name": "repeating_equipment_-O7PuWDeqwQO1sPDXpeW_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-O7Pudq9sXpF7PVdKYJJ"
+            },
+            {
+                "name": "to",
+                "current": "0",
+                "max": "",
+                "id": "-O7Pv2YSPHyGa16_4bxX"
+            },
+            {
+                "name": "repeating_equipment_-O7Pvbm1aJVUOgDHqt72_equipname",
+                "current": "Organizador de pergaminhos",
+                "max": "",
+                "id": "-O7PvcwvALr8o6C8L-7p"
+            },
+            {
+                "name": "repeating_equipment_-O7Pvbm1aJVUOgDHqt72_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-O7Pvicj6xEnLwEGBcBT"
+            },
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMPKYSbqYMnOMCnc"
+            },
+            {
+                "name": "for_mod",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPRKFbqy3fgSGfu"
+            },
+            {
+                "name": "fakefor",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMPS4p4eP_JvSojx"
+            },
+            {
+                "name": "menace_for",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPTJPKEDt41yvDn"
+            },
+            {
+                "name": "des_mod",
+                "current": -1,
+                "max": "",
+                "id": "-O7PwMPVJKZ60H4sRz-Q"
+            },
+            {
+                "name": "fakedes",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMPXq8p6fi89xcNs"
+            },
+            {
+                "name": "menace_des",
+                "current": -1,
+                "max": "",
+                "id": "-O7PwMPYMGMS6cPj0Hax"
+            },
+            {
+                "name": "con_mod",
+                "current": 2,
+                "max": "",
+                "id": "-O7PwMPYMGMS6cPj0Hay"
+            },
+            {
+                "name": "fakecon",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMPZhe_ioi65Wv_Y"
+            },
+            {
+                "name": "menace_con",
+                "current": 2,
+                "max": "",
+                "id": "-O7PwMPZhe_ioi65Wv_Z"
+            },
+            {
+                "name": "int_mod",
+                "current": 3,
+                "max": "",
+                "id": "-O7PwMP_oIwfppPYEv4l"
+            },
+            {
+                "name": "fakeint",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMPaKRphaFnnxBNk"
+            },
+            {
+                "name": "menace_int",
+                "current": 3,
+                "max": "",
+                "id": "-O7PwMPaKRphaFnnxBNl"
+            },
+            {
+                "name": "sab_mod",
+                "current": 6,
+                "max": "",
+                "id": "-O7PwMPbxUhrdGFmvg6d"
+            },
+            {
+                "name": "fakesab",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMPcYA-YPHigrr-_"
+            },
+            {
+                "name": "menace_sab",
+                "current": 6,
+                "max": "",
+                "id": "-O7PwMPcYA-YPHigrr-a"
+            },
+            {
+                "name": "car_mod",
+                "current": 2,
+                "max": "",
+                "id": "-O7PwMPdYygE2ISFN_Hp"
+            },
+            {
+                "name": "fakecar",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMPeOqEgZti05lZk"
+            },
+            {
+                "name": "menace_car",
+                "current": 2,
+                "max": "",
+                "id": "-O7PwMPfW5E7BqMbb8rw"
+            },
+            {
+                "name": "condicaomodataquecc",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPhsE2TNxKCdgNV"
+            },
+            {
+                "name": "condicaomodataquedis",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPisrEj-OqBOFdX"
+            },
+            {
+                "name": "condicaomodataque",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPjz92BTJJ_ALCW"
+            },
+            {
+                "name": "condicaoperfisico",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPkSshY8IHoSviG"
+            },
+            {
+                "name": "condicaopermental",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPkSshY8IHoSviH"
+            },
+            {
+                "name": "condicaopericia",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPl8v0bMxf4rnG9"
+            },
+            {
+                "name": "condicaopercepcao",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPl8v0bMxf4rnGA"
+            },
+            {
+                "name": "condicaoiniciativa",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPm0hdr1R85w4OD"
+            },
+            {
+                "name": "condicaodefesa",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPm0hdr1R85w4OE"
+            },
+            {
+                "name": "condicaoreflexo",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPm0hdr1R85w4OF"
+            },
+            {
+                "name": "condicaocego",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPntTR0q4g55IYc"
+            },
+            {
+                "name": "rollicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMPntTR0q4g55IYd"
+            },
+            {
+                "name": "attackicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMPoLl25xOmclveF"
+            },
+            {
+                "name": "skillsicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMPoLl25xOmclveG"
+            },
+            {
+                "name": "damageicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMPpSIAB1D0eCMeL"
+            },
+            {
+                "name": "defenseicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMPpSIAB1D0eCMeM"
+            },
+            {
+                "name": "armoricon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMPpSIAB1D0eCMeN"
+            },
+            {
+                "name": "shieldicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMPpSIAB1D0eCMeO"
+            },
+            {
+                "name": "resistsicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMPqVyvZG7u0eTFL"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 2,
+                "max": "",
+                "id": "-O7PwMPqVyvZG7u0eTFM"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMPriO7yHGKrqNCY"
+            },
+            {
+                "name": "defesatotal",
+                "current": 9,
+                "max": "",
+                "id": "-O7PwMPriO7yHGKrqNCZ"
+            },
+            {
+                "name": "menace_defense",
+                "current": 9,
+                "max": "",
+                "id": "-O7PwMPsMPXtg6v9AFKX"
+            },
+            {
+                "name": "menace_name",
+                "current": "Oliver, O Escriba Sombrio",
+                "max": "",
+                "id": "-O7PwMPsMPXtg6v9AFKY"
+            },
+            {
+                "name": "menace_hp",
+                "current": 24,
+                "max": "",
+                "id": "-O7PwMPti34OuK74zwbx"
+            },
+            {
+                "name": "menace_mp",
+                "current": 18,
+                "max": "",
+                "id": "-O7PwMPti34OuK74zwby"
+            },
+            {
+                "name": "menace_nd",
+                "current": "3",
+                "max": "",
+                "id": "-O7PwMPti34OuK74zwbz"
+            },
+            {
+                "name": "menace_init",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPuJVg4ZNOEu3Te"
+            },
+            {
+                "name": "menace_percep",
+                "current": "+5",
+                "max": "",
+                "id": "-O7PwMPuJVg4ZNOEu3Tf"
+            },
+            {
+                "name": "menace_fortitude",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMPuJVg4ZNOEu3Tg"
+            },
+            {
+                "name": "menace_reflex",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPuJVg4ZNOEu3Th"
+            },
+            {
+                "name": "menace_will",
+                "current": "+5",
+                "max": "",
+                "id": "-O7PwMPuJVg4ZNOEu3Ti"
+            },
+            {
+                "name": "menace_acrobaciatotal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPvOCAyt_ODOAtl"
+            },
+            {
+                "name": "menace_adestramentototal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPvOCAyt_ODOAtm"
+            },
+            {
+                "name": "menace_atletismototal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPvOCAyt_ODOAtn"
+            },
+            {
+                "name": "menace_atuacaototal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPvOCAyt_ODOAto"
+            },
+            {
+                "name": "menace_cavalgartotal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPwYPIWN6JVcTeM"
+            },
+            {
+                "name": "menace_conhecimentototal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPwYPIWN6JVcTeN"
+            },
+            {
+                "name": "menace_curatotal",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMPwYPIWN6JVcTeO"
+            },
+            {
+                "name": "menace_diplomaciatotal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPwYPIWN6JVcTeP"
+            },
+            {
+                "name": "menace_enganacaototal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPxJcleeuskznGO"
+            },
+            {
+                "name": "menace_furtividadetotal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPxJcleeuskznGP"
+            },
+            {
+                "name": "menace_guerratotal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPxJcleeuskznGQ"
+            },
+            {
+                "name": "menace_intimidacaototal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPyREQjiOPtUPvT"
+            },
+            {
+                "name": "menace_intuicaototal",
+                "current": "+6",
+                "max": "",
+                "id": "-O7PwMPyREQjiOPtUPvU"
+            },
+            {
+                "name": "menace_investigacaototal",
+                "current": "+5",
+                "max": "",
+                "id": "-O7PwMPyREQjiOPtUPvV"
+            },
+            {
+                "name": "menace_jogatinatotal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPyREQjiOPtUPvW"
+            },
+            {
+                "name": "menace_ladinagemtotal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMPzwxj5OyMVK0jh"
+            },
+            {
+                "name": "menace_misticismototal",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMPzwxj5OyMVK0ji"
+            },
+            {
+                "name": "menace_nobrezatotal",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMPzwxj5OyMVK0jj"
+            },
+            {
+                "name": "menace_oficiototal",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMPzwxj5OyMVK0jk"
+            },
+            {
+                "name": "menace_oficio2total",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMQ-IeD6kJ-Xm_KS"
+            },
+            {
+                "name": "menace_pilotagemtotal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMQ-IeD6kJ-Xm_KT"
+            },
+            {
+                "name": "menace_religiaototal",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMQ-IeD6kJ-Xm_KU"
+            },
+            {
+                "name": "menace_sobrevivenciatotal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMQ0g47hwuCRZywY"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMQMHnA9gPiHG7Sq"
+            },
+            {
+                "name": "carga",
+                "current": "5.5",
+                "max": "",
+                "id": "-O7PwMQPlb5WqA27opQ0"
+            },
+            {
+                "name": "limite",
+                "current": 10,
+                "max": "",
+                "id": "-O7PwMQPlb5WqA27opQ1"
+            },
+            {
+                "name": "maxima",
+                "current": 20,
+                "max": "",
+                "id": "-O7PwMQPlb5WqA27opQ2"
+            },
+            {
+                "name": "menace_treasure",
+                "current": "Apito, Insígnia da Milícia, Mangual, Traje de viajante, Símbolo sagrado, Instrumentos de Escriba, Arma Espiritual, Organizador de pergaminhos",
+                "max": "",
+                "id": "-O7PwMQ_j99_kg1RQ9c1"
+            },
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMetY90Ktll0T67a"
+            },
+            {
+                "name": "for_mod",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMevyPfQfr7W6jM3"
+            },
+            {
+                "name": "fakefor",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMewxlWWpQPAxX0M"
+            },
+            {
+                "name": "menace_for",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMewxlWWpQPAxX0N"
+            },
+            {
+                "name": "des_mod",
+                "current": -1,
+                "max": "",
+                "id": "-O7PwMex5vf0FEKSHdLZ"
+            },
+            {
+                "name": "fakedes",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMex5vf0FEKSHdL_"
+            },
+            {
+                "name": "menace_des",
+                "current": -1,
+                "max": "",
+                "id": "-O7PwMex5vf0FEKSHdLa"
+            },
+            {
+                "name": "con_mod",
+                "current": 2,
+                "max": "",
+                "id": "-O7PwMeyyculSBoYPkFT"
+            },
+            {
+                "name": "fakecon",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMeyyculSBoYPkFU"
+            },
+            {
+                "name": "menace_con",
+                "current": 2,
+                "max": "",
+                "id": "-O7PwMeyyculSBoYPkFV"
+            },
+            {
+                "name": "int_mod",
+                "current": 3,
+                "max": "",
+                "id": "-O7PwMezcOCUnTaCfY1Z"
+            },
+            {
+                "name": "fakeint",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMezcOCUnTaCfY1_"
+            },
+            {
+                "name": "menace_int",
+                "current": 3,
+                "max": "",
+                "id": "-O7PwMezcOCUnTaCfY1a"
+            },
+            {
+                "name": "sab_mod",
+                "current": 6,
+                "max": "",
+                "id": "-O7PwMf-qVOLZAYNbVoy"
+            },
+            {
+                "name": "fakesab",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMf-qVOLZAYNbVoz"
+            },
+            {
+                "name": "menace_sab",
+                "current": 6,
+                "max": "",
+                "id": "-O7PwMf-qVOLZAYNbVp-"
+            },
+            {
+                "name": "car_mod",
+                "current": 2,
+                "max": "",
+                "id": "-O7PwMf0U5vB7tgEQ-Tz"
+            },
+            {
+                "name": "fakecar",
+                "current": " ",
+                "max": "",
+                "id": "-O7PwMf0U5vB7tgEQ-U-"
+            },
+            {
+                "name": "menace_car",
+                "current": 2,
+                "max": "",
+                "id": "-O7PwMf0U5vB7tgEQ-U0"
+            },
+            {
+                "name": "condicaomodataquecc",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf1upvowkayWkKd"
+            },
+            {
+                "name": "condicaomodataquedis",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf3MGYmrF6-ucAK"
+            },
+            {
+                "name": "condicaomodataque",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf3MGYmrF6-ucAL"
+            },
+            {
+                "name": "condicaoperfisico",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf3MGYmrF6-ucAM"
+            },
+            {
+                "name": "condicaopermental",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf4xX8p6C683XAD"
+            },
+            {
+                "name": "condicaopericia",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf4xX8p6C683XAE"
+            },
+            {
+                "name": "condicaopercepcao",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf4xX8p6C683XAF"
+            },
+            {
+                "name": "condicaoiniciativa",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf4xX8p6C683XAG"
+            },
+            {
+                "name": "condicaodefesa",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf5hp1ow9BUT5o7"
+            },
+            {
+                "name": "condicaoreflexo",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf5hp1ow9BUT5o8"
+            },
+            {
+                "name": "condicaocego",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf5hp1ow9BUT5o9"
+            },
+            {
+                "name": "rollicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMf6RCTS8SvRdn1X"
+            },
+            {
+                "name": "attackicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMf6RCTS8SvRdn1Y"
+            },
+            {
+                "name": "skillsicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMf6RCTS8SvRdn1Z"
+            },
+            {
+                "name": "damageicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMf6RCTS8SvRdn1_"
+            },
+            {
+                "name": "defenseicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMf7wcjsHUiP5hr2"
+            },
+            {
+                "name": "armoricon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMf7wcjsHUiP5hr3"
+            },
+            {
+                "name": "shieldicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMf85FpSkI33pUw8"
+            },
+            {
+                "name": "resistsicon",
+                "current": "",
+                "max": "",
+                "id": "-O7PwMf85FpSkI33pUw9"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 2,
+                "max": "",
+                "id": "-O7PwMf85FpSkI33pUwA"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMf9zHSyPGImyohD"
+            },
+            {
+                "name": "defesatotal",
+                "current": 9,
+                "max": "",
+                "id": "-O7PwMf9zHSyPGImyohE"
+            },
+            {
+                "name": "menace_defense",
+                "current": 9,
+                "max": "",
+                "id": "-O7PwMfA-iBMpbyVC3kv"
+            },
+            {
+                "name": "menace_name",
+                "current": "Oliver, O Escriba Sombrio",
+                "max": "",
+                "id": "-O7PwMfA-iBMpbyVC3kw"
+            },
+            {
+                "name": "menace_hp",
+                "current": 24,
+                "max": "",
+                "id": "-O7PwMfA-iBMpbyVC3kx"
+            },
+            {
+                "name": "menace_mp",
+                "current": 18,
+                "max": "",
+                "id": "-O7PwMfBQI381H8oZh98"
+            },
+            {
+                "name": "menace_nd",
+                "current": "3",
+                "max": "",
+                "id": "-O7PwMfBQI381H8oZh99"
+            },
+            {
+                "name": "menace_init",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMfBQI381H8oZh9A"
+            },
+            {
+                "name": "menace_percep",
+                "current": "+11",
+                "max": "",
+                "id": "-O7PwMfBQI381H8oZh9B"
+            },
+            {
+                "name": "menace_fortitude",
+                "current": "+5",
+                "max": "",
+                "id": "-O7PwMfBQI381H8oZh9C"
+            },
+            {
+                "name": "menace_reflex",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMfCgoTU5zN8rZaR"
+            },
+            {
+                "name": "menace_will",
+                "current": "+11",
+                "max": "",
+                "id": "-O7PwMfCgoTU5zN8rZaS"
+            },
+            {
+                "name": "menace_acrobaciatotal",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMfDpyWwd89hp6Ux"
+            },
+            {
+                "name": "menace_adestramentototal",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMfDpyWwd89hp6Uy"
+            },
+            {
+                "name": "menace_atletismototal",
+                "current": "+1",
+                "max": "",
+                "id": "-O7PwMfDpyWwd89hp6Uz"
+            },
+            {
+                "name": "menace_atuacaototal",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMfDpyWwd89hp6V-"
+            },
+            {
+                "name": "menace_cavalgartotal",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMfDpyWwd89hp6V0"
+            },
+            {
+                "name": "menace_conhecimentototal",
+                "current": "+4",
+                "max": "",
+                "id": "-O7PwMfEsQuHf231w1_V"
+            },
+            {
+                "name": "menace_curatotal",
+                "current": "+9",
+                "max": "",
+                "id": "-O7PwMfEsQuHf231w1_W"
+            },
+            {
+                "name": "menace_diplomaciatotal",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMfEsQuHf231w1_X"
+            },
+            {
+                "name": "menace_enganacaototal",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMfEsQuHf231w1_Y"
+            },
+            {
+                "name": "menace_furtividadetotal",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMfFb6EQwZnUDvfv"
+            },
+            {
+                "name": "menace_guerratotal",
+                "current": "+4",
+                "max": "",
+                "id": "-O7PwMfFb6EQwZnUDvfw"
+            },
+            {
+                "name": "menace_intimidacaototal",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMfFb6EQwZnUDvfx"
+            },
+            {
+                "name": "menace_intuicaototal",
+                "current": "+12",
+                "max": "",
+                "id": "-O7PwMfFb6EQwZnUDvfy"
+            },
+            {
+                "name": "menace_investigacaototal",
+                "current": "+8",
+                "max": "",
+                "id": "-O7PwMfFb6EQwZnUDvfz"
+            },
+            {
+                "name": "menace_jogatinatotal",
+                "current": "+3",
+                "max": "",
+                "id": "-O7PwMfGenoJfJuR5DqM"
+            },
+            {
+                "name": "menace_ladinagemtotal",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMfGenoJfJuR5DqN"
+            },
+            {
+                "name": "menace_misticismototal",
+                "current": "+6",
+                "max": "",
+                "id": "-O7PwMfGenoJfJuR5DqO"
+            },
+            {
+                "name": "menace_nobrezatotal",
+                "current": "+6",
+                "max": "",
+                "id": "-O7PwMfGenoJfJuR5DqP"
+            },
+            {
+                "name": "menace_oficiototal",
+                "current": "+6",
+                "max": "",
+                "id": "-O7PwMfGenoJfJuR5DqQ"
+            },
+            {
+                "name": "menace_oficio2total",
+                "current": "+4",
+                "max": "",
+                "id": "-O7PwMfHRpzLj1fa6_Qj"
+            },
+            {
+                "name": "menace_pilotagemtotal",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMfHRpzLj1fa6_Qk"
+            },
+            {
+                "name": "menace_religiaototal",
+                "current": "+9",
+                "max": "",
+                "id": "-O7PwMfHRpzLj1fa6_Ql"
+            },
+            {
+                "name": "menace_sobrevivenciatotal",
+                "current": "+7",
+                "max": "",
+                "id": "-O7PwMfHRpzLj1fa6_Qm"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-O7PwMfPYsBP_LqujeM4"
+            },
+            {
+                "name": "carga",
+                "current": "5.5",
+                "max": "",
+                "id": "-O7PwMfQrekbZA_ihJMg"
+            },
+            {
+                "name": "limite",
+                "current": 10,
+                "max": "",
+                "id": "-O7PwMfQrekbZA_ihJMh"
+            },
+            {
+                "name": "maxima",
+                "current": 20,
+                "max": "",
+                "id": "-O7PwMfRk1HimwfFN5QD"
+            },
+            {
+                "name": "menace_treasure",
+                "current": "Apito, Insígnia da Milícia, Mangual, Traje de viajante, Símbolo sagrado, Instrumentos de Escriba, Arma Espiritual, Organizador de pergaminhos",
+                "max": "",
+                "id": "-O7PwMfRk1HimwfFN5QE"
+            },
+            {
+                "name": "furtividadeoutros",
+                "current": "",
+                "max": "",
+                "id": "-O7PypC-brLm3o3mqigY"
+            },
+            {
+                "name": "diplomaciaoutros",
+                "current": "",
+                "max": "",
+                "id": "-O7Q3XMlF5i9DmnK8ApD"
+            },
+            {
+                "name": "reflexosoutros",
+                "current": "1",
+                "max": "",
+                "id": "-OA91fvbB8DLCwM-DyKD"
+            },
+            {
+                "name": "fortitudeoutros",
+                "current": "1",
+                "max": "",
+                "id": "-OA91grqI2FLFd5C8h7t"
+            },
+            {
+                "name": "iniciativaoutros",
+                "current": "",
+                "max": "",
+                "id": "-OA9Dkp6ZwFWxuz38kxy"
+            },
+            {
+                "name": "repeating_equipment_-O7Pvbm1aJVUOgDHqt72_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OBvX0pfKms4QQs1FTCk"
+            },
+            {
+                "name": "_reporder_repeating_equipment",
+                "current": "-O43pIoszpYhWqPFV3pS,-O48CPcuAOCrIMInKLhH,-O7Pu9f3Z-3XOC8rzZ7k,-O7PuM8KDS7Z63QM2aNK,-O7PuWDeqwQO1sPDXpeW,-OrCBNiKjvXluXuiYp6z,-O7Pvbm1aJVUOgDHqt72,-O7PvGIzsvYi2MZoQXQp,-OkPRikyPUQ8S3hNuGHC,-OlXw3ZML47JdBVcRwwg,-OlXxHv2XG0L5wB3CACO,-OlY8MHBTv0Gm09fzIxk,-OmeqsPMMK69Y1nYS1w-,-Oq2VQXY8MvHBABW8CG7,-OrARBHIFBVgB-Qavv-Z,-OrBLhEoKTzCACrPlDn3,-OrCBSA5Yn4lUyxeZFc2",
+                "max": "",
+                "id": "-OBvj3exQdvAmfYh45uw"
+            },
+            {
+                "name": "charnotes",
+                "current": "========================================= CRIAÇÃO DA PERSONAGEM ========================================\n----------------------------------------------------------------------------------- ATRIBUTOS -----------------------------------------------------------------------------------\nAtributos por rolagem: -  0, -1, 1, 2, 4 , 3\nAtributos por raça: 0, 0, 1, 1, 1, 0\nAtributos por compra: 0, 0, 0, 2, 1, 0\nAtributos perdidos: 0, 0, 0, 0, 0, 0\nAtributos por item: 0, 0, 0, 0, 0, 0\n\nAtributos totais: - 0, -1, 2,5, 6, 2\n\nAtributos temporários por magia: 0, 0, 0, 0, 0, 0\n\n-------------------------------------------------------------------------------------- PERÍCIAS ------------------------------------------------------------------------------------\nPerícias por classe: Religião*, Vontade*, Ofício (Escriba), Percepção, Misticismo, Intuição\nPerícias por bônus INT: Nobreza, Fortitude, Cura, Luta e Ofício (Cozinheiro)\nPerícias por origem: Investigação\nPerícias por Raça: Sobrevivência\n-------------------------------------------------------------------------------------- PODERES -----------------------------------------------------------------------------------\nPoderes por Origem: Investigador\nPoderes por Raça: Escrever Pergaminhos\n\n--------------------------------------------------------------------------------------- OUTROS ------------------------------------------------------------------------------------\nDevoto de Tenebra: Carícia Sombria, Visão nas Trevas e Manto das Sombas \n\nCaracterísticas físicas: 1,83m de altura, 82kg peso. Cabelos prateados, usa máscara\n\nMétodos: Pragmatismo, Sistemático, Pesquisador\n\nO poder de Lobisomen Líder de Matilha pode ser pego como poder de Distinção Lobo Lunar com Pré-requisito de Licantropo Verdadeiro e Adestramento\n\nTreinei 5 dias de 10 = 4 Sucessos - 2 Fraccassos - Mago Branco\n\nFebrius (Mordomo da Gótica Rabuda) é um necromante que tem muita influência na decisão da Pandora.",
+                "max": "",
+                "id": "-OC-qZO_yFv619Rn7dZo"
+            },
+            {
+                "name": "repeating_spells1_-OJoLAcI7kwXOxgcTbNW_spelldescription",
+                "current": "O alvo emana sombras em uma área com 6m de raio. Criaturas dentro da área recebem camuflagem leve por escuridão leve. As sombras não podem ser iluminadas por nenhuma fonte de luz natural. O objeto pode ser guardado (em um bolso, por exemplo) para interromper a escuridão, que voltará a funcionar caso o objeto seja revelado. Se lançar a magia num objeto de uma criatura involuntária, ela tem direito a um teste de Vontade para anulá-la. Escuridão anula Luz.\n+1 PM: aumenta a área da escuridão em +1,5m de raio.\n+2 PM: muda o efeito para fornecer camuflagem total por escuridão total. As sombras bloqueiam a visão na área e através dela.\n+2 PM: muda o alvo para 1 criatura e a resistência para Fortitude parcial. Você lança a magia nos olhos do alvo, que fica cego pela cena. Se passar na resistência, fica cego por 1 rodada Requer 2º círculo.\n+3 PM: muda a duração para um dia.\n+5 PM: muda o alcance para pessoal e o alvo para você. Em vez do normal, você é coberto por sombras, recebendo +10 em testes de Furtividade e camuflagem leve. Requer 2º círculo.",
+                "max": "",
+                "id": "-OJoLGDgjR5V7ePPzJw0"
+            },
+            {
+                "name": "repeating_spells1_-OJoLAcI7kwXOxgcTbNW_namespell",
+                "current": "PC Escuridão",
+                "max": "",
+                "id": "-OJoLGj7ZlKvjGsvPFl3"
+            },
+            {
+                "name": "repeating_spells1_-OJoLAcI7kwXOxgcTbNW_spelltipo",
+                "current": "Necromancia",
+                "max": "",
+                "id": "-OJoLIXfVHil7kuVqEqn"
+            },
+            {
+                "name": "repeating_spells1_-OJoLAcI7kwXOxgcTbNW_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-OJoLJw2loarRgvQFq_i"
+            },
+            {
+                "name": "repeating_spells1_-OJoLAcI7kwXOxgcTbNW_spellalcance",
+                "current": "curto",
+                "max": "",
+                "id": "-OJoLLXEzAXHUyKFHkt4"
+            },
+            {
+                "name": "repeating_spells1_-OJoLAcI7kwXOxgcTbNW_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-OJoLNoxOZfBtiqCMq93"
+            },
+            {
+                "name": "repeating_spells1_-OJoLAcI7kwXOxgcTbNW_spellalvoarea",
+                "current": "1 objeto",
+                "max": "",
+                "id": "-OJoLQIZajg1zFTxcOCX"
+            },
+            {
+                "name": "repeating_spells1_-OJoLAcI7kwXOxgcTbNW_spellresistencia",
+                "current": "Vontade anula (veja texto)",
+                "max": "",
+                "id": "-OJoLSQiKlYXF2ndXFjW"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "4",
+                "max": "",
+                "id": "-OJoNU5e6sY3zJn9UDgt"
+            },
+            {
+                "name": "armadurapenalidade1",
+                "current": "3",
+                "max": "",
+                "id": "-OJoNUX48aZEm5jl5vOs"
+            },
+            {
+                "name": "repeating_powers_-OK4eW9NL1OpuyksK2TC_namepower",
+                "current": "N4 Tenebra - Manto da Penumbra",
+                "max": "",
+                "id": "-OK4eYoOgdahvEBNe6V4"
+            },
+            {
+                "name": "repeating_powers_-OK4eW9NL1OpuyksK2TC_powerdescription",
+                "current": "Você aprende e pode lançar Escuridão. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e",
+                "max": "",
+                "id": "-OM5A1PxxdFC3R9zAih0"
+            },
+            {
+                "name": "repeating_spells1_-OPRe1dT4OoHux2WQZnX_spelldescription",
+                "current": "Com a proteção de Tenebra, você emana uma aura de sombras com 6m de raio. As sombras se movem de formas estranhas, com rangidos e gemidos sem explicação, vultos fugidios nas janelas e faces macabras urrando para sumir no instante seguinte. As demais criaturas na área sofrem –5 em testes de Percepção. Medo.\n+2 PM: muda o efeito para aura de 9m.\n+5 PM: muda o alcance para toque e o alvo para 1 criatura ou objeto. O alvo emana a aura.\n+5 PM: você pode escolher quais criaturas são afetadas pela aura. Requer 2º círculo.\n+9 PM: muda o alcance para curto, o alvo para área (esfera de 6m de raio), a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 5° círculo.\n+2 PM (Apenas Devotos de Tenebra): adiciona resistência (Vontade parcial). Além do normal, criaturas que comecem seu turno dentro da área ficam abaladas. Passar no teste de resistência evita a condição e impede que a criatura seja abalada por esta magia até o fim da cena. Requer 2° círculo.",
+                "max": "",
+                "id": "-OPRe4d-TrxDf6D7CjBa"
+            },
+            {
+                "name": "repeating_spells1_-OPRe1dT4OoHux2WQZnX_spelltipo",
+                "current": "Ilusão",
+                "max": "",
+                "id": "-OPRe6YE1bz3bDFNqk9c"
+            },
+            {
+                "name": "repeating_spells1_-OPRe1dT4OoHux2WQZnX_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-OPReAJSL08f49PWePZ7"
+            },
+            {
+                "name": "repeating_spells1_-OPRe1dT4OoHux2WQZnX_spellalcance",
+                "current": "pessoal",
+                "max": "",
+                "id": "-OPReCXbqneuC5ZnKk1V"
+            },
+            {
+                "name": "repeating_spells1_-OPRe1dT4OoHux2WQZnX_spellalvoarea",
+                "current": "você",
+                "max": "",
+                "id": "-OPReDzPShTx2Z8sWd3U"
+            },
+            {
+                "name": "repeating_spells1_-OPRe1dT4OoHux2WQZnX_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-OPReFXuD6fzzGLNoNkU"
+            },
+            {
+                "name": "repeating_spells1_-OPRe1dT4OoHux2WQZnX_namespell",
+                "current": "N4 Perturbação Sombria",
+                "max": "",
+                "id": "-OPRehcVq4zQwDwhiff9"
+            },
+            {
+                "name": "ladinagem_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-OQZgn1rKr1Jf0YC_q0T"
+            },
+            {
+                "name": "repeating_powers_-OTxt3KYXPYcnhhAcjug_namepower",
+                "current": "N5 Sentidos Aguçados",
+                "max": "",
+                "id": "-OTxt5ime8RFR1dXTiLi"
+            },
+            {
+                "name": "repeating_powers_-OTxt3KYXPYcnhhAcjug_powerdescription",
+                "current": "Você recebe +2 em Percepção, contra inimigos que não possa ver você recebe +5 para perceber e, sempre que erra um ataque devido a camuflagem, pode rolar mais uma vez o dado da chance de falha. Pré-requisitos: Sab 1, treinado em Percepção.",
+                "max": "",
+                "id": "-OTxtGWBGZzVk1TLQ9UC"
+            },
+            {
+                "name": "repeating_spells2_-OTxuMhXy3yww51jmN3U_spelldescription",
+                "current": "Ninguém sabe se Mestre Arsenal foi realmente o criador desta magia  mas ele foi o primeiro a utilizá-la. Você fecha o punho e gesticula como se estivesse golpeando o alvo, causando dano de impacto igual a 4d6 + sua Força [[4d6+@{for_mod}]]. A vítima é empurrada 3m na direção oposta à sua. Passar no teste de resistência reduz o dano à metade e evita o empurrão.\n+1 PM: muda o alcance para pessoal, o alvo para você, a duração para cena e a resistência para nenhuma. Em vez do normal, seus ataques corpo a corpo passam a acertar inimigos distantes. Seu alcance natural aumenta em 3m; uma criatura Média pode atacar adversários a até 4,5m, por exemplo.\n+2 PM: aumenta o dano em +1d6.\n+4 PM: aumenta o empurrão em +3m.\n+5 PM: muda o tipo do dano para essência.",
+                "max": "",
+                "id": "-OTxuPqbTzVSZ5KuB3Ij"
+            },
+            {
+                "name": "repeating_spells2_-OTxuMhXy3yww51jmN3U_namespell",
+                "current": "N5 Soco de Arsenal +1 PM",
+                "max": "",
+                "id": "-OTxuVT46thwDYLXdWSG"
+            },
+            {
+                "name": "repeating_spells2_-OTxuMhXy3yww51jmN3U_spelltipo",
+                "current": "Convocação",
+                "max": "",
+                "id": "-OTxuXDRNIKz-Jy11q7H"
+            },
+            {
+                "name": "repeating_spells2_-OTxuMhXy3yww51jmN3U_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-OTxuYniqcgkAL2e-k0P"
+            },
+            {
+                "name": "repeating_spells2_-OTxuMhXy3yww51jmN3U_spellalcance",
+                "current": "médio",
+                "max": "",
+                "id": "-OTxu_KibsavYucq8egk"
+            },
+            {
+                "name": "repeating_spells2_-OTxuMhXy3yww51jmN3U_spellalvoarea",
+                "current": " 1 criatura",
+                "max": "",
+                "id": "-OTxubNrXlZZcLKmSDLh"
+            },
+            {
+                "name": "repeating_spells2_-OTxuMhXy3yww51jmN3U_spellresistencia",
+                "current": "Fortitude parcial",
+                "max": "",
+                "id": "-OTxud41MqLGUc7wQysF"
+            },
+            {
+                "name": "repeating_spells2_-OTxuMhXy3yww51jmN3U_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-OTxueE74K8O7cGmcXYi"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "8",
+                "max": "",
+                "id": "-OZaHQcbLtPMF5g1Ek-Y"
+            },
+            {
+                "name": "repeating_powers_-OZaHUPqSpzo5sa1luzK_namepower",
+                "current": "N6 Aumento de Inteligência",
+                "max": "",
+                "id": "-OZaHa5d8GwRitiJz3Zg"
+            },
+            {
+                "name": "repeating_spells2_-OZi3JupEVLwC52U7Col_spelldescription",
+                "current": "Você canaliza uma poderosa rajada de energia positiva que ilumina o campo de batalha. Criaturas na área sofrem 4d8 pontos de dano de luz (ou 4d12, se forem mortos-vivos) e ficam ofuscadas por uma rodada. Se passarem na resistência, sofrem metade do dano e não ficam ofuscadas.\nTruque: muda a duração para cena e a resistência para nenhuma. Em vez do normal, cria um facho de luz que ilumina a área da magia. Uma vez por rodada, você pode mudar a direção do facho como uma ação livre.\n+2 PM: aumenta o dano ou cura em +1d8 (ou +1d12 em mortos-vivos).\n+3 PM: em vez do normal, criaturas vivas a sua escolha na área curam 4d8 pontos de vida; o restante sofre o dano normalmente.\n+3 PM: criaturas que falhem na resistência ficam cegas por 1d4 rodadas.",
+                "max": "",
+                "id": "-O_i3O-11Re6VANxaIJm"
+            },
+            {
+                "name": "repeating_spells2_-OZi3JupEVLwC52U7Col_namespell",
+                "current": "N6 Raio Solar",
+                "max": "",
+                "id": "-O_i3OaS51ZI1_Ii0KXI"
+            },
+            {
+                "name": "repeating_spells2_-OZi3JupEVLwC52U7Col_spelltipo",
+                "current": "Evocação",
+                "max": "",
+                "id": "-O_i3QISbuqcE2WuE62d"
+            },
+            {
+                "name": "repeating_spells2_-OZi3JupEVLwC52U7Col_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-O_i3Rl58sEKdlJu_KYJ"
+            },
+            {
+                "name": "repeating_spells2_-OZi3JupEVLwC52U7Col_spellalcance",
+                "current": "médio",
+                "max": "",
+                "id": "-O_i3T0i_txYYK8Ip__L"
+            },
+            {
+                "name": "repeating_spells2_-OZi3JupEVLwC52U7Col_spellalvoarea",
+                "current": "linha",
+                "max": "",
+                "id": "-O_i3UOj39t_2Tovj_cQ"
+            },
+            {
+                "name": "repeating_spells2_-OZi3JupEVLwC52U7Col_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-O_i3Vw023QShn-ZpBof"
+            },
+            {
+                "name": "repeating_spells2_-OZi3JupEVLwC52U7Col_spellresistencia",
+                "current": " Reflexos (veja texto)",
+                "max": "",
+                "id": "-O_i3bGAFgvpUr67vFew"
+            },
+            {
+                "name": "repeating_attacks_-Oi9WBlWaWwnByy-PrF4_nomeataque",
+                "current": "Mordida",
+                "max": "",
+                "id": "-Oi9WDBtqi93NMCWZSXq"
+            },
+            {
+                "name": "repeating_attacks_-Oi9WBlWaWwnByy-PrF4_danoataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-Oi9WE4dP1s-_hXPoldz"
+            },
+            {
+                "name": "repeating_attacks_-Oi9WBlWaWwnByy-PrF4_danocriticoataque",
+                "current": "1d8 + 1d8 + 0 + 0",
+                "max": "",
+                "id": "-Oi9WE7IJ88c7jqJEqwI"
+            },
+            {
+                "name": "repeating_attacks_-Oi9WBlWaWwnByy-PrF4_bonusataque",
+                "current": "4",
+                "max": "",
+                "id": "-Oi9WFEt_7hYt5n1Bqh3"
+            },
+            {
+                "name": "repeating_attacks_-Oi9WBlWaWwnByy-PrF4_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-Oi9WG0cmf4QlF62-2TQ"
+            },
+            {
+                "name": "distincao",
+                "current": "Lobo Lunar",
+                "max": "",
+                "id": "-OjHjZ1hZxQRpdRH2-Dj"
+            },
+            {
+                "name": "repeating_abilities_-OjHkFYKsZnSojgb0pZg_nameability",
+                "current": "--------- Humano ------------",
+                "max": "",
+                "id": "-OjHkJ1t3ImMxnDGtPaN"
+            },
+            {
+                "name": "_reporder_repeating_abilities",
+                "current": "-OjHkFYKsZnSojgb0pZg,-O440SLakakPXS8qkCYG,-O453rkLHThlibhw4xCu,-OjHkSutvPBVNmn4z7iV,-O46S-RVbiIUDEMmaVmF,-OjHkuXv-Tvf2GPJNhyO,-O4CdeGGtss6-U7BP0k0,-O4CeAoAiqVZv1O1EUeU,-OjHl8hdTMz2E3z9p2bR,-O6TbxU9ZctZtTedNb2O,-O6TcGLCFImEm87jdin9,-OkZlO4QHF7UNYu50NP1,-OjHnDh0qp3mG93ZLZyx,-OjHnTEguPeNnQKsrBY6,-OjHnsZej1pOsmqQcJEW,-OjHo5fOdwqQKHCZC3Jy,-OjHoR96iNX449Th2MfJ",
+                "max": "",
+                "id": "-OjHkMJ7Q23F3od1SQq_"
+            },
+            {
+                "name": "repeating_abilities_-OjHkSutvPBVNmn4z7iV_nameability",
+                "current": "------------ Origem -------------",
+                "max": "",
+                "id": "-OjHkWrt47YjnR7y_1qJ"
+            },
+            {
+                "name": "repeating_abilities_-OjHkuXv-Tvf2GPJNhyO_nameability",
+                "current": "-------------- Devoção --------------",
+                "max": "",
+                "id": "-OjHl1KqhJI9HPD8fzBk"
+            },
+            {
+                "name": "repeating_abilities_-OjHl8hdTMz2E3z9p2bR_nameability",
+                "current": "--------------- Frade -----------------",
+                "max": "",
+                "id": "-OjHlCJ7GBzc8C9Y4L9x"
+            },
+            {
+                "name": "repeating_abilities_-OjHnDh0qp3mG93ZLZyx_nameability",
+                "current": "-------------- Marca da Distinção -------------",
+                "max": "",
+                "id": "-OjHnHyHSl_z5Hz6lN2H"
+            },
+            {
+                "name": "repeating_abilities_-OjHnTEguPeNnQKsrBY6_abilitydescription",
+                "current": "*Os lobos lunares dominam com maestria a bênção de Tenebra. Podem se transformar a qualquer momento, libertando os horrores da noite contra seus inimigos. Ambas as formas são ferozes e sua arma natural é uma mordida.*\n\n Você pode se transformar em lobo ou em lobisomem. Isso é equivalente ao poder Forma Selvagem do druida. Ambas as formas são ferozes e concedem uma arma natural de mordida. Na forma de lobisomem você pode falar, usar magias e empunhar itens, diferente do normal para Forma Selvagem. Além disso, você recebe +2 nos testes de ataque, na Defesa e em Percepção. Esse bônus aumenta em +1 para cada dois outros poderes de lobo lunar que você possuir. Prérequisito: devoto de Tenebra, Sentidos Aguçados, treinado em Percepção e Sobrevivência. e\n\n\nForma Feroz - Você recebe Força +3, +2 na Defesa e uma arma natural que causa 1d8 pontos de dano",
+                "max": "",
+                "id": "-OjHnVZsSI9DBtMcx6jh"
+            },
+            {
+                "name": "repeating_abilities_-OjHnTEguPeNnQKsrBY6_nameability",
+                "current": "Licantropo Verdadeiro",
+                "max": "",
+                "id": "-OjHnWCc9TsxV0KTCWkj"
+            },
+            {
+                "name": "vidatemp",
+                "current": "0",
+                "max": "",
+                "id": "-OjI3UVqvErtIK-ZcAVU"
+            },
+            {
+                "name": "repeating_equipment_-OkPRikyPUQ8S3hNuGHC_equipname",
+                "current": "Pergaminho de Cura (2d8+2)",
+                "max": "",
+                "id": "-OkPRnWMZw462Yzz0Cen"
+            },
+            {
+                "name": "repeating_equipment_-OkPRikyPUQ8S3hNuGHC_equipslot",
+                "current": "0.5",
+                "max": "",
+                "id": "-OkPRoquBa3-izCcrJWd"
+            },
+            {
+                "name": "repeating_abilities_-OkZlO4QHF7UNYu50NP1_abilitydescription",
+                "current": "Você pode gastar uma ação de movimento e até 2 PM por círculo de magia a que tem acesso para energizar seu símbolo sagrado até o fim da cena. Enquanto você estiver empunhando o símbolo, ele projeta uma aura com 9m de raio. Criaturas a sua escolha dentro dessa aura recebem um bônus em suas rolagens de dano igual à metade do total de PM gastos.",
+                "max": "",
+                "id": "-Ok_lQSGSGzGm1JnWQoE"
+            },
+            {
+                "name": "repeating_abilities_-OkZlO4QHF7UNYu50NP1_nameability",
+                "current": "Cólera Divina",
+                "max": "",
+                "id": "-Ok_lbHKEg-P4zDHccVk"
+            },
+            {
+                "name": "repeating_abilities_-OkZlO4QHF7UNYu50NP1_skillexecucao",
+                "current": "Ação de Movimento",
+                "max": "",
+                "id": "-Ok_mJepMt8lVhxJtQUP"
+            },
+            {
+                "name": "repeating_powers_-OkZqAfdEgplQ2JWH6HO_namepower",
+                "current": "N7 Garras Lunares",
+                "max": "",
+                "id": "-Ok_qCk_gRX4DfxXbBYY"
+            },
+            {
+                "name": "repeating_powers_-OkZqAfdEgplQ2JWH6HO_powerdescription",
+                "current": "*As garras de um lobo lunar deixam uma trilha de escuridão por onde passam, sugando a luz do luar.*\n\n\nVocê recebe uma arma natural de garras (1d6) na forma de lobisomem. Além disso, uma vez por rodada, quando usa a ação agredir para atacar com suas garras, pode gastar 1 PM para fazer um ataque corpo a corpo extra com mordida. Finalmente, pode gastar 1 PM para fazer suas garras causarem +1d6 de dano de trevas até o fim da cena. Seu dado de dano de trevas aumenta em um passo para cada dois outros poderes de lobo lunar que você possuir. Pré-requisitos: Carícia Sombria, Licantropo Verdadeiro. e",
+                "max": "",
+                "id": "-OlNO4lqY1tfRP049jT8"
+            },
+            {
+                "name": "repeating_spells2_-OlOmEKfPsFlrPQKnhzg_spelldescription",
+                "current": "Pela duração de Emular Magia, você pode lançar uma única magia que tenha visto ser lançada em alcance curto desde sua última rodada. A magia deve ser de um tipo (arcana ou divina) e de um círculo a que você tenha acesso.\n+1 PM: a magia emulada pode ser de qualquer tipo, arcana ou divina. ",
+                "max": "",
+                "id": "-OlOmHx7HQRqCaWs2jyr"
+            },
+            {
+                "name": "repeating_spells2_-OlOmEKfPsFlrPQKnhzg_namespell",
+                "current": "N7 Emular Magia",
+                "max": "",
+                "id": "-OlOmJlVgvjW6fNa0dUS"
+            },
+            {
+                "name": "repeating_spells2_-OlOmEKfPsFlrPQKnhzg_spelltipo",
+                "current": "Evocação",
+                "max": "",
+                "id": "-OlOmKygSoAseLX43aRg"
+            },
+            {
+                "name": "repeating_spells2_-OlOmEKfPsFlrPQKnhzg_spellalcance",
+                "current": "pessoal",
+                "max": "",
+                "id": "-OlOmNYNGxXM98WhHp-w"
+            },
+            {
+                "name": "repeating_spells2_-OlOmEKfPsFlrPQKnhzg_spellexecucao",
+                "current": "movimento",
+                "max": "",
+                "id": "-OlOmQZ-IqH39cZtOp4w"
+            },
+            {
+                "name": "repeating_spells2_-OlOmEKfPsFlrPQKnhzg_spellalvoarea",
+                "current": "você",
+                "max": "",
+                "id": "-OlOmRqSw054k-dEsMIl"
+            },
+            {
+                "name": "repeating_spells2_-OlOmEKfPsFlrPQKnhzg_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-OlOmTgvQ9f5pblviays"
+            },
+            {
+                "name": "repeating_attacks_-OlXVGptje-ZNKTzxoun_nomeataque",
+                "current": "Garras Lunares",
+                "max": "",
+                "id": "-OlXVHlm5-otWFfJ9Eug"
+            },
+            {
+                "name": "repeating_attacks_-OlXVGptje-ZNKTzxoun_bonusataque",
+                "current": "4",
+                "max": "",
+                "id": "-OlXVJUS2fn4dMRvmjht"
+            },
+            {
+                "name": "repeating_attacks_-OlXVGptje-ZNKTzxoun_danoataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-OlXVLAuUIw05WKKK6ML"
+            },
+            {
+                "name": "repeating_attacks_-OlXVGptje-ZNKTzxoun_danocriticoataque",
+                "current": "1d6 + 1d6 + 0 + 0",
+                "max": "",
+                "id": "-OlXVLdk26ax7kiB3xT0"
+            },
+            {
+                "name": "repeating_attacks_-OlXVGptje-ZNKTzxoun_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-OlXVM3h-eOEf4DYmzgf"
+            },
+            {
+                "name": "intimidacaooutros",
+                "current": "0",
+                "max": "",
+                "id": "-OlXhOjcr8nXrMC_8I7L"
+            },
+            {
+                "name": "_reporder_repeating_attacks",
+                "current": "-O48DtqOR5ZzUNnAjaCq,-O7Q6GjKoAI7N8u-IOyi,-OZaJZnN-foLr3Vd0blR,-OlXVGptje-ZNKTzxoun,-Oi9WBlWaWwnByy-PrF4",
+                "max": "",
+                "id": "-OlXhna4XSguQvaqsswA"
+            },
+            {
+                "name": "repeating_equipment_-OlXw3ZML47JdBVcRwwg_equipname",
+                "current": "Maleta de Medicamentos Aprimorado",
+                "max": "",
+                "id": "-OlXw7KAVFPyj0fD7HUQ"
+            },
+            {
+                "name": "repeating_equipment_-OlXw3ZML47JdBVcRwwg_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-OlXxfr19-Yn-XZ6-nj5"
+            },
+            {
+                "name": "curaoutros",
+                "current": "1",
+                "max": "",
+                "id": "-OlY-gt_-CrbaTlPBQzg"
+            },
+            {
+                "name": "religiaooutros",
+                "current": "0",
+                "max": "",
+                "id": "-OldM1gQjWItLvUw6zOC"
+            },
+            {
+                "name": "repeating_equipment_-O7Pvbm1aJVUOgDHqt72_eqpdescription",
+                "current": "Um estojo de madeira ou couro rígido. Se você estiver vestindo um organizador de pergaminhos, pode sacar pergaminhos como uma ação livre",
+                "max": "",
+                "id": "-Oq2-HKPuBw3j-McdykV"
+            },
+            {
+                "name": "repeating_equipment_-O7PuM8KDS7Z63QM2aNK_eqpdescription",
+                "current": " Um medalhão de madeira ou metal com o símbolo de uma divindade. Se você estiver vestindo (normalmente com uma corrente ao redor do pescoço) ou empunhando o símbolo sagrado de um deus do qual é devoto, recebe +1 em testes de resistência.",
+                "max": "",
+                "id": "-Oq2-Wg-10gilSLI2yvu"
+            },
+            {
+                "name": "repeating_equipment_-O7PuWDeqwQO1sPDXpeW_eqpdescription",
+                "current": "Existe uma versão deste item para cada perícia de Ofício. Por exemplo, martelo, pregos e serrote para Ofício (carpinteiro), pergaminhos em branco, tinta e pena para Ofício (escriba) e assim por diante. Um personagem sem os instrumentos de seu Ofício sofre –5 nessa perícia.",
+                "max": "",
+                "id": "-Oq2-nZ6pOsaqCKKRbTE"
+            },
+            {
+                "name": "repeating_equipment_-OlXw3ZML47JdBVcRwwg_eqpdescription",
+                "current": "Caixa de madeira com ervas, unguentos, bandagens e outros materiais úteis. Um personagem sem este item sofre –5 em Cura.",
+                "max": "",
+                "id": "-Oq20CkDkWtFurYZVoIE"
+            },
+            {
+                "name": "repeating_equipment_-Oq2VQXY8MvHBABW8CG7_equipname",
+                "current": "Relicário com foto de família",
+                "max": "",
+                "id": "-Oq2VUSxEI-KINbrxGss"
+            },
+            {
+                "name": "repeating_equipment_-OrARBHIFBVgB-Qavv-Z_equipname",
+                "current": "Gibão de Pele",
+                "max": "",
+                "id": "-OrAREaXqKMBTr7id-XB"
+            },
+            {
+                "name": "repeating_equipment_-OrARBHIFBVgB-Qavv-Z_equipslot",
+                "current": "2",
+                "max": "",
+                "id": "-OrARFIrAxcSjwJlSG83"
+            },
+            {
+                "name": "repeating_powers_-OrAdtuVUqbNRB6IXRb3_namepower",
+                "current": "N8 Aumento de Inteligência",
+                "max": "",
+                "id": "-OrAdvCcTDKyqgKP-mz4"
+            },
+            {
+                "name": "repeating_equipment_-OrBLhEoKTzCACrPlDn3_equipname",
+                "current": "Mochila de Aventureiro",
+                "max": "",
+                "id": "-OrBLm7z6-rGTtHjayOP"
+            },
+            {
+                "name": "oficio2outros",
+                "current": "1",
+                "max": "",
+                "id": "-OrC6UMM1T77guyebpWV"
+            },
+            {
+                "name": "repeating_equipment_-OrCBNiKjvXluXuiYp6z_equipname",
+                "current": "Instrumentos de CozinheiroAprimorado",
+                "max": "",
+                "id": "-OrCBQxvEVOqY482RQr9"
+            },
+            {
+                "name": "repeating_equipment_-OrCBNiKjvXluXuiYp6z_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-OrCBRmGWdJqtCuXIgnU"
+            },
+            {
+                "name": "repeating_equipment_-OrARBHIFBVgB-Qavv-Z_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OrCBX8anOwMYrnjLH_Y"
+            },
+            {
+                "name": "repeating_equipment_-OrBLhEoKTzCACrPlDn3_eqpdescription",
+                "current": "Feita de couro resistente, esta mochila é repleta de bolsos para prender equipamento. Vestir uma mochila de aventureiro aumenta sua capacidade de carga em 2 espaços (ela própria não gasta um espaço).",
+                "max": "",
+                "id": "-OrFMxtlPDiikJ4xI-8P"
+            },
+            {
+                "name": "repeating_abilities_-OkZlO4QHF7UNYu50NP1_skillpm",
+                "current": "2",
+                "max": "",
+                "id": "-OraS0Gx1cNJlFCswG6Q"
+            },
+            {
+                "name": "repeating_spells2_-OraT2YjZqeQlOrSXsmm_spelldescription",
+                "current": "Sua mão brilha com energia sombria, causando [[6d6]] pontos de dano de trevas. Você recupera pontos de vida iguais à metade do dano causado (se causou algum dano).\n+2 PM: muda a resistências para nenhum como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia, e recupera pontos de vida iguais à metade do dano da magia.\n+2 PM: aumenta o dano em +2d6.\n+2 PM: muda o alcance para pessoal, o alvo para você e a duração para cena. Em vez do normal, a cada rodada você pode gastar uma ação padrão para tocar 1 criatura e causar [[3d6]] pontos de dano. Você recupera pontos de vida iguais à metade do dano causado. Requer 3º círculo.",
+                "max": "",
+                "id": "-OraT6gC3UFJEgzgFCfY"
+            },
+            {
+                "name": "repeating_spells2_-OraT2YjZqeQlOrSXsmm_namespell",
+                "current": "N8 Toque Vampírico",
+                "max": "",
+                "id": "-OraT7HjvBIJ5x4hrbr9"
+            },
+            {
+                "name": "repeating_spells2_-OraT2YjZqeQlOrSXsmm_spelltipo",
+                "current": "Arcana 2 (Necromancia)",
+                "max": "",
+                "id": "-OraT9656IE9lfvtUUPv"
+            },
+            {
+                "name": "repeating_spells2_-OraT2YjZqeQlOrSXsmm_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-OraTAIDNpkUwSA9vsJi"
+            },
+            {
+                "name": "repeating_spells2_-OraT2YjZqeQlOrSXsmm_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-OraTBgkbTnEkAfBFbyP"
+            },
+            {
+                "name": "repeating_spells2_-OraT2YjZqeQlOrSXsmm_spellalvoarea",
+                "current": "1 criatura",
+                "max": "",
+                "id": "-OraTEH8OFFZhn2p61WM"
+            },
+            {
+                "name": "repeating_spells2_-OraT2YjZqeQlOrSXsmm_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-OraTG-p9roDCVTIvIM1"
+            },
+            {
+                "name": "repeating_spells2_-OraT2YjZqeQlOrSXsmm_spellresistencia",
+                "current": "Fortitude reduz à metade",
+                "max": "",
+                "id": "-OraTIPyKOVfd_tuTGyW"
+            },
+            {
+                "name": "repeating_spells1_-OPRe1dT4OoHux2WQZnX_spellresistencia",
+                "current": "Vontade parcial",
+                "max": "",
+                "id": "-OuYQj6plRzwb7vBhsvG"
+            },
+            {
+                "name": "repeating_abilities_-OvhBfvjwZYKtKBorH6F_nameability",
+                "current": "Cachorro Vigilante 21/06/2026",
+                "max": "",
+                "id": "-OvhBm58rUTGOhxfANY0"
+            },
+            {
+                "name": "repeating_abilities_-OvhBfvjwZYKtKBorH6F_abilitydescription",
+                "current": "Na sessão de 21 de junho de 2026 eu consegui amansar um cachorro no formato de Lobisomem e foi no ponto de conseguir ele como um parceiro vigilante iniciante.\n\nVigilante\nUm vigia ou animal de guarda, sempre atento aos arredores. Iniciante: +2 em Percepção e Iniciativa. \n",
+                "max": "",
+                "id": "-OvhC9UeljC-Mr_w6NM-"
+            },
+            {
+                "name": "enganacaooutros",
+                "current": "0",
+                "max": "",
+                "id": "-P2-JMZ6K0GWmITlT_i3"
+            },
+            {
+                "name": "misticismooutros",
+                "current": "0",
+                "max": "",
+                "id": "-P2-RQChYCw9qJnsm02k"
+            },
+            {
+                "name": "repeating_attacks_-OlXVGptje-ZNKTzxoun_dadoextraataque",
+                "current": "0",
+                "max": "",
+                "id": "-P37DicDw1CMv-W6DWpM"
+            },
+            {
+                "name": "repeating_powers_-P37VbxGAbL0CL1QDBe1_powerdescription",
+                "current": "Você pode encantar itens mágicos menores permanentes. Fazer isso segue as mesmas regras para fabricar esses itens, mas você usa Misticismo (se lança magias arcanas) ou Religião (se lança magias divinas) no lugar de Ofício e precisa já possuir o item base (você não fabrica o item, apenas adiciona os efeitos mágicos a ele). Pré-requisitos: lançar magias de 3º círculo, treinado em Misticismo ou Religião. e",
+                "max": "",
+                "id": "-P37VegfLtPYxJ-HSbyq"
+            },
+            {
+                "name": "repeating_powers_-P37VbxGAbL0CL1QDBe1_namepower",
+                "current": "N9 Encantar Itens Menores ",
+                "max": "",
+                "id": "-P37Vj8S9ooeOR4EAkkG"
+            },
+            {
+                "name": "adestramento_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-P37Wsmkrg0iW9POpPaD"
+            },
+            {
+                "name": "repeating_spells3_-P37XGKhF5k2miB4ZHj2_spelldescription",
+                "current": "Esta magia transforma o cadáver de um humanoide, animal ou monstro em um esqueleto ou zumbi (conforme o estado de conservação do corpo). O morto-vivo então obedece a todos os seus comandos, mesmo suicidas. Se quiser que o morto-vivo o acompanhe, ele funciona como um parceiro iniciante, de um tipo a sua escolha entre ajudante, atirador, combatente, fortão, guardião ou montaria. Uma vez por rodada, quando sofre dano, você pode sacrificar um servo morto-vivo e evitar esse dano. O servo é destruído no processo e não pode ser reanimado Componente material: um ônix negro (T$ 100), inserido na boca ou olho do cadáver.\n+3 PM: muda o componente material para pó de ônix negro (T$ 500). Em vez de um zumbi ou esqueleto, cria um carniçal. Ele pode funcionar como um parceiro veterano, escolhido entre ajudante, atirador, combatente, fortão ou guardião. O resto segue normal. \n+3 PM: muda o componente material para pó de ônix negro (T$ 500). Em vez de um zumbi ou esqueleto, cria uma sombra. Ela pode funcionar como um parceiro veterano, escolhido entre assassino, combatente ou perseguidor. O restante da magia segue normal. \n+7 PM: muda o componente material para ferramentas de embalsamar (T$ 1.000). Em vez de um zumbi ou esqueleto, cria uma múmia. Ela pode funcionar como um parceiro mestre, escolhido entre ajudante, destruidor, guardião ou médico. O restante da magia segue normal. Requer 4º círculo.\n",
+                "max": "",
+                "id": "-P37XIz1K_hGsfxohbXQ"
+            },
+            {
+                "name": "repeating_spells3_-P37XGKhF5k2miB4ZHj2_namespell",
+                "current": "N9 Servo Morto-Vivo ",
+                "max": "",
+                "id": "-P37XJSb_EqdvUFM0W21"
+            },
+            {
+                "name": "repeating_spells3_-P37XGKhF5k2miB4ZHj2_spelltipo",
+                "current": "Necromancia",
+                "max": "",
+                "id": "-P37XN8fZsZq33vqqUhn"
+            },
+            {
+                "name": "repeating_spells3_-P37XGKhF5k2miB4ZHj2_spellexecucao",
+                "current": "completa",
+                "max": "",
+                "id": "-P37XOAKpJs9UBMS-0B1"
+            },
+            {
+                "name": "repeating_spells3_-P37XGKhF5k2miB4ZHj2_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-P37XRwqjWduDzWfMY7q"
+            },
+            {
+                "name": "repeating_spells3_-P37XGKhF5k2miB4ZHj2_spellalvoarea",
+                "current": "1 Cadáver",
+                "max": "",
+                "id": "-P37XYt0yXUX_Obu2dK5"
+            },
+            {
+                "name": "repeating_spells3_-P37XGKhF5k2miB4ZHj2_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-P37X_u2M9J5uiHE2LQy"
+            },
+            {
+                "name": "oficiooutros",
+                "current": "0",
+                "max": "",
+                "id": "-P3CD6QRh_g8ZA-mDdhl"
+            },
+            {
+                "name": "nobrezaoutros",
+                "current": "10",
+                "max": "",
+                "id": "-P3NFTFkRIjdDTiojPLl"
+            },
+            {
+                "name": "repeating_equipment_-P54PFd7aOOkP8bomKPD_eqpdescription",
+                "current": "Este instrumento desenvolvido pelos sábios sar-allan fornece a seu usuário a capacidade de fazer operações matemáticas complexas em pouco tempo. Muito útil para determinar custos e margens de lucro! Para usar um ábaco você precisa ser treinado em Conhecimento. Se você fizer um teste de Ofício para sustento, recebe TO, em vez de T$. Além disso, se possuir Poder Monetário, o limite de TO que você pode gastar por dia aumenta em +2.",
+                "max": "",
+                "id": "-P54PJDmQMaXXs4F8B7a"
+            },
+            {
+                "name": "repeating_equipment_-P54PFd7aOOkP8bomKPD_equipname",
+                "current": "Ábaco",
+                "max": "",
+                "id": "-P54PJdtQbfHM5R8ufyG"
+            },
+            {
+                "name": "repeating_equipment_-P54PFd7aOOkP8bomKPD_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-P54PKKRVkFz02nVh0Qq"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR5_menacenameability",
+                "current": "Versátil",
+                "max": "",
+                "id": "-P7y1wcHb3XmQ4fbero-"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR5_menaceabilitydescription",
+                "current": "Você se torna treinado em duas perícias a sua escolha (não precisam ser da sua classe). Você pode trocar uma dessas perícias por um poder geral a sua escolha.\nCura\nEscrever Pergaminho",
+                "max": "",
+                "id": "-P7y1wcIXu9pKAFlR-7V"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR5_menacenameabilityinput",
+                "current": "Versátil",
+                "max": "",
+                "id": "-P7y1wcJeGPuhJoj5kxM"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR5_menaceabilitydescriptioninput",
+                "current": "Você se torna treinado em duas perícias a sua escolha (não precisam ser da sua classe). Você pode trocar uma dessas perícias por um poder geral a sua escolha.\nCura\nEscrever Pergaminho",
+                "max": "",
+                "id": "-P7y1wcKvwuBZ10S9kPJ"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR6_menacenameability",
+                "current": "Raça - Escrever Pergaminhos",
+                "max": "",
+                "id": "-P7y1wcLqE96S5X2d5xL"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR6_menaceabilitydescription",
+                "current": "Você pode usar a perícia Ofício (escriba) para fabricar pergaminhos com magias que conheça. Veja a página 121 para a regra de fabricar itens e as páginas 333 e 341 para as regras de pergaminhos. De acordo com o mestre, você pode usar objetos similares, como runas, tabuletas de argila etc. Pré-requisitos: habilidade de classe Magias, treinado em Ofício (escriba).",
+                "max": "",
+                "id": "-P7y1wcMxpLk2IpMBJ-k"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR6_menacenameabilityinput",
+                "current": "Raça - Escrever Pergaminhos",
+                "max": "",
+                "id": "-P7y1wcNYLlILwsxEirj"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR6_menaceabilitydescriptioninput",
+                "current": "Você pode usar a perícia Ofício (escriba) para fabricar pergaminhos com magias que conheça. Veja a página 121 para a regra de fabricar itens e as páginas 333 e 341 para as regras de pergaminhos. De acordo com o mestre, você pode usar objetos similares, como runas, tabuletas de argila etc. Pré-requisitos: habilidade de classe Magias, treinado em Ofício (escriba).",
+                "max": "",
+                "id": "-P7y1wcOqzWBEARpomKh"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR7_menacenameability",
+                "current": "Origem - Investigador",
+                "max": "",
+                "id": "-P7y1wcOqzWBEARpomKi"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR7_menaceabilitydescription",
+                "current": "Você recebe +2 em Investigação e soma sua Inteligência em Intuição. Pré-requisito: Int 1.",
+                "max": "",
+                "id": "-P7y1wcPvR7TE-7CSs30"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR7_menacenameabilityinput",
+                "current": "Origem - Investigador",
+                "max": "",
+                "id": "-P7y1wcQrzKdNGy8OLwV"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR7_menaceabilitydescriptioninput",
+                "current": "Você recebe +2 em Investigação e soma sua Inteligência em Intuição. Pré-requisito: Int 1.",
+                "max": "",
+                "id": "-P7y1wcQrzKdNGy8OLwW"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR8_menacenameability",
+                "current": "Tenebra - Carícia Sombria",
+                "max": "",
+                "id": "-P7y1wcRLg3PdQGO_NnV"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR8_menaceabilitydescription",
+                "current": "Você pode gastar 1 PM e uma ação padrão para cobrir sua mão com energia negativa e tocar uma criatura em alcance corpo a corpo. A criatura sofre [[2d6]] pontos de dano de trevas (Fortitude CD Sab reduz à metade) e você recupera PV iguais à metade do dano causado. Você pode aprender Toque Vampírico como uma magia divina. Se fizer isso, o custo dela diminui em –1 PM. e",
+                "max": "",
+                "id": "-P7y1wcS03jzPwIEvacq"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR8_menacenameabilityinput",
+                "current": "Tenebra - Carícia Sombria",
+                "max": "",
+                "id": "-P7y1wcTUqcba4e6zg5V"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR8_menaceabilitydescriptioninput",
+                "current": "Você pode gastar 1 PM e uma ação padrão para cobrir sua mão com energia negativa e tocar uma criatura em alcance corpo a corpo. A criatura sofre [[2d6]] pontos de dano de trevas (Fortitude CD Sab reduz à metade) e você recupera PV iguais à metade do dano causado. Você pode aprender Toque Vampírico como uma magia divina. Se fizer isso, o custo dela diminui em –1 PM. e",
+                "max": "",
+                "id": "-P7y1wcUI5ZU8q5vHICR"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR9_menacenameability",
+                "current": "Tenebra - Visão nas Trevas ",
+                "max": "",
+                "id": "-P7y1wcVIUkVpOli7JIG"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR9_menaceabilitydescription",
+                "current": "Você enxerga perfeitamente no escuro, incluindo em magias de escuridão.",
+                "max": "",
+                "id": "-P7y1wcXrH7zR8QfdLVV"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR9_menacenameabilityinput",
+                "current": "Tenebra - Visão nas Trevas ",
+                "max": "",
+                "id": "-P7y1wcY4G9aGxlNqXyK"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGR9_menaceabilitydescriptioninput",
+                "current": "Você enxerga perfeitamente no escuro, incluindo em magias de escuridão.",
+                "max": "",
+                "id": "-P7y1wcZ0ihT0mTa8uxB"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRA_menacenameability",
+                "current": "Erudição",
+                "max": "",
+                "id": "-P7y1wc_-Wv2b_QHxo0D"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRA_menaceabilitydescription",
+                "current": "Quando faz um teste de perícia, você pode gastar uma quantidade de PM a sua escolha (limitado pela sua Inteligência). Para cada PM que gastar, recebe +2 no teste. Você não pode usar esta habilidade em testes de ataque.",
+                "max": "",
+                "id": "-P7y1wcaY27tDbWq5dqv"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRA_menacenameabilityinput",
+                "current": "Erudição",
+                "max": "",
+                "id": "-P7y1wcbxncqlHopbIHn"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRA_menaceabilitydescriptioninput",
+                "current": "Quando faz um teste de perícia, você pode gastar uma quantidade de PM a sua escolha (limitado pela sua Inteligência). Para cada PM que gastar, recebe +2 no teste. Você não pode usar esta habilidade em testes de ataque.",
+                "max": "",
+                "id": "-P7y1wcchzO_6UEUNJJa"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRB_menacenameability",
+                "current": "Versiculário",
+                "max": "",
+                "id": "-P7y1wcezFHdpKco0SkF"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRB_menaceabilitydescription",
+                "current": "No 2º nível, você recebe um versiculário, um livro de anotações religiosas pessoais. Uma vez por dia, você pode gastar 1 hora estudando suas anotações no versiculário. Quando faz isso, escolha uma quantidade de magias igual à sua Inteligência (limitada por seu nível). Até o próximo dia, quando lança uma dessas magias, você recebe +1 PM para gastar em aprimoramentos. Se perder seu versiculário, você pode escrever outro com 1 semana de trabalho e o gasto de T$ 100.",
+                "max": "",
+                "id": "-P7y1wcfQDgBJN65yzs4"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRB_menacenameabilityinput",
+                "current": "Versiculário",
+                "max": "",
+                "id": "-P7y1wcgdCPSjIzoPEFy"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRB_menaceabilitydescriptioninput",
+                "current": "No 2º nível, você recebe um versiculário, um livro de anotações religiosas pessoais. Uma vez por dia, você pode gastar 1 hora estudando suas anotações no versiculário. Quando faz isso, escolha uma quantidade de magias igual à sua Inteligência (limitada por seu nível). Até o próximo dia, quando lança uma dessas magias, você recebe +1 PM para gastar em aprimoramentos. Se perder seu versiculário, você pode escrever outro com 1 semana de trabalho e o gasto de T$ 100.",
+                "max": "",
+                "id": "-P7y1wchOlP1-8w3aMYQ"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRC_menacenameability",
+                "current": "--------- Humano ------------",
+                "max": "",
+                "id": "-P7y1wcjI8-t8FZeamAo"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRC_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wckf3725kkWIgkU"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRC_menacenameabilityinput",
+                "current": "--------- Humano ------------",
+                "max": "",
+                "id": "-P7y1wclpt88JyUpLkEE"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRC_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wcmwzC3S-Q18spn"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRD_menacenameability",
+                "current": "------------ Origem -------------",
+                "max": "",
+                "id": "-P7y1wcmwzC3S-Q18spo"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRD_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wcnIcqIN05GnbMv"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRD_menacenameabilityinput",
+                "current": "------------ Origem -------------",
+                "max": "",
+                "id": "-P7y1wcnIcqIN05GnbMw"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRD_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wcozq6sB7SB_IPz"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRE_menacenameability",
+                "current": "-------------- Devoção --------------",
+                "max": "",
+                "id": "-P7y1wcpMz2hz9Wa3zO9"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRE_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wcpMz2hz9Wa3zOA"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRE_menacenameabilityinput",
+                "current": "-------------- Devoção --------------",
+                "max": "",
+                "id": "-P7y1wcqey4BVRRxc2Yd"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRE_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wcr1DOQIyZ_dT-1"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRF_menacenameability",
+                "current": "--------------- Frade -----------------",
+                "max": "",
+                "id": "-P7y1wcr1DOQIyZ_dT-2"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRF_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wcscHngvjoOD-CK"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRF_menacenameabilityinput",
+                "current": "--------------- Frade -----------------",
+                "max": "",
+                "id": "-P7y1wcscHngvjoOD-CL"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRF_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wctOTNOdZZwCYaW"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRG_menacenameability",
+                "current": "-------------- Marca da Distinção -------------",
+                "max": "",
+                "id": "-P7y1wcunPfE979OeCIC"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRG_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wcvc3oTyfGzaQAH"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRG_menacenameabilityinput",
+                "current": "-------------- Marca da Distinção -------------",
+                "max": "",
+                "id": "-P7y1wcvc3oTyfGzaQAI"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRG_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wcw597rzm65jRjF"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRH_menacenameability",
+                "current": "Licantropo Verdadeiro",
+                "max": "",
+                "id": "-P7y1wcw597rzm65jRjG"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRH_menaceabilitydescription",
+                "current": "*Os lobos lunares dominam com maestria a bênção de Tenebra. Podem se transformar a qualquer momento, libertando os horrores da noite contra seus inimigos. Ambas as formas são ferozes e sua arma natural é uma mordida.*\n\n Você pode se transformar em lobo ou em lobisomem. Isso é equivalente ao poder Forma Selvagem do druida. Ambas as formas são ferozes e concedem uma arma natural de mordida. Na forma de lobisomem você pode falar, usar magias e empunhar itens, diferente do normal para Forma Selvagem. Além disso, você recebe +2 nos testes de ataque, na Defesa e em Percepção. Esse bônus aumenta em +1 para cada dois outros poderes de lobo lunar que você possuir. Prérequisito: devoto de Tenebra, Sentidos Aguçados, treinado em Percepção e Sobrevivência. e\n\n\nForma Feroz - Você recebe Força +3, +2 na Defesa e uma arma natural que causa 1d8 pontos de dano",
+                "max": "",
+                "id": "-P7y1wcxNCjhvFLpC-Pq"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRH_menacenameabilityinput",
+                "current": "Licantropo Verdadeiro",
+                "max": "",
+                "id": "-P7y1wcy3EUDW8M55zNt"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRH_menaceabilitydescriptioninput",
+                "current": "*Os lobos lunares dominam com maestria a bênção de Tenebra. Podem se transformar a qualquer momento, libertando os horrores da noite contra seus inimigos. Ambas as formas são ferozes e sua arma natural é uma mordida.*\n\n Você pode se transformar em lobo ou em lobisomem. Isso é equivalente ao poder Forma Selvagem do druida. Ambas as formas são ferozes e concedem uma arma natural de mordida. Na forma de lobisomem você pode falar, usar magias e empunhar itens, diferente do normal para Forma Selvagem. Além disso, você recebe +2 nos testes de ataque, na Defesa e em Percepção. Esse bônus aumenta em +1 para cada dois outros poderes de lobo lunar que você possuir. Prérequisito: devoto de Tenebra, Sentidos Aguçados, treinado em Percepção e Sobrevivência. e\n\n\nForma Feroz - Você recebe Força +3, +2 na Defesa e uma arma natural que causa 1d8 pontos de dano",
+                "max": "",
+                "id": "-P7y1wczhwfa7_x8JKlv"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRI_menacenameability",
+                "current": "Cólera Divina",
+                "max": "",
+                "id": "-P7y1wczhwfa7_x8JKlw"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRI_menaceabilitydescription",
+                "current": "Você pode gastar uma ação de movimento e até 2 PM por círculo de magia a que tem acesso para energizar seu símbolo sagrado até o fim da cena. Enquanto você estiver empunhando o símbolo, ele projeta uma aura com 9m de raio. Criaturas a sua escolha dentro dessa aura recebem um bônus em suas rolagens de dano igual à metade do total de PM gastos.",
+                "max": "",
+                "id": "-P7y1wd-jwukx7ktOpOw"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRI_menacenameabilityinput",
+                "current": "Cólera Divina",
+                "max": "",
+                "id": "-P7y1wd0KbG4PO5uqXm1"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRI_menaceabilitydescriptioninput",
+                "current": "Você pode gastar uma ação de movimento e até 2 PM por círculo de magia a que tem acesso para energizar seu símbolo sagrado até o fim da cena. Enquanto você estiver empunhando o símbolo, ele projeta uma aura com 9m de raio. Criaturas a sua escolha dentro dessa aura recebem um bônus em suas rolagens de dano igual à metade do total de PM gastos.",
+                "max": "",
+                "id": "-P7y1wd0KbG4PO5uqXm2"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRJ_menacenameability",
+                "current": "Cachorro Vigilante 21/06/2026",
+                "max": "",
+                "id": "-P7y1wd1ZnSlEzamuhh9"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRJ_menaceabilitydescription",
+                "current": "Na sessão de 21 de junho de 2026 eu consegui amansar um cachorro no formato de Lobisomem e foi no ponto de conseguir ele como um parceiro vigilante iniciante.\n\nVigilante\nUm vigia ou animal de guarda, sempre atento aos arredores. Iniciante: +2 em Percepção e Iniciativa. \n",
+                "max": "",
+                "id": "-P7y1wd2s15EzwVW1lA-"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRJ_menacenameabilityinput",
+                "current": "Cachorro Vigilante 21/06/2026",
+                "max": "",
+                "id": "-P7y1wd3BKmOiDbmGTzX"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRJ_menaceabilitydescriptioninput",
+                "current": "Na sessão de 21 de junho de 2026 eu consegui amansar um cachorro no formato de Lobisomem e foi no ponto de conseguir ele como um parceiro vigilante iniciante.\n\nVigilante\nUm vigia ou animal de guarda, sempre atento aos arredores. Iniciante: +2 em Percepção e Iniciativa. \n",
+                "max": "",
+                "id": "-P7y1wd3BKmOiDbmGTzY"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRK_menacenameability",
+                "current": "N2 Aumento de Sabedoria",
+                "max": "",
+                "id": "-P7y1wd4wppRVNSxkZhu"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRK_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wd5j75whCGCtyBo"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRK_menacenameabilityinput",
+                "current": "N2 Aumento de Sabedoria",
+                "max": "",
+                "id": "-P7y1wd5j75whCGCtyBp"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRK_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wd6XEZJZ_jyIYLY"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRL_menacenameability",
+                "current": "N3 Copista",
+                "max": "",
+                "id": "-P7y1wd7Ujfhcyy1P3pO"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRL_menaceabilitydescription",
+                "current": "Você pode criar pergaminhos, como se tivesse o poder Escrever Pergaminho. Se tiver ambos, pode fabricar o dobro de pergaminhos ao mesmo tempo (pagando o custo de matéria-prima de ambos). Pré-requisito: treinado em Ofício (escriba).",
+                "max": "",
+                "id": "-P7y1wd7Ujfhcyy1P3pP"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRL_menacenameabilityinput",
+                "current": "N3 Copista",
+                "max": "",
+                "id": "-P7y1wd8rQXVoW4MeXLe"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRL_menaceabilitydescriptioninput",
+                "current": "Você pode criar pergaminhos, como se tivesse o poder Escrever Pergaminho. Se tiver ambos, pode fabricar o dobro de pergaminhos ao mesmo tempo (pagando o custo de matéria-prima de ambos). Pré-requisito: treinado em Ofício (escriba).",
+                "max": "",
+                "id": "-P7y1wd9DotXCWf6yIqe"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRM_menacenameability",
+                "current": "N4 Tenebra - Manto da Penumbra",
+                "max": "",
+                "id": "-P7y1wdA3dzFpA61kH2i"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRM_menaceabilitydescription",
+                "current": "Você aprende e pode lançar Escuridão. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e",
+                "max": "",
+                "id": "-P7y1wdBpLFaC7XH9zty"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRM_menacenameabilityinput",
+                "current": "N4 Tenebra - Manto da Penumbra",
+                "max": "",
+                "id": "-P7y1wdBpLFaC7XH9ztz"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbtSrsQng-LOGRM_menaceabilitydescriptioninput",
+                "current": "Você aprende e pode lançar Escuridão. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e",
+                "max": "",
+                "id": "-P7y1wdCh-aiVTeQmy8D"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6N_menacenameability",
+                "current": "N5 Sentidos Aguçados",
+                "max": "",
+                "id": "-P7y1wdD0yWeW7JkgPdw"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6N_menaceabilitydescription",
+                "current": "Você recebe +2 em Percepção, contra inimigos que não possa ver você recebe +5 para perceber e, sempre que erra um ataque devido a camuflagem, pode rolar mais uma vez o dado da chance de falha. Pré-requisitos: Sab 1, treinado em Percepção.",
+                "max": "",
+                "id": "-P7y1wdEyYmjhEFVL11N"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6N_menacenameabilityinput",
+                "current": "N5 Sentidos Aguçados",
+                "max": "",
+                "id": "-P7y1wdEyYmjhEFVL11O"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6N_menaceabilitydescriptioninput",
+                "current": "Você recebe +2 em Percepção, contra inimigos que não possa ver você recebe +5 para perceber e, sempre que erra um ataque devido a camuflagem, pode rolar mais uma vez o dado da chance de falha. Pré-requisitos: Sab 1, treinado em Percepção.",
+                "max": "",
+                "id": "-P7y1wdFuNa8z1e6XCxp"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6O_menacenameability",
+                "current": "N6 Aumento de Inteligência",
+                "max": "",
+                "id": "-P7y1wdGvHqhU2oTWVC-"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6O_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wdHdClJ3oLCfe0j"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6O_menacenameabilityinput",
+                "current": "N6 Aumento de Inteligência",
+                "max": "",
+                "id": "-P7y1wdHdClJ3oLCfe0k"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6O_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wdIywxAgp2iP-7W"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6P_menacenameability",
+                "current": "N7 Garras Lunares",
+                "max": "",
+                "id": "-P7y1wdK8KjrHfeB_qqu"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6P_menaceabilitydescription",
+                "current": "*As garras de um lobo lunar deixam uma trilha de escuridão por onde passam, sugando a luz do luar.*\n\n\nVocê recebe uma arma natural de garras (1d6) na forma de lobisomem. Além disso, uma vez por rodada, quando usa a ação agredir para atacar com suas garras, pode gastar 1 PM para fazer um ataque corpo a corpo extra com mordida. Finalmente, pode gastar 1 PM para fazer suas garras causarem +1d6 de dano de trevas até o fim da cena. Seu dado de dano de trevas aumenta em um passo para cada dois outros poderes de lobo lunar que você possuir. Pré-requisitos: Carícia Sombria, Licantropo Verdadeiro. e",
+                "max": "",
+                "id": "-P7y1wdL4Qije8vOrehH"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6P_menacenameabilityinput",
+                "current": "N7 Garras Lunares",
+                "max": "",
+                "id": "-P7y1wdL4Qije8vOrehI"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6P_menaceabilitydescriptioninput",
+                "current": "*As garras de um lobo lunar deixam uma trilha de escuridão por onde passam, sugando a luz do luar.*\n\n\nVocê recebe uma arma natural de garras (1d6) na forma de lobisomem. Além disso, uma vez por rodada, quando usa a ação agredir para atacar com suas garras, pode gastar 1 PM para fazer um ataque corpo a corpo extra com mordida. Finalmente, pode gastar 1 PM para fazer suas garras causarem +1d6 de dano de trevas até o fim da cena. Seu dado de dano de trevas aumenta em um passo para cada dois outros poderes de lobo lunar que você possuir. Pré-requisitos: Carícia Sombria, Licantropo Verdadeiro. e",
+                "max": "",
+                "id": "-P7y1wdMhpajtis__KUI"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6Q_menacenameability",
+                "current": "N8 Aumento de Inteligência",
+                "max": "",
+                "id": "-P7y1wdNPP_6Czdcdh5H"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6Q_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wdOFigtCWzIskSh"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6Q_menacenameabilityinput",
+                "current": "N8 Aumento de Inteligência",
+                "max": "",
+                "id": "-P7y1wdOFigtCWzIskSi"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6Q_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wdPC9o9yrDd7oiW"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6R_menacenameability",
+                "current": "N9 Encantar Itens Menores ",
+                "max": "",
+                "id": "-P7y1wdQGh8f0fmacGcN"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6R_menaceabilitydescription",
+                "current": "Você pode encantar itens mágicos menores permanentes. Fazer isso segue as mesmas regras para fabricar esses itens, mas você usa Misticismo (se lança magias arcanas) ou Religião (se lança magias divinas) no lugar de Ofício e precisa já possuir o item base (você não fabrica o item, apenas adiciona os efeitos mágicos a ele). Pré-requisitos: lançar magias de 3º círculo, treinado em Misticismo ou Religião. e",
+                "max": "",
+                "id": "-P7y1wdQGh8f0fmacGcO"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6R_menacenameabilityinput",
+                "current": "N9 Encantar Itens Menores ",
+                "max": "",
+                "id": "-P7y1wdRXDsANhWKlR7h"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1wbuDvZSz4bY-s6R_menaceabilitydescriptioninput",
+                "current": "Você pode encantar itens mágicos menores permanentes. Fazer isso segue as mesmas regras para fabricar esses itens, mas você usa Misticismo (se lança magias arcanas) ou Religião (se lança magias divinas) no lugar de Ofício e precisa já possuir o item base (você não fabrica o item, apenas adiciona os efeitos mágicos a ele). Pré-requisitos: lançar magias de 3º círculo, treinado em Misticismo ou Religião. e",
+                "max": "",
+                "id": "-P7y1wdSnAEH1Szh0mKZ"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-7_menacenamespells",
+                "current": "N1 Infligir Ferimentos +1 PM",
+                "max": "",
+                "id": "-P7y1wdTQcfgEfxLN9wv"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-7_menaceaspellsdescription",
+                "current": "Você canaliza energia negativa contra um alvo, causando 2d8+2 pontos de dano de trevas (ou curando 2d8+2 PV, Se for um morto-vivo). Infligir Ferimentos anula Curar Ferimentos.\n+1 PM: além do normal, se falhar na resistência, o alvo fica fraco pela cena.\n+2 PM: aumenta o dano em 1d8+1.\n+2 PM: muda a resistência para nenhum. Como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e o efeito da magia.\n+5 PM: muda o alcance para curto e o alvo para criaturas escolhidas.",
+                "max": "",
+                "id": "-P7y1wdUUgM8oaSvGX6M"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-7_menacenamespellsinput",
+                "current": "N1 Infligir Ferimentos +1 PM",
+                "max": "",
+                "id": "-P7y1wdUUgM8oaSvGX6N"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-7_menaceaspellsdescriptioninput",
+                "current": "Você canaliza energia negativa contra um alvo, causando 2d8+2 pontos de dano de trevas (ou curando 2d8+2 PV, Se for um morto-vivo). Infligir Ferimentos anula Curar Ferimentos.\n+1 PM: além do normal, se falhar na resistência, o alvo fica fraco pela cena.\n+2 PM: aumenta o dano em 1d8+1.\n+2 PM: muda a resistência para nenhum. Como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e o efeito da magia.\n+5 PM: muda o alcance para curto e o alvo para criaturas escolhidas.",
+                "max": "",
+                "id": "-P7y1wdVarZj46fEeC6S"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-8_menacenamespells",
+                "current": "N1 Curar Ferimentos+1 PM",
+                "max": "",
+                "id": "-P7y1wdWRrDclHogEzGi"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-8_menaceaspellsdescription",
+                "current": "Você canaliza luz que recupera [[2d8+2]] pontos de vida na criatura\ntocada.\nTruque: muda o alvo para 1 morto-vivo. Em vez do normal, causa 1d8 pontos de dano de luz (Vontade reduz à metade).\n+1 PM: aumenta a cura em +1d8+1.\n+2 PM: também remove uma condição de fadiga do alvo.\n+2 PM: muda o alcance para curto.\n+5 PM: muda o alcance para curto e o alvo para criaturas escolhidas.",
+                "max": "",
+                "id": "-P7y1wdWRrDclHogEzGj"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-8_menacenamespellsinput",
+                "current": "N1 Curar Ferimentos+1 PM",
+                "max": "",
+                "id": "-P7y1wdX7ELoaVlQh2gL"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-8_menaceaspellsdescriptioninput",
+                "current": "Você canaliza luz que recupera [[2d8+2]] pontos de vida na criatura\ntocada.\nTruque: muda o alvo para 1 morto-vivo. Em vez do normal, causa 1d8 pontos de dano de luz (Vontade reduz à metade).\n+1 PM: aumenta a cura em +1d8+1.\n+2 PM: também remove uma condição de fadiga do alvo.\n+2 PM: muda o alcance para curto.\n+5 PM: muda o alcance para curto e o alvo para criaturas escolhidas.",
+                "max": "",
+                "id": "-P7y1wdYqJutu8dShvjs"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-9_menacenamespells",
+                "current": "N1 Arma Espiritual +1 PM",
+                "max": "",
+                "id": "-P7y1wdYqJutu8dShvjt"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-9_menaceaspellsdescription",
+                "current": "Você invoca a arma preferida de sua divindade (caso sua divindade possua uma), que surge flutuando a seu lado. Uma vez por rodada, quando você sofre um ataque corpo a corpo, pode usar uma reação para que a arma cause automaticamente [[2d6]] pontos de dano do tipo da arma — por exemplo, uma espada longa causa dano de corte — no oponente que fez o ataque. Esta magia se dissipa se você morrer. \n+1 PM: além do normal, a arma o protege. Você recebe +1 na Defesa.\n+2 PM: aumenta o bônus na Defesa\nem +1.\n+2 PM: muda a duração para sustentada. Além do normal, uma vez por rodada, você pode gastar uma ação livre para fazer a arma acertar automaticamente um alvo adjacente. Se a arma atacar, não poderá contra-atacar até seu próximo turno. Requer 2º círculo.\n+2 PM: muda o tipo do dano para essência. Requer 2º círculo.\n+2 PM: aumenta o dano causado pela arma em +1d6 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n+5 PM: invoca duas armas, permitindo que você contra-ataque (ou ataque, se usar o aprimoramento acima) duas vezes por rodada. Requer 3º círculo.",
+                "max": "",
+                "id": "-P7y1wdZ8fNvy7pyrMaI"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-9_menacenamespellsinput",
+                "current": "N1 Arma Espiritual +1 PM",
+                "max": "",
+                "id": "-P7y1wd_JtUcsPBiwzMN"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-9_menaceaspellsdescriptioninput",
+                "current": "Você invoca a arma preferida de sua divindade (caso sua divindade possua uma), que surge flutuando a seu lado. Uma vez por rodada, quando você sofre um ataque corpo a corpo, pode usar uma reação para que a arma cause automaticamente [[2d6]] pontos de dano do tipo da arma — por exemplo, uma espada longa causa dano de corte — no oponente que fez o ataque. Esta magia se dissipa se você morrer. \n+1 PM: além do normal, a arma o protege. Você recebe +1 na Defesa.\n+2 PM: aumenta o bônus na Defesa\nem +1.\n+2 PM: muda a duração para sustentada. Além do normal, uma vez por rodada, você pode gastar uma ação livre para fazer a arma acertar automaticamente um alvo adjacente. Se a arma atacar, não poderá contra-atacar até seu próximo turno. Requer 2º círculo.\n+2 PM: muda o tipo do dano para essência. Requer 2º círculo.\n+2 PM: aumenta o dano causado pela arma em +1d6 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n+5 PM: invoca duas armas, permitindo que você contra-ataque (ou ataque, se usar o aprimoramento acima) duas vezes por rodada. Requer 3º círculo.",
+                "max": "",
+                "id": "-P7y1wd_JtUcsPBiwzMO"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-A_menacenamespells",
+                "current": "N3 Aviso  +1 PM",
+                "max": "",
+                "id": "-P7y1wdaQUFmgfhJ9WYJ"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-A_menaceaspellsdescription",
+                "current": "Envia um aviso telepático para uma criatura, mesmo que não possa vê-la nem tenha linha de efeito. Escolha um: \nAlerta: o alvo recebe +5 em seu próximo teste de Iniciativa e de Percepção dentro da cena.\n\nMensagem: o alvo recebe uma mensagem sua de até 25 palavras. Vocês devem ter um idioma em comum para o alvo poder entendê-lo.\n\n Localização: o alvo sabe onde você está naquele momento. Se você mudar de posição, ele não saberá.\n+1 PM: aumenta o alcance em um fator de 10 (90m para 900m, 900m para 9km e assim por diante).\n+1 PM: se escolher mensagem, o alvo pode enviar uma resposta de até 25 palavras para você até o fim de seu próximo turno.\n+2 PM: se escolher localização, muda a duração para cena. O alvo sabe onde você está mesmo que você mude de posição.\n+3 PM: aumenta o número de alvos em +1.",
+                "max": "",
+                "id": "-P7y1wdb43z9NUykMi9e"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-A_menacenamespellsinput",
+                "current": "N3 Aviso  +1 PM",
+                "max": "",
+                "id": "-P7y1wdb43z9NUykMi9f"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-A_menaceaspellsdescriptioninput",
+                "current": "Envia um aviso telepático para uma criatura, mesmo que não possa vê-la nem tenha linha de efeito. Escolha um: \nAlerta: o alvo recebe +5 em seu próximo teste de Iniciativa e de Percepção dentro da cena.\n\nMensagem: o alvo recebe uma mensagem sua de até 25 palavras. Vocês devem ter um idioma em comum para o alvo poder entendê-lo.\n\n Localização: o alvo sabe onde você está naquele momento. Se você mudar de posição, ele não saberá.\n+1 PM: aumenta o alcance em um fator de 10 (90m para 900m, 900m para 9km e assim por diante).\n+1 PM: se escolher mensagem, o alvo pode enviar uma resposta de até 25 palavras para você até o fim de seu próximo turno.\n+2 PM: se escolher localização, muda a duração para cena. O alvo sabe onde você está mesmo que você mude de posição.\n+3 PM: aumenta o número de alvos em +1.",
+                "max": "",
+                "id": "-P7y1wdc_Zme4Cfe2ubB"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-B_menacenamespells",
+                "current": "N2 Bênção",
+                "max": "",
+                "id": "-P7y1wddajY-yGFBmM36"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-B_menaceaspellsdescription",
+                "current": "Abençoa seus aliados, que recebem +1 em testes de ataque e rolagens de dano. Bênção anula Perdição.\n+1 PM: muda o alvo para 1 cadáver e a duração para 1 semana. O cadáver não se decompõe nem pode ser transformado em morto-vivo.\n+2 PM: aumenta os bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).",
+                "max": "",
+                "id": "-P7y1wddajY-yGFBmM37"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-B_menacenamespellsinput",
+                "current": "N2 Bênção",
+                "max": "",
+                "id": "-P7y1wdeTOax6rmc8liZ"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-B_menaceaspellsdescriptioninput",
+                "current": "Abençoa seus aliados, que recebem +1 em testes de ataque e rolagens de dano. Bênção anula Perdição.\n+1 PM: muda o alvo para 1 cadáver e a duração para 1 semana. O cadáver não se decompõe nem pode ser transformado em morto-vivo.\n+2 PM: aumenta os bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).",
+                "max": "",
+                "id": "-P7y1wdfsNDQwOfLSDDr"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-C_menacenamespells",
+                "current": "PC Escuridão",
+                "max": "",
+                "id": "-P7y1wdgI9idQP1qZp5l"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-C_menaceaspellsdescription",
+                "current": "O alvo emana sombras em uma área com 6m de raio. Criaturas dentro da área recebem camuflagem leve por escuridão leve. As sombras não podem ser iluminadas por nenhuma fonte de luz natural. O objeto pode ser guardado (em um bolso, por exemplo) para interromper a escuridão, que voltará a funcionar caso o objeto seja revelado. Se lançar a magia num objeto de uma criatura involuntária, ela tem direito a um teste de Vontade para anulá-la. Escuridão anula Luz.\n+1 PM: aumenta a área da escuridão em +1,5m de raio.\n+2 PM: muda o efeito para fornecer camuflagem total por escuridão total. As sombras bloqueiam a visão na área e através dela.\n+2 PM: muda o alvo para 1 criatura e a resistência para Fortitude parcial. Você lança a magia nos olhos do alvo, que fica cego pela cena. Se passar na resistência, fica cego por 1 rodada Requer 2º círculo.\n+3 PM: muda a duração para um dia.\n+5 PM: muda o alcance para pessoal e o alvo para você. Em vez do normal, você é coberto por sombras, recebendo +10 em testes de Furtividade e camuflagem leve. Requer 2º círculo.",
+                "max": "",
+                "id": "-P7y1wdgI9idQP1qZp5m"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-C_menacenamespellsinput",
+                "current": "PC Escuridão",
+                "max": "",
+                "id": "-P7y1wdh3aRIkHYnD38T"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-C_menaceaspellsdescriptioninput",
+                "current": "O alvo emana sombras em uma área com 6m de raio. Criaturas dentro da área recebem camuflagem leve por escuridão leve. As sombras não podem ser iluminadas por nenhuma fonte de luz natural. O objeto pode ser guardado (em um bolso, por exemplo) para interromper a escuridão, que voltará a funcionar caso o objeto seja revelado. Se lançar a magia num objeto de uma criatura involuntária, ela tem direito a um teste de Vontade para anulá-la. Escuridão anula Luz.\n+1 PM: aumenta a área da escuridão em +1,5m de raio.\n+2 PM: muda o efeito para fornecer camuflagem total por escuridão total. As sombras bloqueiam a visão na área e através dela.\n+2 PM: muda o alvo para 1 criatura e a resistência para Fortitude parcial. Você lança a magia nos olhos do alvo, que fica cego pela cena. Se passar na resistência, fica cego por 1 rodada Requer 2º círculo.\n+3 PM: muda a duração para um dia.\n+5 PM: muda o alcance para pessoal e o alvo para você. Em vez do normal, você é coberto por sombras, recebendo +10 em testes de Furtividade e camuflagem leve. Requer 2º círculo.",
+                "max": "",
+                "id": "-P7y1wdi4qrXdA8F3VPq"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-D_menacenamespells",
+                "current": "N4 Perturbação Sombria",
+                "max": "",
+                "id": "-P7y1wdjdPVnNErL0vXR"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-D_menaceaspellsdescription",
+                "current": "Com a proteção de Tenebra, você emana uma aura de sombras com 6m de raio. As sombras se movem de formas estranhas, com rangidos e gemidos sem explicação, vultos fugidios nas janelas e faces macabras urrando para sumir no instante seguinte. As demais criaturas na área sofrem –5 em testes de Percepção. Medo.\n+2 PM: muda o efeito para aura de 9m.\n+5 PM: muda o alcance para toque e o alvo para 1 criatura ou objeto. O alvo emana a aura.\n+5 PM: você pode escolher quais criaturas são afetadas pela aura. Requer 2º círculo.\n+9 PM: muda o alcance para curto, o alvo para área (esfera de 6m de raio), a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 5° círculo.\n+2 PM (Apenas Devotos de Tenebra): adiciona resistência (Vontade parcial). Além do normal, criaturas que comecem seu turno dentro da área ficam abaladas. Passar no teste de resistência evita a condição e impede que a criatura seja abalada por esta magia até o fim da cena. Requer 2° círculo.",
+                "max": "",
+                "id": "-P7y1wdjdPVnNErL0vXS"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-D_menacenamespellsinput",
+                "current": "N4 Perturbação Sombria",
+                "max": "",
+                "id": "-P7y1wdkynF_C2xxd1bL"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-D_menaceaspellsdescriptioninput",
+                "current": "Com a proteção de Tenebra, você emana uma aura de sombras com 6m de raio. As sombras se movem de formas estranhas, com rangidos e gemidos sem explicação, vultos fugidios nas janelas e faces macabras urrando para sumir no instante seguinte. As demais criaturas na área sofrem –5 em testes de Percepção. Medo.\n+2 PM: muda o efeito para aura de 9m.\n+5 PM: muda o alcance para toque e o alvo para 1 criatura ou objeto. O alvo emana a aura.\n+5 PM: você pode escolher quais criaturas são afetadas pela aura. Requer 2º círculo.\n+9 PM: muda o alcance para curto, o alvo para área (esfera de 6m de raio), a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 5° círculo.\n+2 PM (Apenas Devotos de Tenebra): adiciona resistência (Vontade parcial). Além do normal, criaturas que comecem seu turno dentro da área ficam abaladas. Passar no teste de resistência evita a condição e impede que a criatura seja abalada por esta magia até o fim da cena. Requer 2° círculo.",
+                "max": "",
+                "id": "-P7y1wdl7eWevHH4zNM_"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-E_menacenamespells",
+                "current": "N5 Soco de Arsenal +1 PM",
+                "max": "",
+                "id": "-P7y1wdl7eWevHH4zNMa"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-E_menaceaspellsdescription",
+                "current": "Ninguém sabe se Mestre Arsenal foi realmente o criador desta magia  mas ele foi o primeiro a utilizá-la. Você fecha o punho e gesticula como se estivesse golpeando o alvo, causando dano de impacto igual a 4d6 + sua Força [[4d6+@{for_mod}]]. A vítima é empurrada 3m na direção oposta à sua. Passar no teste de resistência reduz o dano à metade e evita o empurrão.\n+1 PM: muda o alcance para pessoal, o alvo para você, a duração para cena e a resistência para nenhuma. Em vez do normal, seus ataques corpo a corpo passam a acertar inimigos distantes. Seu alcance natural aumenta em 3m; uma criatura Média pode atacar adversários a até 4,5m, por exemplo.\n+2 PM: aumenta o dano em +1d6.\n+4 PM: aumenta o empurrão em +3m.\n+5 PM: muda o tipo do dano para essência.",
+                "max": "",
+                "id": "-P7y1wdmSNQIqUVDF2XC"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-E_menacenamespellsinput",
+                "current": "N5 Soco de Arsenal +1 PM",
+                "max": "",
+                "id": "-P7y1wdn_ppqTqVphDV5"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-E_menaceaspellsdescriptioninput",
+                "current": "Ninguém sabe se Mestre Arsenal foi realmente o criador desta magia  mas ele foi o primeiro a utilizá-la. Você fecha o punho e gesticula como se estivesse golpeando o alvo, causando dano de impacto igual a 4d6 + sua Força [[4d6+@{for_mod}]]. A vítima é empurrada 3m na direção oposta à sua. Passar no teste de resistência reduz o dano à metade e evita o empurrão.\n+1 PM: muda o alcance para pessoal, o alvo para você, a duração para cena e a resistência para nenhuma. Em vez do normal, seus ataques corpo a corpo passam a acertar inimigos distantes. Seu alcance natural aumenta em 3m; uma criatura Média pode atacar adversários a até 4,5m, por exemplo.\n+2 PM: aumenta o dano em +1d6.\n+4 PM: aumenta o empurrão em +3m.\n+5 PM: muda o tipo do dano para essência.",
+                "max": "",
+                "id": "-P7y1wdn_ppqTqVphDV6"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-F_menacenamespells",
+                "current": "N6 Raio Solar",
+                "max": "",
+                "id": "-P7y1wdziBiUmYnD58TX"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-F_menaceaspellsdescription",
+                "current": "Você canaliza uma poderosa rajada de energia positiva que ilumina o campo de batalha. Criaturas na área sofrem 4d8 pontos de dano de luz (ou 4d12, se forem mortos-vivos) e ficam ofuscadas por uma rodada. Se passarem na resistência, sofrem metade do dano e não ficam ofuscadas.\nTruque: muda a duração para cena e a resistência para nenhuma. Em vez do normal, cria um facho de luz que ilumina a área da magia. Uma vez por rodada, você pode mudar a direção do facho como uma ação livre.\n+2 PM: aumenta o dano ou cura em +1d8 (ou +1d12 em mortos-vivos).\n+3 PM: em vez do normal, criaturas vivas a sua escolha na área curam 4d8 pontos de vida; o restante sofre o dano normalmente.\n+3 PM: criaturas que falhem na resistência ficam cegas por 1d4 rodadas.",
+                "max": "",
+                "id": "-P7y1we-IW1x52qigACX"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-F_menacenamespellsinput",
+                "current": "N6 Raio Solar",
+                "max": "",
+                "id": "-P7y1we08bFlPRvWDv9p"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-F_menaceaspellsdescriptioninput",
+                "current": "Você canaliza uma poderosa rajada de energia positiva que ilumina o campo de batalha. Criaturas na área sofrem 4d8 pontos de dano de luz (ou 4d12, se forem mortos-vivos) e ficam ofuscadas por uma rodada. Se passarem na resistência, sofrem metade do dano e não ficam ofuscadas.\nTruque: muda a duração para cena e a resistência para nenhuma. Em vez do normal, cria um facho de luz que ilumina a área da magia. Uma vez por rodada, você pode mudar a direção do facho como uma ação livre.\n+2 PM: aumenta o dano ou cura em +1d8 (ou +1d12 em mortos-vivos).\n+3 PM: em vez do normal, criaturas vivas a sua escolha na área curam 4d8 pontos de vida; o restante sofre o dano normalmente.\n+3 PM: criaturas que falhem na resistência ficam cegas por 1d4 rodadas.",
+                "max": "",
+                "id": "-P7y1we1Df0mfHcJR4VJ"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-G_menacenamespells",
+                "current": "N7 Emular Magia",
+                "max": "",
+                "id": "-P7y1we1Df0mfHcJR4VK"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-G_menaceaspellsdescription",
+                "current": "Pela duração de Emular Magia, você pode lançar uma única magia que tenha visto ser lançada em alcance curto desde sua última rodada. A magia deve ser de um tipo (arcana ou divina) e de um círculo a que você tenha acesso.\n+1 PM: a magia emulada pode ser de qualquer tipo, arcana ou divina. ",
+                "max": "",
+                "id": "-P7y1we3bqDQ33mI5SHS"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-G_menacenamespellsinput",
+                "current": "N7 Emular Magia",
+                "max": "",
+                "id": "-P7y1we4O16KeDWs4n5A"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-G_menaceaspellsdescriptioninput",
+                "current": "Pela duração de Emular Magia, você pode lançar uma única magia que tenha visto ser lançada em alcance curto desde sua última rodada. A magia deve ser de um tipo (arcana ou divina) e de um círculo a que você tenha acesso.\n+1 PM: a magia emulada pode ser de qualquer tipo, arcana ou divina. ",
+                "max": "",
+                "id": "-P7y1we51EbUXygyrikl"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-H_menacenamespells",
+                "current": "N8 Toque Vampírico",
+                "max": "",
+                "id": "-P7y1we6_3P58nRaMnrF"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-H_menaceaspellsdescription",
+                "current": "Sua mão brilha com energia sombria, causando [[6d6]] pontos de dano de trevas. Você recupera pontos de vida iguais à metade do dano causado (se causou algum dano).\n+2 PM: muda a resistências para nenhum como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia, e recupera pontos de vida iguais à metade do dano da magia.\n+2 PM: aumenta o dano em +2d6.\n+2 PM: muda o alcance para pessoal, o alvo para você e a duração para cena. Em vez do normal, a cada rodada você pode gastar uma ação padrão para tocar 1 criatura e causar [[3d6]] pontos de dano. Você recupera pontos de vida iguais à metade do dano causado. Requer 3º círculo.",
+                "max": "",
+                "id": "-P7y1we7lCylhQcCo8ht"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-H_menacenamespellsinput",
+                "current": "N8 Toque Vampírico",
+                "max": "",
+                "id": "-P7y1we83Ug5VdG4NWx2"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-H_menaceaspellsdescriptioninput",
+                "current": "Sua mão brilha com energia sombria, causando [[6d6]] pontos de dano de trevas. Você recupera pontos de vida iguais à metade do dano causado (se causou algum dano).\n+2 PM: muda a resistências para nenhum como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia, e recupera pontos de vida iguais à metade do dano da magia.\n+2 PM: aumenta o dano em +2d6.\n+2 PM: muda o alcance para pessoal, o alvo para você e a duração para cena. Em vez do normal, a cada rodada você pode gastar uma ação padrão para tocar 1 criatura e causar [[3d6]] pontos de dano. Você recupera pontos de vida iguais à metade do dano causado. Requer 3º círculo.",
+                "max": "",
+                "id": "-P7y1we9_8XeG1a4Y7Rf"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-I_menacenamespells",
+                "current": "N9 Servo Morto-Vivo ",
+                "max": "",
+                "id": "-P7y1weAXL3_nStQVBYp"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-I_menaceaspellsdescription",
+                "current": "Esta magia transforma o cadáver de um humanoide, animal ou monstro em um esqueleto ou zumbi (conforme o estado de conservação do corpo). O morto-vivo então obedece a todos os seus comandos, mesmo suicidas. Se quiser que o morto-vivo o acompanhe, ele funciona como um parceiro iniciante, de um tipo a sua escolha entre ajudante, atirador, combatente, fortão, guardião ou montaria. Uma vez por rodada, quando sofre dano, você pode sacrificar um servo morto-vivo e evitar esse dano. O servo é destruído no processo e não pode ser reanimado Componente material: um ônix negro (T$ 100), inserido na boca ou olho do cadáver.\n+3 PM: muda o componente material para pó de ônix negro (T$ 500). Em vez de um zumbi ou esqueleto, cria um carniçal. Ele pode funcionar como um parceiro veterano, escolhido entre ajudante, atirador, combatente, fortão ou guardião. O resto segue normal. \n+3 PM: muda o componente material para pó de ônix negro (T$ 500). Em vez de um zumbi ou esqueleto, cria uma sombra. Ela pode funcionar como um parceiro veterano, escolhido entre assassino, combatente ou perseguidor. O restante da magia segue normal. \n+7 PM: muda o componente material para ferramentas de embalsamar (T$ 1.000). Em vez de um zumbi ou esqueleto, cria uma múmia. Ela pode funcionar como um parceiro mestre, escolhido entre ajudante, destruidor, guardião ou médico. O restante da magia segue normal. Requer 4º círculo.\n",
+                "max": "",
+                "id": "-P7y1weCcgAksCoEXM7N"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-I_menacenamespellsinput",
+                "current": "N9 Servo Morto-Vivo ",
+                "max": "",
+                "id": "-P7y1weEXgIWGVTI2D14"
+            },
+            {
+                "name": "repeating_menacespells_-P7y1wc0EUuXlepz3d-I_menaceaspellsdescriptioninput",
+                "current": "Esta magia transforma o cadáver de um humanoide, animal ou monstro em um esqueleto ou zumbi (conforme o estado de conservação do corpo). O morto-vivo então obedece a todos os seus comandos, mesmo suicidas. Se quiser que o morto-vivo o acompanhe, ele funciona como um parceiro iniciante, de um tipo a sua escolha entre ajudante, atirador, combatente, fortão, guardião ou montaria. Uma vez por rodada, quando sofre dano, você pode sacrificar um servo morto-vivo e evitar esse dano. O servo é destruído no processo e não pode ser reanimado Componente material: um ônix negro (T$ 100), inserido na boca ou olho do cadáver.\n+3 PM: muda o componente material para pó de ônix negro (T$ 500). Em vez de um zumbi ou esqueleto, cria um carniçal. Ele pode funcionar como um parceiro veterano, escolhido entre ajudante, atirador, combatente, fortão ou guardião. O resto segue normal. \n+3 PM: muda o componente material para pó de ônix negro (T$ 500). Em vez de um zumbi ou esqueleto, cria uma sombra. Ela pode funcionar como um parceiro veterano, escolhido entre assassino, combatente ou perseguidor. O restante da magia segue normal. \n+7 PM: muda o componente material para ferramentas de embalsamar (T$ 1.000). Em vez de um zumbi ou esqueleto, cria uma múmia. Ela pode funcionar como um parceiro mestre, escolhido entre ajudante, destruidor, guardião ou médico. O restante da magia segue normal. Requer 4º círculo.\n",
+                "max": "",
+                "id": "-P7y1weF7K0Z_24j8MA4"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_melee_list",
+                "current": "Mordida",
+                "max": "",
+                "id": "-P7y1weH9xAA9hQO0dTl"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_meleedescription",
+                "current": "+12 (1d8+0)",
+                "max": "",
+                "id": "-P7y1weIZ5v1S9eF7D8l"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_nomeataque",
+                "current": "Mordida",
+                "max": "",
+                "id": "-P7y1weJ0_a_2EWzNTTE"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_bonusataque",
+                "current": "4",
+                "max": "",
+                "id": "-P7y1weKJV1tYJXpquKV"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_danoataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-P7y1weMTUb6Rxp3ELry"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_danoextraataque",
+                "current": 0,
+                "max": "",
+                "id": "-P7y1weNKyyiIxR9q9wB"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_dadoextraataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1weOrViy5JCKj_sw"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_margemcriticoataque",
+                "current": "20",
+                "max": "",
+                "id": "-P7y1weP2kNOzV2fEp9B"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_multiplicadorcriticoataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1weQauhfXk26i_wX"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_danocriticoataque",
+                "current": "1d8 + 1d8 + 0 + 0",
+                "max": "",
+                "id": "-P7y1weRUZsBJhciYnxu"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1weTtNdzfoOXHex7"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_ataquetipodedano",
+                "current": "",
+                "max": "",
+                "id": "-P7y1weU4eLSMIN2Yp6W"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P7y1weVpU9tjo0XSHkx"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lI_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1weW1pIRAUD8FD3o"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_melee_list",
+                "current": "Garras Lunares",
+                "max": "",
+                "id": "-P7y1weY-Ps2X_-sbMyS"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_meleedescription",
+                "current": "+12 (1d6+0)",
+                "max": "",
+                "id": "-P7y1weY-Ps2X_-sbMyT"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_nomeataque",
+                "current": "Garras Lunares",
+                "max": "",
+                "id": "-P7y1weZaAMp8IBgfp6y"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_bonusataque",
+                "current": "4",
+                "max": "",
+                "id": "-P7y1we_YFXO4-XAFTiR"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_danoataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-P7y1we_YFXO4-XAFTiS"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_danoextraataque",
+                "current": 0,
+                "max": "",
+                "id": "-P7y1wea-sGrshHEVQhb"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_dadoextraataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1webct3z8i7hhL9b"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_margemcriticoataque",
+                "current": "20",
+                "max": "",
+                "id": "-P7y1webct3z8i7hhL9c"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_multiplicadorcriticoataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1wecGUrecPIzLWrD"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_danocriticoataque",
+                "current": "1d6 + 1d6 + 0 + 0",
+                "max": "",
+                "id": "-P7y1wedwQ_q2zJPy1Eh"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1wedwQ_q2zJPy1Ei"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_ataquetipodedano",
+                "current": "",
+                "max": "",
+                "id": "-P7y1weiecwjxe0wbxHH"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P7y1welz_32QKq8lzbR"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1wc5jWZXHEcii6lJ_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1wemiGYIQaMPbdbH"
+            }
+        ],
+        "abilities": []
+    }
+}

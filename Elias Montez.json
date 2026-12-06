@@ -1,0 +1,3020 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-O1m7zuuD4BadfiPSDC8",
+        "name": "Elias Montez",
+        "avatar": "https://s3.amazonaws.com/files.d20.io/images/400934272/Depo2ZxAoT9eCM7VlWyy8g/med.png?1720985651",
+        "bio": "%3Cp%3EElias%20%E9%20%F3rf%E3o%20da%20fam%EDlia%20montez.%20os%20montez%20eram%20uma%20fam%EDlia%20nobre%20de%20Deheon%2C%20com%20fama%20de%20terem%20alguns%20dos%20mais%20ex%EDmios%20ca%E7adores%20de%20monstros%20no%20reino.%20Elias%20passou%20anos%20de%20sua%26nbsp%3B%3Cspan%20style%3D%22letter-spacing%3A%200px%22%3Evida%20treinando%20com%20seu%20pai%2C%20sonhando%20com%20o%20dia%20em%20que%20ele%20seria%20o%20pr%F3ximo%20montez%20a%20empunhar%20a%20estrela%20de%20prata%2C%20a%20rel%EDquia%20da%20fam%EDlia.%3C/span%3E%3C/p%3E%3Cp%3E%3Cbr%3E%3C/p%3E%3Cp%3Eum%20dia%2C%20os%20montez%20foram%20atacados%20durante%20uma%20reuni%E3o%20de%20fam%EDlia.%20Elias%20conseguiu%20fugir%20porque%20seu%20pai%20e%20m%E3e%20seguraram%20o%20principal%20inimigo%20que%20liderou%20o%20ataque%2C%20um%20homem%20p%E1lido.%3C/p%3E%3Cp%3Eao%20longo%20do%20tempo%2C%20j%E1%20sozinho%2C%20Elias%20ouviu%20que%20sua%20fam%EDlia%20foi%20acusada%20de%20serem%20traidores%2C%20acusados%20de%20se%20aliarem%20a%20vampiros%20em%20uma%20conspira%E7%E3o%20contra%20o%20reinado.%3C/p%3E%3Cp%3E%3Cspan%20style%3D%22letter-spacing%3A%200px%22%3Eao%20mesmo%20tempo%20que%20a%20mem%F3ria%20do%20dia%20que%20perdeu%20sua%20fam%EDlia%20ainda%20o%20assombra%2C%20Elias%20deseja%20se%20vingar%20dos%20MONTROS%20que%20mataram%20aqueles%20que%20ele%20amava.%3C/span%3E%3Cbr%3E%3C/p%3E",
+        "gmnotes": "",
+        "defaulttoken": "{\"imgsrc\":\"https://s3.amazonaws.com/files.d20.io/images/400934272/Depo2ZxAoT9eCM7VlWyy8g/med.png?1720985651\",\"width\":70,\"height\":70,\"layer\":\"objects\",\"name\":\"Elias Montez\",\"represents\":\"-O1m7zuuD4BadfiPSDC8\",\"showname\":true,\"light_multiplier\":1,\"showplayers_bar1\":true,\"bar1_num_permission\":\"everyone\",\"bar1_value\":\"26\",\"bar1_max\":\"26\",\"bar1_link\":\"-O1mc_nqU9rDGBKoEce3\",\"showplayers_bar2\":true,\"bar2_num_permission\":\"everyone\",\"bar2_value\":\"13\",\"bar2_max\":\"13\",\"bar2_link\":\"-O1mcdjSfAHqk_p-JG_T\"}",
+        "tags": "[]",
+        "controlledby": "all",
+        "inplayerjournals": "all",
+        "attribs": [
+            {
+                "name": "game_system",
+                "current": "tormenta20jda",
+                "max": "",
+                "id": "-O1m7zwXmG5p_kiHEJMp"
+            },
+            {
+                "name": "ficha_monstro",
+                "current": "",
+                "max": "",
+                "id": "-O1m7zwYfztmUdlnrVFd"
+            },
+            {
+                "name": "ficha_dominio",
+                "current": "1",
+                "max": "",
+                "id": "-O1m7zwYfztmUdlnrVFe"
+            },
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-O1m7zwYfztmUdlnrVFf"
+            },
+            {
+                "name": "for_mod",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zwYfztmUdlnrVFg"
+            },
+            {
+                "name": "fakefor",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7zwYfztmUdlnrVFh"
+            },
+            {
+                "name": "menace_for",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zwYfztmUdlnrVFi"
+            },
+            {
+                "name": "des_mod",
+                "current": 5,
+                "max": "",
+                "id": "-O1m7zwYfztmUdlnrVFj"
+            },
+            {
+                "name": "fakedes",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7zwYfztmUdlnrVFk"
+            },
+            {
+                "name": "menace_des",
+                "current": 5,
+                "max": "",
+                "id": "-O1m7zwZMFugo7gMpI8y"
+            },
+            {
+                "name": "con_mod",
+                "current": 3,
+                "max": "",
+                "id": "-O1m7zwZMFugo7gMpI8z"
+            },
+            {
+                "name": "fakecon",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7zwZMFugo7gMpI9-"
+            },
+            {
+                "name": "menace_con",
+                "current": 3,
+                "max": "",
+                "id": "-O1m7zwZMFugo7gMpI90"
+            },
+            {
+                "name": "int_mod",
+                "current": 3,
+                "max": "",
+                "id": "-O1m7zwZMFugo7gMpI91"
+            },
+            {
+                "name": "fakeint",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7zwZMFugo7gMpI92"
+            },
+            {
+                "name": "menace_int",
+                "current": 3,
+                "max": "",
+                "id": "-O1m7zwZMFugo7gMpI93"
+            },
+            {
+                "name": "sab_mod",
+                "current": 5,
+                "max": "",
+                "id": "-O1m7zwZMFugo7gMpI94"
+            },
+            {
+                "name": "fakesab",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7zwZMFugo7gMpI95"
+            },
+            {
+                "name": "menace_sab",
+                "current": 5,
+                "max": "",
+                "id": "-O1m7zw_LLQV23RlSIqc"
+            },
+            {
+                "name": "car_mod",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zw_LLQV23RlSIqd"
+            },
+            {
+                "name": "fakecar",
+                "current": " ",
+                "max": "",
+                "id": "-O1m7zw_LLQV23RlSIqe"
+            },
+            {
+                "name": "menace_car",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zw_LLQV23RlSIqf"
+            },
+            {
+                "name": "condicaomodataquecc",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zw_LLQV23RlSIqg"
+            },
+            {
+                "name": "condicaomodataquedis",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zw_LLQV23RlSIqh"
+            },
+            {
+                "name": "condicaomodataque",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zw_LLQV23RlSIqi"
+            },
+            {
+                "name": "condicaoperfisico",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zw_LLQV23RlSIqj"
+            },
+            {
+                "name": "condicaopermental",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zw_LLQV23RlSIqk"
+            },
+            {
+                "name": "condicaopericia",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zw_LLQV23RlSIql"
+            },
+            {
+                "name": "condicaopercepcao",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zwaq5_ela1pHIz1"
+            },
+            {
+                "name": "condicaoiniciativa",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zwaq5_ela1pHIz2"
+            },
+            {
+                "name": "condicaodefesa",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zwaq5_ela1pHIz3"
+            },
+            {
+                "name": "condicaoreflexo",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zwaq5_ela1pHIz4"
+            },
+            {
+                "name": "condicaocego",
+                "current": 0,
+                "max": "",
+                "id": "-O1m7zwaq5_ela1pHIz5"
+            },
+            {
+                "name": "rollicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7zwaq5_ela1pHIz6"
+            },
+            {
+                "name": "attackicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7zwaq5_ela1pHIz7"
+            },
+            {
+                "name": "skillsicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7zwaq5_ela1pHIz8"
+            },
+            {
+                "name": "damageicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7zwbVYrwg4UM0RkU"
+            },
+            {
+                "name": "defenseicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7zwbVYrwg4UM0RkV"
+            },
+            {
+                "name": "armoricon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7zwbVYrwg4UM0RkW"
+            },
+            {
+                "name": "shieldicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7zwbVYrwg4UM0RkX"
+            },
+            {
+                "name": "resistsicon",
+                "current": "",
+                "max": "",
+                "id": "-O1m7zwbVYrwg4UM0RkY"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 4,
+                "max": "",
+                "id": "-O1m7zwbVYrwg4UM0RkZ"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 4,
+                "max": "",
+                "id": "-O1m7zwbVYrwg4UM0Rk_"
+            },
+            {
+                "name": "defesatotal",
+                "current": 28,
+                "max": "",
+                "id": "-O1m7zwbVYrwg4UM0Rka"
+            },
+            {
+                "name": "menace_defense",
+                "current": 28,
+                "max": "",
+                "id": "-O1m7zwbVYrwg4UM0Rkb"
+            },
+            {
+                "name": "menace_name",
+                "current": "Elias Montez",
+                "max": "",
+                "id": "-O1m7zwbVYrwg4UM0Rkc"
+            },
+            {
+                "name": "menace_hp",
+                "current": 78,
+                "max": "",
+                "id": "-O1m7zwc9aAkvNZamhDq"
+            },
+            {
+                "name": "menace_mp",
+                "current": 41,
+                "max": "",
+                "id": "-O1m7zwc9aAkvNZamhDr"
+            },
+            {
+                "name": "menace_nd",
+                "current": "9",
+                "max": "",
+                "id": "-O1m7zwc9aAkvNZamhDs"
+            },
+            {
+                "name": "menace_init",
+                "current": "+15",
+                "max": "",
+                "id": "-O1m7zwc9aAkvNZamhDt"
+            },
+            {
+                "name": "menace_percep",
+                "current": "+15",
+                "max": "",
+                "id": "-O1m7zwc9aAkvNZamhDu"
+            },
+            {
+                "name": "menace_fortitude",
+                "current": "+11",
+                "max": "",
+                "id": "-O1m7zwc9aAkvNZamhDv"
+            },
+            {
+                "name": "menace_reflex",
+                "current": "+13",
+                "max": "",
+                "id": "-O1m7zwc9aAkvNZamhDw"
+            },
+            {
+                "name": "menace_will",
+                "current": "+9",
+                "max": "",
+                "id": "-O1m7zwc9aAkvNZamhDx"
+            },
+            {
+                "name": "menace_acrobaciatotal",
+                "current": "+9",
+                "max": "",
+                "id": "-O1m7zwc9aAkvNZamhDy"
+            },
+            {
+                "name": "menace_adestramentototal",
+                "current": "+4",
+                "max": "",
+                "id": "-O1m7zwduMHNAccOd_7i"
+            },
+            {
+                "name": "menace_atletismototal",
+                "current": "+8",
+                "max": "",
+                "id": "-O1m7zwduMHNAccOd_7j"
+            },
+            {
+                "name": "menace_atuacaototal",
+                "current": "+4",
+                "max": "",
+                "id": "-O1m7zwduMHNAccOd_7k"
+            },
+            {
+                "name": "menace_cavalgartotal",
+                "current": "+9",
+                "max": "",
+                "id": "-O1m7zwduMHNAccOd_7l"
+            },
+            {
+                "name": "menace_conhecimentototal",
+                "current": "+7",
+                "max": "",
+                "id": "-O1m7zwduMHNAccOd_7m"
+            },
+            {
+                "name": "menace_curatotal",
+                "current": "+9",
+                "max": "",
+                "id": "-O1m7zwduMHNAccOd_7n"
+            },
+            {
+                "name": "menace_diplomaciatotal",
+                "current": "+4",
+                "max": "",
+                "id": "-O1m7zwduMHNAccOd_7o"
+            },
+            {
+                "name": "menace_enganacaototal",
+                "current": "+4",
+                "max": "",
+                "id": "-O1m7zwduMHNAccOd_7p"
+            },
+            {
+                "name": "menace_furtividadetotal",
+                "current": "+13",
+                "max": "",
+                "id": "-O1m7zwduMHNAccOd_7q"
+            },
+            {
+                "name": "menace_guerratotal",
+                "current": "+7",
+                "max": "",
+                "id": "-O1m7zwduMHNAccOd_7r"
+            },
+            {
+                "name": "menace_intimidacaototal",
+                "current": "+4",
+                "max": "",
+                "id": "-O1m7zweiiMBE9ixjhG3"
+            },
+            {
+                "name": "menace_intuicaototal",
+                "current": "+9",
+                "max": "",
+                "id": "-O1m7zweiiMBE9ixjhG4"
+            },
+            {
+                "name": "menace_investigacaototal",
+                "current": "+7",
+                "max": "",
+                "id": "-O1m7zweiiMBE9ixjhG5"
+            },
+            {
+                "name": "menace_jogatinatotal",
+                "current": "+4",
+                "max": "",
+                "id": "-O1m7zweiiMBE9ixjhG6"
+            },
+            {
+                "name": "menace_ladinagemtotal",
+                "current": "+9",
+                "max": "",
+                "id": "-O1m7zweiiMBE9ixjhG7"
+            },
+            {
+                "name": "menace_misticismototal",
+                "current": "+11",
+                "max": "",
+                "id": "-O1m7zweiiMBE9ixjhG8"
+            },
+            {
+                "name": "menace_nobrezatotal",
+                "current": "+7",
+                "max": "",
+                "id": "-O1m7zweiiMBE9ixjhG9"
+            },
+            {
+                "name": "menace_oficiototal",
+                "current": "+11",
+                "max": "",
+                "id": "-O1m7zweiiMBE9ixjhGA"
+            },
+            {
+                "name": "menace_oficio2total",
+                "current": "+7",
+                "max": "",
+                "id": "-O1m7zweiiMBE9ixjhGB"
+            },
+            {
+                "name": "menace_pilotagemtotal",
+                "current": "+9",
+                "max": "",
+                "id": "-O1m7zwfq7liTfOhuzTy"
+            },
+            {
+                "name": "menace_religiaototal",
+                "current": "+13",
+                "max": "",
+                "id": "-O1m7zwfq7liTfOhuzTz"
+            },
+            {
+                "name": "menace_sobrevivenciatotal",
+                "current": "+15",
+                "max": "",
+                "id": "-O1m7zwfq7liTfOhuzU-"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 5,
+                "max": "",
+                "id": "-O1m7zwfq7liTfOhuzU0"
+            },
+            {
+                "name": "carga",
+                "current": "13!",
+                "max": "",
+                "id": "-O1m7zwfq7liTfOhuzU1"
+            },
+            {
+                "name": "limite",
+                "current": 12,
+                "max": "",
+                "id": "-O1m7zwfq7liTfOhuzU2"
+            },
+            {
+                "name": "maxima",
+                "current": 24,
+                "max": "",
+                "id": "-O1m7zwfq7liTfOhuzU3"
+            },
+            {
+                "name": "menace_treasure",
+                "current": "chicote, saco de dormir, traje de viajante, espada curta, machadinha, água benta, pergaminho primor atlético, botas reforçadas, pergaminho arma espiritual, cheque de 3750 tibares, bandoleira de poções, couraça, martelo leve, poção 2d8+2, essencia de mana, mochila aventureiro, escudo da fé(cena), adaga pungente, estrela de prata",
+                "max": "",
+                "id": "-O1m7zwfq7liTfOhuzU4"
+            },
+            {
+                "name": "trace",
+                "current": "humano",
+                "max": "",
+                "id": "-O1mXKSiUeLGhWpZPmW9"
+            },
+            {
+                "name": "des",
+                "current": "5",
+                "max": "",
+                "id": "-O1mZqdbMyKBTzquXOdt"
+            },
+            {
+                "name": "sab",
+                "current": "5",
+                "max": "",
+                "id": "-O1mZrj4p96cMkjGIwlg"
+            },
+            {
+                "name": "car",
+                "current": "0",
+                "max": "",
+                "id": "-O1mZzShCwBGiLQEHsGt"
+            },
+            {
+                "name": "for",
+                "current": "0",
+                "max": "",
+                "id": "-O1mZztSYUVpuhkrBkFz"
+            },
+            {
+                "name": "con",
+                "current": "3",
+                "max": "",
+                "id": "-O1m_09yF6R-0NAeWAwy"
+            },
+            {
+                "name": "int",
+                "current": "3",
+                "max": "",
+                "id": "-O1m_0QDOCqfzO2J6Uqd"
+            },
+            {
+                "name": "torigin",
+                "current": "seguidor",
+                "max": "",
+                "id": "-O1maoVOeuB9gD4FzdqW"
+            },
+            {
+                "name": "tlevel",
+                "current": "caçador",
+                "max": "",
+                "id": "-O1mapGRmLm6mGqmgMHT"
+            },
+            {
+                "name": "repeating_abilities_-O1mb-ziNAX-gPNL5CSG_nameability",
+                "current": "acuidade com arma(humano)",
+                "max": "",
+                "id": "-O1mb23JL-n5kutisy5F"
+            },
+            {
+                "name": "misticismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mbDzVlkChKN5prINW"
+            },
+            {
+                "name": "charnotes",
+                "current": "humano: pericia misticismo e poder acuidade com arma\norigem seguidor: poderes surto heroico e proficiência(chicote)\n\nexplorador: pântano e floresta\n\no mordomo da pandora está por trás dos cogumelos. caverna dos cogumelos\n\nChicote de Prata Equilibrado( para Agarrar, além de +2 em desarmar e derrubar, fornece o +2 pra agarrar também) \nElástico (o alcance dele é 6m ao invés de 4,5) \nInjeção Alquímica Temperante (cada uso do alquímico consome metade de um alquímico)\nSagrado",
+                "max": "",
+                "id": "-O1mbMzZQA_mcId4FAAV"
+            },
+            {
+                "name": "repeating_equipment_-O1mbPdpVsnwGPJkR4NX_equipname",
+                "current": "chicote",
+                "max": "",
+                "id": "-O1mbQVByBqt5AVv4ZvM"
+            },
+            {
+                "name": "repeating_abilities_-O1mbyDwC4ZtjS2J6xxw_nameability",
+                "current": "surto heroico(seguidor)",
+                "max": "",
+                "id": "-O1mc0LZKPuULO5HQ7C9"
+            },
+            {
+                "name": "repeating_abilities_-O1mc0aRbCMYocSvZA6a_nameability",
+                "current": "proficiência(chicote - seguidor)",
+                "max": "",
+                "id": "-O1mc522Q9HjCua_xncc"
+            },
+            {
+                "name": "repeating_abilities_-O1mb-ziNAX-gPNL5CSG_abilitydescription",
+                "current": "Quando usa uma arma corpo a corpo leve ou uma arma de arremesso, você pode usar sua Destreza em vez de Força nos testes de ataque e rolagens de dano.\nPré-requisito: Des 1.",
+                "max": "",
+                "id": "-O1mcBB3YWwNCGZIWlnb"
+            },
+            {
+                "name": "repeating_abilities_-O1mbyDwC4ZtjS2J6xxw_abilitydescription",
+                "current": "Uma vez por rodada, você pode gastar 5 PM para\nrealizar uma ação padrão ou de movimento adicional.",
+                "max": "",
+                "id": "-O1mcHvZP67h0IPT4jwh"
+            },
+            {
+                "name": "repeating_abilities_-O1mc0aRbCMYocSvZA6a_abilitydescription",
+                "current": "Escolha uma proficiência: armas marciais, armas de fogo, armaduras pesadas ou escudos (se for proficiente em armas marciais, você também\npode escolher armas exóticas). Você recebe essa\nproficiência. Você pode escolher este poder outras\nvezes para proficiências diferentes.",
+                "max": "",
+                "id": "-O1mcPAA4a5StFR9Npq2"
+            },
+            {
+                "name": "vidatotal",
+                "current": "78",
+                "max": "",
+                "id": "-O1mc_m2zvtkNcNIW3VS"
+            },
+            {
+                "name": "vida",
+                "current": "78",
+                "max": 78,
+                "id": "-O1mc_nqU9rDGBKoEce3"
+            },
+            {
+                "name": "manatotal",
+                "current": "41",
+                "max": "",
+                "id": "-O1mcdhnt-IbDLZhPfGZ"
+            },
+            {
+                "name": "mana",
+                "current": "41",
+                "max": 41,
+                "id": "-O1mcdjSfAHqk_p-JG_T"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mcg9L2KiN4X8qwTY-"
+            },
+            {
+                "name": "lutaatributo2",
+                "current": "@{des_mod} + @{condicaoperfisico} + @{condicaocego}",
+                "max": "",
+                "id": "-O1mcgYmwolszm3IMRNF"
+            },
+            {
+                "name": "sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mchRh8oLhACz2wwFK"
+            },
+            {
+                "name": "proficiencias",
+                "current": "Armas marciais, escudos, chicote(4,5m alcance)+2 em desarmar e derrubar\nEstrela de prata(6m alcance) +2 para manobras",
+                "max": "",
+                "id": "-O1mcozMlcq4mljna4MW"
+            },
+            {
+                "name": "atletismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mdKM3nXsn_PIrhjkU"
+            },
+            {
+                "name": "furtividade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mdVZScF0DP-HjQKCZ"
+            },
+            {
+                "name": "iniciativa_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mdVt_TMZ0owCp1VPd"
+            },
+            {
+                "name": "percepcao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mdYL5z-KjvYqXQSHZ"
+            },
+            {
+                "name": "pontaria_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mdZ0g1ksNnzBYLt20"
+            },
+            {
+                "name": "reflexos_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1md_WCaByGV-IGV2WV"
+            },
+            {
+                "name": "religiao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mdfRLS2IEAhmC_Ry2"
+            },
+            {
+                "name": "fortitude_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O1mdlbxMzziwL5LdU9n"
+            },
+            {
+                "name": "repeating_abilities_-O1me3tyBZnrkzTVLWNA_nameability",
+                "current": "marca da presa +1d12",
+                "max": "",
+                "id": "-O1me6yRn84HQG1Ctuc4"
+            },
+            {
+                "name": "repeating_abilities_-O1me3tyBZnrkzTVLWNA_abilitydescription",
+                "current": "Você soma sua Sabedoria no total de Pontos de Mana. Uma vez por turno, você pode gastar 1 PM para analisar uma criatura em  alcance curto. Até o fim da cena, você recebe +1d4 nas rolagens de dano contra essa criatura. A cada quatro níveis, você pode gastar +1 PM para aumentar o bônus de dano (veja a tabela da classe). (habilidade mágica)",
+                "max": "",
+                "id": "-O1meIuf2YlJjVSphcEW"
+            },
+            {
+                "name": "repeating_abilities_-O1meUm2qLbZOKm2bZz-_nameability",
+                "current": "rastreador",
+                "max": "",
+                "id": "-O1meWCP-oR_I5cMZcss"
+            },
+            {
+                "name": "repeating_abilities_-O1meUm2qLbZOKm2bZz-_abilitydescription",
+                "current": "Você recebe +2 em Sobrevivência. Além disso, pode se mover com seu deslocamento normal enquanto rastreia sem sofrer penalidades no teste de Sobrevivência.",
+                "max": "",
+                "id": "-O1mea5nAWxqFFW75fD7"
+            },
+            {
+                "name": "sobrevivenciaoutros",
+                "current": "2",
+                "max": "",
+                "id": "-O1meb4Iymq8y2ckrfXd"
+            },
+            {
+                "name": "cdatributo",
+                "current": "@{sab_mod} + @{condicaopermental}",
+                "max": "",
+                "id": "-O1mffQPR_LhI6JpQo7z"
+            },
+            {
+                "name": "repeating_equipment_-O1mfoOaLIq4aBwL6QFs_equipname",
+                "current": "saco de dormir",
+                "max": "",
+                "id": "-O1mfpxAY_5eBPnuIQ6s"
+            },
+            {
+                "name": "repeating_equipment_-O1mfscI9o4o0hC43sxh_equipname",
+                "current": "traje de viajante",
+                "max": "",
+                "id": "-O1mftrQSpoiHGj5FvjB"
+            },
+            {
+                "name": "repeating_equipment_-O1mfvNnGM9Ng5uxd21-_equipname",
+                "current": "espada curta",
+                "max": "",
+                "id": "-O1mfwfneIaM-O3SKoLz"
+            },
+            {
+                "name": "repeating_equipment_-O1mgAuAjr1jfYyASxrd_equipname",
+                "current": "machadinha",
+                "max": "",
+                "id": "-O1mgC42Rx_C209wa0Aj"
+            },
+            {
+                "name": "armadura1",
+                "current": "couraça",
+                "max": "",
+                "id": "-O1mgM-Wjdgc4mZhp7YC"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "5",
+                "max": "",
+                "id": "-O1mgMKl-_STUvBVX4rG"
+            },
+            {
+                "name": "armadurapenalidade1",
+                "current": "4",
+                "max": "",
+                "id": "-O1mgMwAdMcaU-VGqAoQ"
+            },
+            {
+                "name": "repeating_attacks_-O1mgYtfM5Jgr7ycZ2jm_nomeataque",
+                "current": "chicote(+2 derrubar/desarmar)",
+                "max": "",
+                "id": "-O1mg_-R2r8J7esN3Kxp"
+            },
+            {
+                "name": "repeating_attacks_-O1mgYtfM5Jgr7ycZ2jm_danoataque",
+                "current": "1d3",
+                "max": "",
+                "id": "-O1mge2f0I3OyNA5iYMr"
+            },
+            {
+                "name": "repeating_attacks_-O1mgYtfM5Jgr7ycZ2jm_danocriticoataque",
+                "current": "1d3 + 1d3 + 0 + 0",
+                "max": "",
+                "id": "-O1mge4RsPvsNaVVU1cW"
+            },
+            {
+                "name": "repeating_attacks_-O1mgYtfM5Jgr7ycZ2jm_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-O1mggTIk4qfwPLSCQzJ"
+            },
+            {
+                "name": "repeating_attacks_-O1mgYtfM5Jgr7ycZ2jm_ataquetipodedano",
+                "current": "corte",
+                "max": "",
+                "id": "-O1mgiQoCkMuTREgsu11"
+            },
+            {
+                "name": "repeating_attacks_-O1mhSZa7M7YTzOe7ZaY_nomeataque",
+                "current": "espada curta",
+                "max": "",
+                "id": "-O1mhTrpOxltkgh4CBC_"
+            },
+            {
+                "name": "repeating_attacks_-O1mhSZa7M7YTzOe7ZaY_danoataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-O1mhUhYoEc9DzvyfXP3"
+            },
+            {
+                "name": "repeating_attacks_-O1mhSZa7M7YTzOe7ZaY_danocriticoataque",
+                "current": "1d6 + 1d6 + 0 + 0",
+                "max": "",
+                "id": "-O1mhUjI2ZXlZ98UnLfr"
+            },
+            {
+                "name": "repeating_attacks_-O1mhSZa7M7YTzOe7ZaY_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-O1mhVHmF8_6R5dIfiq6"
+            },
+            {
+                "name": "repeating_attacks_-O1mhSZa7M7YTzOe7ZaY_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-O1mhWkPL4rFmGdaY7Ig"
+            },
+            {
+                "name": "repeating_attacks_-O1mhSZa7M7YTzOe7ZaY_ataquetipodedano",
+                "current": "perfuração",
+                "max": "",
+                "id": "-O1mhXtPNVP0zXEMAhro"
+            },
+            {
+                "name": "repeating_attacks_-O1mhakmGv1MAFjzTAuX_nomeataque",
+                "current": "machadinha",
+                "max": "",
+                "id": "-O1mhblZQs8-7R-5AXgw"
+            },
+            {
+                "name": "repeating_attacks_-O1mhakmGv1MAFjzTAuX_danoataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-O1mhl0JxF-cY3yjUPK3"
+            },
+            {
+                "name": "repeating_attacks_-O1mhakmGv1MAFjzTAuX_danocriticoataque",
+                "current": "1d6 + 1d6 + 1d6 + 0 + 0",
+                "max": "",
+                "id": "-O1mhlHXqXwXfe86vvm5"
+            },
+            {
+                "name": "repeating_attacks_-O1mhakmGv1MAFjzTAuX_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-O1mhmWIUFiWVNOtT8eB"
+            },
+            {
+                "name": "repeating_attacks_-O1mhakmGv1MAFjzTAuX_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-O1mhn5fG9E_OBUk6ukD"
+            },
+            {
+                "name": "repeating_attacks_-O1mhakmGv1MAFjzTAuX_ataquetipodedano",
+                "current": "corte",
+                "max": "",
+                "id": "-O1mhnxOw3Rxhg1wWV6h"
+            },
+            {
+                "name": "repeating_attacks_-O1mhakmGv1MAFjzTAuX_ataquealcance",
+                "current": "curto",
+                "max": "",
+                "id": "-O1mhoYn6SShmnLJ7dpf"
+            },
+            {
+                "name": "deslocamento",
+                "current": "9m",
+                "max": "",
+                "id": "-O1mhzcYPusNDwTFuEb9"
+            },
+            {
+                "name": "cstype",
+                "current": "0",
+                "max": "",
+                "id": "-O1mjerXPF_3UG7625zT"
+            },
+            {
+                "name": "ts",
+                "current": "168",
+                "max": "",
+                "id": "-O1mwaVddW7beIEw2fln"
+            },
+            {
+                "name": "repeating_equipment_-O1n07gt7vfXg0LLZzU7_equipname",
+                "current": "água benta",
+                "max": "",
+                "id": "-O1n09_-BQ13qc0J3_iJ"
+            },
+            {
+                "name": "repeating_attacks_-O1mhSZa7M7YTzOe7ZaY_ataquealcance",
+                "current": "curto",
+                "max": "",
+                "id": "-O1t4phpMUdsVV7R00mC"
+            },
+            {
+                "name": "iniciativaoutros",
+                "current": "2",
+                "max": "",
+                "id": "-O2ubNDaMRPzVA6ZAlR-"
+            },
+            {
+                "name": "charnivel",
+                "current": "9",
+                "max": "",
+                "id": "-O2unolgHgcsNSlWMN9R"
+            },
+            {
+                "name": "repeating_abilities_-O2uoPfMLnykKaZCipRo_nameability",
+                "current": "ambidestria(nvl 2)",
+                "max": "",
+                "id": "-O2uoRmJ5OP1vLQcPl6o"
+            },
+            {
+                "name": "repeating_abilities_-O2uoPfMLnykKaZCipRo_abilitydescription",
+                "current": "Se estiver empunhando duas armas (e pelo menos uma delas for leve) e fizer a ação\nagredir, você pode fazer dois ataques, um com cada arma. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno. Pré-requisito: Des 2.",
+                "max": "",
+                "id": "-O2uoXSwF5V1_qWgvKiN"
+            },
+            {
+                "name": "repeating_equipment_-O2v3YN8iWmRhl572ebZ_equipname",
+                "current": "pergaminho primor atlético",
+                "max": "",
+                "id": "-O2v3aOdxfLOx0OwfCWx"
+            },
+            {
+                "name": "repeating_equipment_-O3yYBQxBBNFVVJdqMeP_equipname",
+                "current": "botas reforçadas",
+                "max": "",
+                "id": "-O3yYDA4huJ01oOiNgcu"
+            },
+            {
+                "name": "repeating_equipment_-O3yYBQxBBNFVVJdqMeP_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-O3yYDBVHJUwxPWalXua"
+            },
+            {
+                "name": "repeating_equipment_-O1n07gt7vfXg0LLZzU7_equipquantity",
+                "current": "3",
+                "max": "",
+                "id": "-O3yZb_r8dpjfoPEaO3P"
+            },
+            {
+                "name": "vidatemp",
+                "current": "0",
+                "max": "",
+                "id": "-O6HjEIqRklfF0YvH1xQ"
+            },
+            {
+                "name": "manatemp",
+                "current": "0",
+                "max": "",
+                "id": "-O6HjEeZoF78RHqRbGjP"
+            },
+            {
+                "name": "repeating_abilities_-O6IOJvxERzqtO9v9lwI_nameability",
+                "current": "explorador(nvl 3)",
+                "max": "",
+                "id": "-O6IOMQaPG16OlxOT2Zf"
+            },
+            {
+                "name": "repeating_abilities_-O6IOJvxERzqtO9v9lwI_abilitydescription",
+                "current": "No 3º nível, escolha um tipo de terreno entre aquático, ártico, colina, deserto, floresta, montanha, pântano, planície, subterrâneo, urbano ou outro. Quando estiver no tipo de terreno escolhido, você soma sua Sabedoria (mínimo +1) nos testes de Ataque, Acrobacia, Atletismo, Furtividade, Percepção e Sobrevivência.",
+                "max": "",
+                "id": "-O6IOVpCbcRDktjmNg4Q"
+            },
+            {
+                "name": "repeating_abilities_-O6IRSIR1LemcKY1ujqm_nameability",
+                "current": "explorador adaptável(nvl 3)",
+                "max": "",
+                "id": "-O6IRTpJTPO_xWm-Du7b"
+            },
+            {
+                "name": "repeating_abilities_-O6IRSIR1LemcKY1ujqm_abilitydescription",
+                "current": "Você recebe +2 em testes relativos a mudança de terreno da habilidade Explorador. Além disso, o tempo necessário para trocar de Terreno diminui para um dia.",
+                "max": "",
+                "id": "-O6IRdnaLdx7qWLym-4b"
+            },
+            {
+                "name": "repeating_equipment_-OA9OYIxkacvlC8d-wOc_equipname",
+                "current": "pergaminho arma espiritual",
+                "max": "",
+                "id": "-OA9O_zB_pzlM4TIpHCl"
+            },
+            {
+                "name": "repeating_equipment_-OA9OYIxkacvlC8d-wOc_equipslot",
+                "current": "0.5",
+                "max": "",
+                "id": "-OAAzMmKr88U3G_RZVU2"
+            },
+            {
+                "name": "repeating_equipment_-O1mfoOaLIq4aBwL6QFs_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-OAAzO2Qy1_UQD20FeH7"
+            },
+            {
+                "name": "repeating_equipment_-O1mbPdpVsnwGPJkR4NX_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-OAAzPf3ANMeF_7Ag3f1"
+            },
+            {
+                "name": "repeating_equipment_-O1mfvNnGM9Ng5uxd21-_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-OAAzQaEtHkYH_9M0Syf"
+            },
+            {
+                "name": "repeating_equipment_-O1mgAuAjr1jfYyASxrd_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-OAAzRsyKCnwfXbEeaDt"
+            },
+            {
+                "name": "repeating_equipment_-O1n07gt7vfXg0LLZzU7_equipslot",
+                "current": "0.5",
+                "max": "",
+                "id": "-OAAzUrR4f6QaXt3fVZJ"
+            },
+            {
+                "name": "repeating_equipment_-O2v3YN8iWmRhl572ebZ_equipslot",
+                "current": "0.5",
+                "max": "",
+                "id": "-OAAzWQ4U75WA2zAKm3X"
+            },
+            {
+                "name": "repeating_equipment_-O3yYBQxBBNFVVJdqMeP_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-OAAza00PmwwgDNQ7FHV"
+            },
+            {
+                "name": "repeating_abilities_-OBvoO3mhBnHsF30-zCD_nameability",
+                "current": "Inimigo de (Trabaxi) Minotauro-bonus",
+                "max": "",
+                "id": "-OBvoRb3r_VEBGKYv4X2"
+            },
+            {
+                "name": "repeating_abilities_-OBvoO3mhBnHsF30-zCD_abilitydescription",
+                "current": "Quando você usa a habilidade Marca da Presa contra uma criatura do tipo ou da raça escolhida, dobra os dados de bônus no dano. O nome desta habilidade varia de acordo com o tipo de criatura escolhida (Inimigo de Monstros, Inimigo de Mortos-Vivos etc.). Você pode escolher este poder outras vezes para inimigos diferentes.",
+                "max": "",
+                "id": "-OBvpwBHk9Fg7k_0s5cL"
+            },
+            {
+                "name": "repeating_attacks_-O1mgYtfM5Jgr7ycZ2jm_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-OEeQAcn4VQkfsYJYqyY"
+            },
+            {
+                "name": "repeating_attacks_-O1mhSZa7M7YTzOe7ZaY_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-OEeQApwMAeKjbnY3qrr"
+            },
+            {
+                "name": "repeating_attacks_-O1mhakmGv1MAFjzTAuX_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-OEeQB1fuxumpbPOGrSd"
+            },
+            {
+                "name": "acrobaciaoutros",
+                "current": "0",
+                "max": "",
+                "id": "-OEeQCbPCpBUrNp-phtn"
+            },
+            {
+                "name": "atletismooutros",
+                "current": "0",
+                "max": "",
+                "id": "-OEeQDBvt4xd4yspc58p"
+            },
+            {
+                "name": "furtividadeoutros",
+                "current": "0",
+                "max": "",
+                "id": "-OEeQF3PqgHHJklOwpCD"
+            },
+            {
+                "name": "percepcaooutros",
+                "current": "2",
+                "max": "",
+                "id": "-OEeQGRB2EzPIBez5WyS"
+            },
+            {
+                "name": "repeating_abilities_-OEeZ1z5hdREh385G4EX_nameability",
+                "current": "sentidos do predador(nvl 4)",
+                "max": "",
+                "id": "-OEe_5ermYxwiZNX37hg"
+            },
+            {
+                "name": "repeating_abilities_-OEeZ1z5hdREh385G4EX_abilitydescription",
+                "current": " A duração de sua Marca da presa aumenta para uma semana. Além disso, quando usa a habilidade, seu deslocamento em direção à criatura marcada é dobrado.",
+                "max": "",
+                "id": "-OEe_A5DB7LWtXpBBg25"
+            },
+            {
+                "name": "guerraatributo2",
+                "current": "@{int_mod} + @{condicaopermental}",
+                "max": "",
+                "id": "-OEecvmoZtIZ4DQU05X3"
+            },
+            {
+                "name": "repeating_attacks_-O1mgYtfM5Jgr7ycZ2jm_dadoextraataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-OJo0yATvcpsC8sYkUJH"
+            },
+            {
+                "name": "repeating_attacks_-O1mhakmGv1MAFjzTAuX_dadoextraataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-OJo80CMQ61F027O_RI8"
+            },
+            {
+                "name": "pontariaatributo2",
+                "current": "@{des_mod} + @{condicaoperfisico} + @{condicaocego}",
+                "max": "",
+                "id": "-OOJfI1V1OuaM_a6fEGw"
+            },
+            {
+                "name": "repeating_equipment_-OQZxOmJWSbDsFu3tRth_equipname",
+                "current": "cheque de 3750 tibares",
+                "max": "",
+                "id": "-OQZxRNf-krbMBA226Q2"
+            },
+            {
+                "name": "repeating_equipment_-OTwznLvwqx7MbS9sozh_equipname",
+                "current": "bandoleira de poções",
+                "max": "",
+                "id": "-OTwzp9Qkh8vtmXnYPlC"
+            },
+            {
+                "name": "repeating_equipment_-OTwznLvwqx7MbS9sozh_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OTwzpbQeSkTSCUyPKBG"
+            },
+            {
+                "name": "repeating_abilities_-OTxJmZnzlZy9PMUmCU5_nameability",
+                "current": "caminho do explorador(nvl 5)",
+                "max": "",
+                "id": "-OTxJpFHZD-qBGxFC9Ef"
+            },
+            {
+                "name": "repeating_abilities_-OTxJmZnzlZy9PMUmCU5_abilitydescription",
+                "current": "No 5º nível, você pode atravessar terrenos difíceis sem sofrer redução em seu deslocamento, e o mesmo não o impede de realizar investidas. Adicionalmente, a CD para rastrear você aumenta em +10. Esta habilidade só funciona no terreno no qual você tenha a habilidade Explorador.",
+                "max": "",
+                "id": "-OTxJuwQVakc9-03VY4T"
+            },
+            {
+                "name": "repeating_abilities_-OTxJvDe6YOpDncFh2Ar_nameability",
+                "current": "saque rápido(nvl 5)",
+                "max": "",
+                "id": "-OTxJzQeV7EkQcojZREw"
+            },
+            {
+                "name": "repeating_abilities_-OTxJvDe6YOpDncFh2Ar_abilitydescription",
+                "current": "Você recebe +2 em Iniciativa e pode sacar ou guardar itens como uma ação livre (em vez de ação de movimento). Além disso, a ação que você gasta\npara recarregar armas de disparo diminui em uma\ncategoria (ação completa para padrão, padrão para\nmovimento, movimento para livre). Pré-requisito: treinado em Iniciativa.",
+                "max": "",
+                "id": "-OTxKCQHdk9QA5rI7fSq"
+            },
+            {
+                "name": "repeating_attacks_-O1mhSZa7M7YTzOe7ZaY_dadoextraataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-OV4JRtTtHdMcwjSt6OX"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "8",
+                "max": "",
+                "id": "-OV4KjKLAAhhUTw-TOTt"
+            },
+            {
+                "name": "repeating_equipment_-OWC4SwgOkIhCzcb8pmH_equipname",
+                "current": "couraça",
+                "max": "",
+                "id": "-OWC4U4PElg7g6jlA3Hz"
+            },
+            {
+                "name": "repeating_equipment_-OWC4SwgOkIhCzcb8pmH_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OWC4URYkBsq4yKl2AW3"
+            },
+            {
+                "name": "abalado",
+                "current": 0,
+                "max": "",
+                "id": "-OWCbjoonlhGvf9Vx9fy"
+            },
+            {
+                "name": "repeating_equipment_-OXKeHMyn1AryhsYXp5Z_equipname",
+                "current": "martelo leve",
+                "max": "",
+                "id": "-OXKeIU5kJHEVUfGZgu_"
+            },
+            {
+                "name": "repeating_equipment_-OXKeRuLRXuggcRIfH6R_equipquantity",
+                "current": "0",
+                "max": "",
+                "id": "-OXKeSPadlFQpmcQcgrl"
+            },
+            {
+                "name": "repeating_equipment_-OXKeRuLRXuggcRIfH6R_equipname",
+                "current": "poção 2d8+2",
+                "max": "",
+                "id": "-OXKebPiaTFG9B2Axpsx"
+            },
+            {
+                "name": "repeating_equipment_-OXKez-ydkpjWU6BFKzd_equipquantity",
+                "current": "0",
+                "max": "",
+                "id": "-OXKezdxF5GuqC2CFMWR"
+            },
+            {
+                "name": "repeating_equipment_-OXKez-ydkpjWU6BFKzd_equipname",
+                "current": "essencia de mana",
+                "max": "",
+                "id": "-OXKf-zETPKJI_DhNj51"
+            },
+            {
+                "name": "repeating_attacks_-OXKfXxyQxGlJfIuJLB1_nomeataque",
+                "current": "martelo leve",
+                "max": "",
+                "id": "-OXKfZ0xV9_wbCaF7mQp"
+            },
+            {
+                "name": "repeating_attacks_-OXKfXxyQxGlJfIuJLB1_danoataque",
+                "current": "1d4",
+                "max": "",
+                "id": "-OXKfaN_Hbr0Hjd6kE__"
+            },
+            {
+                "name": "repeating_attacks_-OXKfXxyQxGlJfIuJLB1_danocriticoataque",
+                "current": "1d4 + 1d4 + 1d4 + 1d4 + 0 + 0",
+                "max": "",
+                "id": "-OXKfaPLY6JalwVpVBRa"
+            },
+            {
+                "name": "repeating_attacks_-OXKfXxyQxGlJfIuJLB1_danoextraataque",
+                "current": "0",
+                "max": "",
+                "id": "-OXKfaUx40i4r0DzytWL"
+            },
+            {
+                "name": "repeating_attacks_-OXKfXxyQxGlJfIuJLB1_dadoextraataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-OXKfajhA0rT2qjggevG"
+            },
+            {
+                "name": "repeating_attacks_-OXKfXxyQxGlJfIuJLB1_margemcriticoataque",
+                "current": "20",
+                "max": "",
+                "id": "-OXKfasT1RJnuc_kYc1k"
+            },
+            {
+                "name": "repeating_attacks_-OXKfXxyQxGlJfIuJLB1_multiplicadorcriticoataque",
+                "current": "4",
+                "max": "",
+                "id": "-OXKfbYSc9LyxOj7AUVH"
+            },
+            {
+                "name": "repeating_attacks_-OXKfXxyQxGlJfIuJLB1_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-OXKfcQ5yUHijwrolSwI"
+            },
+            {
+                "name": "repeating_attacks_-OXKfXxyQxGlJfIuJLB1_ataquetipodedano",
+                "current": "impacto",
+                "max": "",
+                "id": "-OXKfdVCWKiRT-GeNaRf"
+            },
+            {
+                "name": "repeating_attacks_-OXKfXxyQxGlJfIuJLB1_ataquealcance",
+                "current": "curto",
+                "max": "",
+                "id": "-OXKfeuKtlgQ1_BNtToD"
+            },
+            {
+                "name": "repeating_equipment_-OXKhdTg7LxaHHuofQe9_equipname",
+                "current": "mochila aventureiro",
+                "max": "",
+                "id": "-OXKheoplkSSNJe7sIAC"
+            },
+            {
+                "name": "extraslot",
+                "current": "2",
+                "max": "",
+                "id": "-OXKhnt4kdiZAhoNRQ2B"
+            },
+            {
+                "name": "repeating_equipment_-OTwznLvwqx7MbS9sozh_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-OXKhvQKfzAs101XRnNE"
+            },
+            {
+                "name": "repeating_equipment_-OWC4SwgOkIhCzcb8pmH_equipslot",
+                "current": "2",
+                "max": "",
+                "id": "-OXKhzURcLPr6xbApDz8"
+            },
+            {
+                "name": "repeating_equipment_-OXKeHMyn1AryhsYXp5Z_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-OXKi0YKszyTtu-KqvI2"
+            },
+            {
+                "name": "repeating_equipment_-OXKeRuLRXuggcRIfH6R_equipslot",
+                "current": "0.5",
+                "max": "",
+                "id": "-OXKmKWYUa9TB3kfQIGW"
+            },
+            {
+                "name": "repeating_equipment_-OXKez-ydkpjWU6BFKzd_equipslot",
+                "current": "0.5",
+                "max": "",
+                "id": "-OXKmMFnVdFxL-xZmNQg"
+            },
+            {
+                "name": "repeating_equipment_-OXKhdTg7LxaHHuofQe9_sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OYSKRtW_2LkdbcG1Go0"
+            },
+            {
+                "name": "repeating_equipment_-OYSLSXXKZMq52xu0buV_equipname",
+                "current": "escudo da fé(cena)",
+                "max": "",
+                "id": "-OYSLV3X1Uu2XvXVpacE"
+            },
+            {
+                "name": "repeating_equipment_-OWC4SwgOkIhCzcb8pmH_equipquantity",
+                "current": "1",
+                "max": "",
+                "id": "-OYSPi9hv51xnTXEMDvI"
+            },
+            {
+                "name": "repeating_equipment_-OA9OYIxkacvlC8d-wOc_equipquantity",
+                "current": "1",
+                "max": "",
+                "id": "-OYSQnkc54nDiStyb1TQ"
+            },
+            {
+                "name": "repeating_equipment_-O2v3YN8iWmRhl572ebZ_equipquantity",
+                "current": "0",
+                "max": "",
+                "id": "-OYSQs-cmuVZRdyYeTWY"
+            },
+            {
+                "name": "atletismoatributo2",
+                "current": "@{for_mod} + @{condicaoperfisico} + @{condicaocego}",
+                "max": "",
+                "id": "-OZa1mJZOyMsfk7kSmbI"
+            },
+            {
+                "name": "repeating_abilities_-OZa28cppM8XZ5dt7LdY_nameability",
+                "current": "sentidos aguçados(nvl 6)",
+                "max": "",
+                "id": "-OZa2BfnKeLCTZZZoSn4"
+            },
+            {
+                "name": "repeating_abilities_-OZa28cppM8XZ5dt7LdY_abilitydescription",
+                "current": "Você recebe +2 em Percepção, não fica desprevenido contra inimigos que não possa perceber e,\nsempre que erra um ataque devido a camuflagem, pode rolar mais uma vez o dado da chance de falha.\nPré-requisitos: Sab 1, treinado em Percepção.",
+                "max": "",
+                "id": "-OZa2RNAnU2Iv7hQ1lR4"
+            },
+            {
+                "name": "repeating_equipment_-OZhcO3hZXp2GeXZ5up4_equipname",
+                "current": "adaga pungente",
+                "max": "",
+                "id": "-O_hcPLp-0GODqCfYNwN"
+            },
+            {
+                "name": "repeating_equipment_-OZhcO3hZXp2GeXZ5up4_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-O_hcQ1g0dAfnDNRXKDl"
+            },
+            {
+                "name": "repeating_attacks_-OZhcQuJFsuJZVPWmcFP_nomeataque",
+                "current": "adaga pungente",
+                "max": "",
+                "id": "-O_hcSFR15k-pi8NiuGK"
+            },
+            {
+                "name": "repeating_attacks_-OZhcQuJFsuJZVPWmcFP_bonusataque",
+                "current": "2",
+                "max": "",
+                "id": "-O_hcSyhHBaQhL2FNp8J"
+            },
+            {
+                "name": "repeating_attacks_-OZhcQuJFsuJZVPWmcFP_danoataque",
+                "current": "1d4",
+                "max": "",
+                "id": "-O_hcUAoExTcNOl-t4C4"
+            },
+            {
+                "name": "repeating_attacks_-OZhcQuJFsuJZVPWmcFP_danocriticoataque",
+                "current": "1d4 + 1d4 + 0 + 0",
+                "max": "",
+                "id": "-O_hcUCUgYW6hRD7AAcd"
+            },
+            {
+                "name": "repeating_attacks_-OZhcQuJFsuJZVPWmcFP_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-O_hcUrgvUVJ4BGDwxWL"
+            },
+            {
+                "name": "repeating_attacks_-OZhcQuJFsuJZVPWmcFP_dadoextraataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-O_hccDJ9mCL3TluQ2R_"
+            },
+            {
+                "name": "repeating_attacks_-OZhcQuJFsuJZVPWmcFP_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-OeYIla6ktMIha0ADBq7"
+            },
+            {
+                "name": "repeating_attacks_-OZhcQuJFsuJZVPWmcFP_ataquetipodedano",
+                "current": "perfurante",
+                "max": "",
+                "id": "-OeYImsp2Z6k1nH1GIYN"
+            },
+            {
+                "name": "repeating_attacks_-OZhcQuJFsuJZVPWmcFP_ataquealcance",
+                "current": "curto",
+                "max": "",
+                "id": "-OeYInry_9JRuN_1KZAQ"
+            },
+            {
+                "name": "repeating_equipment_-OYSLSXXKZMq52xu0buV_equipquantity",
+                "current": "0",
+                "max": "",
+                "id": "-OemKXZhAotcM4o2aebB"
+            },
+            {
+                "name": "armadura2",
+                "current": "Escudo da fé",
+                "max": "",
+                "id": "-OemKZXCVzdYLfkY-i0W"
+            },
+            {
+                "name": "armaduradefesa2",
+                "current": "0",
+                "max": "",
+                "id": "-OemK_CxS918HQ1oLZeM"
+            },
+            {
+                "name": "repeating_equipment_-OYSLSXXKZMq52xu0buV_equipslot",
+                "current": "0.5",
+                "max": "",
+                "id": "-OemKbHxukI-fmdPTekE"
+            },
+            {
+                "name": "periciatemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemO1BZJ2HeVrETtcPt"
+            },
+            {
+                "name": "rolltemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xcdfvn7S0cfX3M"
+            },
+            {
+                "name": "ataquetemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xdr8fCS22MExZP"
+            },
+            {
+                "name": "resistemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XeN6KiQrsgOeOx"
+            },
+            {
+                "name": "danotemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XeN6KiQrsgOeOy"
+            },
+            {
+                "name": "defesafaketemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xf5w6LShc75wZh"
+            },
+            {
+                "name": "defesaoutrostemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XgHC0dhD3MAMuS"
+            },
+            {
+                "name": "defesaarmaduratemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XgHC0dhD3MAMuT"
+            },
+            {
+                "name": "defesaescudotemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xhg-3bMivOzuzO"
+            },
+            {
+                "name": "fortemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xi1wDSztPK7hqx"
+            },
+            {
+                "name": "destemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xi1wDSztPK7hqy"
+            },
+            {
+                "name": "contemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xjxvt79kTwmH38"
+            },
+            {
+                "name": "inttemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xjxvt79kTwmH39"
+            },
+            {
+                "name": "sabtemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XkYe0MCD7h3Duo"
+            },
+            {
+                "name": "cartemp",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XkYe0MCD7h3Dup"
+            },
+            {
+                "name": "agarrado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XlpAqL2bQUuW8Q"
+            },
+            {
+                "name": "alquebrado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XmfDPEHSf8Buo7"
+            },
+            {
+                "name": "apavorado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XmfDPEHSf8Buo8"
+            },
+            {
+                "name": "atordoado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XnJmIik4HZVhDz"
+            },
+            {
+                "name": "caido",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XoM7Q-6qEA1oxV"
+            },
+            {
+                "name": "cego",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xp-zU1SczuvV4d"
+            },
+            {
+                "name": "confuso",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xp-zU1SczuvV4e"
+            },
+            {
+                "name": "debilitado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xqr4CCOGzs9dTd"
+            },
+            {
+                "name": "desprevenido",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xqr4CCOGzs9dTe"
+            },
+            {
+                "name": "doente",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XrsP0_W-Uw7_Vh"
+            },
+            {
+                "name": "emchama",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XrsP0_W-Uw7_Vi"
+            },
+            {
+                "name": "enfeiticado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xs5wCVmGBvHFA9"
+            },
+            {
+                "name": "enjoado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xs5wCVmGBvHFAA"
+            },
+            {
+                "name": "enreado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xt27ArCdi7XpSS"
+            },
+            {
+                "name": "envenenado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xt27ArCdi7XpST"
+            },
+            {
+                "name": "esmorecido",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XuSaLiV-aEi-Gg"
+            },
+            {
+                "name": "exausto",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XvAyO3jGL446j_"
+            },
+            {
+                "name": "fascinado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XvAyO3jGL446ja"
+            },
+            {
+                "name": "fatigado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Xwl-BtUMINvyCY"
+            },
+            {
+                "name": "fraco",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XxT_YYPPfEstoC"
+            },
+            {
+                "name": "frustrado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XxT_YYPPfEstoD"
+            },
+            {
+                "name": "imovel",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XzhtpDNSl51G-0"
+            },
+            {
+                "name": "inconsciente",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2XzhtpDNSl51G-1"
+            },
+            {
+                "name": "indefeso",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Y-lRpBBglRSVYF"
+            },
+            {
+                "name": "lento",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Y0WMuM1MvGF3q-"
+            },
+            {
+                "name": "ofuscado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Y0WMuM1MvGF3q0"
+            },
+            {
+                "name": "paralizado",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Y1qzzIQt6WsGTq"
+            },
+            {
+                "name": "pasmo",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Y1qzzIQt6WsGTr"
+            },
+            {
+                "name": "petrificacao",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Y2uu1V43vn6ZL-"
+            },
+            {
+                "name": "sangrando",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Y3mx0BWKPa575d"
+            },
+            {
+                "name": "surdo",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Y3mx0BWKPa575e"
+            },
+            {
+                "name": "surpreendido",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Y4K16yHowF1bum"
+            },
+            {
+                "name": "vulneravel",
+                "current": 0,
+                "max": "",
+                "id": "-OemV2Y4K16yHowF1bun"
+            },
+            {
+                "name": "repeating_abilities_-OjccYXZZv9k47DP6rLJ_nameability",
+                "current": "estilo de duas armas(nvl 7)",
+                "max": "",
+                "id": "-Ojcc_zTlCdOfCwH8M-m"
+            },
+            {
+                "name": "repeating_equipment_-Ojcd4IDq3zNrYq1ovZz_equipname",
+                "current": "estrela de prata",
+                "max": "",
+                "id": "-Ojcd5biKpT682uBktHn"
+            },
+            {
+                "name": "repeating_equipment_-Ojcd4IDq3zNrYq1ovZz_equipslot",
+                "current": "1",
+                "max": "",
+                "id": "-Ojcd6E7CctT7stiLBTq"
+            },
+            {
+                "name": "repeating_attacks_-Ojce8tVX2edbZM--wXd_nomeataque",
+                "current": "estrela de prata",
+                "max": "",
+                "id": "-OjceAnMqraQtiyQCpsC"
+            },
+            {
+                "name": "repeating_attacks_-Ojce8tVX2edbZM--wXd_danoataque",
+                "current": "1d3",
+                "max": "",
+                "id": "-OjceBUbHOEsirJ9EKSH"
+            },
+            {
+                "name": "repeating_attacks_-Ojce8tVX2edbZM--wXd_danocriticoataque",
+                "current": "1d3 + 1d3 + 0 + 0",
+                "max": "",
+                "id": "-OjceBWi_EyimjP6pL_4"
+            },
+            {
+                "name": "repeating_attacks_-Ojce8tVX2edbZM--wXd_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-OjceCHDuns5i-wEWtjz"
+            },
+            {
+                "name": "repeating_attacks_-Ojce8tVX2edbZM--wXd_ataquetipodedano",
+                "current": "corte",
+                "max": "",
+                "id": "-OjceGTdfcnUkl2aP34R"
+            },
+            {
+                "name": "repeating_attacks_-Ojce8tVX2edbZM--wXd_ataquealcance",
+                "current": "-",
+                "max": "",
+                "id": "-OjceIPiiJAxLuzJdo0X"
+            },
+            {
+                "name": "repeating_attacks_-OjceJ-Sytfq4OJ1R9tG_nomeataque",
+                "current": "estrela de prata(sagrado)",
+                "max": "",
+                "id": "-OjceLob_UgiVozykbAs"
+            },
+            {
+                "name": "repeating_attacks_-OjceJ-Sytfq4OJ1R9tG_danoataque",
+                "current": "1d3",
+                "max": "",
+                "id": "-OjcePD8Uq_-ebXfOAiP"
+            },
+            {
+                "name": "repeating_attacks_-OjceJ-Sytfq4OJ1R9tG_danocriticoataque",
+                "current": "1d3 + 1d3 + 0 + 0",
+                "max": "",
+                "id": "-OjcePEx2XcQZDBEjfgz"
+            },
+            {
+                "name": "repeating_attacks_-OjceJ-Sytfq4OJ1R9tG_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-OjceRCrOf2CFolaVLg8"
+            },
+            {
+                "name": "repeating_attacks_-OjceJ-Sytfq4OJ1R9tG_ataquetipodedano",
+                "current": "corte",
+                "max": "",
+                "id": "-OjceSJUivdOZb32uZf6"
+            },
+            {
+                "name": "repeating_attacks_-OjceJ-Sytfq4OJ1R9tG_ataquealcance",
+                "current": "-",
+                "max": "",
+                "id": "-OjceSpaln_g-W-jRmwp"
+            },
+            {
+                "name": "repeating_attacks_-P2-4SI3hLwo8ZMBdJ9m_nomeataque",
+                "current": "cimitarra",
+                "max": "",
+                "id": "-P2-4V5Ayr8dUN7mr3Cu"
+            },
+            {
+                "name": "repeating_attacks_-P2-4SI3hLwo8ZMBdJ9m_bonusataque",
+                "current": "5",
+                "max": "",
+                "id": "-P2-4W3df1bfGCnQo349"
+            },
+            {
+                "name": "repeating_attacks_-P2-4SI3hLwo8ZMBdJ9m_danoataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-P2-4XL1Tya8_iSuhqbI"
+            },
+            {
+                "name": "repeating_attacks_-P2-4SI3hLwo8ZMBdJ9m_danocriticoataque",
+                "current": "1d6 + 1d6 + 0 + 0",
+                "max": "",
+                "id": "-P2-4XOEZl4JFehmok6B"
+            },
+            {
+                "name": "repeating_attacks_-P2-4SI3hLwo8ZMBdJ9m_margemcriticoataque",
+                "current": "17",
+                "max": "",
+                "id": "-P2-4Ybw9aiWkgXQoo93"
+            },
+            {
+                "name": "repeating_attacks_-OjceJ-Sytfq4OJ1R9tG_dadoextraataque",
+                "current": "2d8",
+                "max": "",
+                "id": "-P2-4giPINiwf30yK411"
+            },
+            {
+                "name": "diplomacia_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-P2-WQDduBEqim_sGFol"
+            },
+            {
+                "name": "oficio_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P37akSsce2nvMd7E3E1"
+            },
+            {
+                "name": "oficionome",
+                "current": "armeiro",
+                "max": "",
+                "id": "-P37am6ckYsJRFj4i5fG"
+            },
+            {
+                "name": "repeating_abilities_-P37cxtlnQdWS-aZBqxl_nameability",
+                "current": "explorador versátil(nvl 8)",
+                "max": "",
+                "id": "-P37d-sak9gBTwMLueAF"
+            },
+            {
+                "name": "repeating_abilities_-P37cxtlnQdWS-aZBqxl_abilitydescription",
+                "current": "Você recebe um terreno adicional pela habilidade Explorador, mantendo os mesmos bônus do primeiro terreno. Você pode comprar este poder uma vez por patamar acima de iniciante. Pré-requisito: Explorador Adaptável e Caminho do Explorador.",
+                "max": "",
+                "id": "-P37d3WDnvubYnk0sGIH"
+            },
+            {
+                "name": "repeating_abilities_-P37d7eq-mWGQUDu-Xl-_nameability",
+                "current": "atrib. int.(oficio armeiro)",
+                "max": "",
+                "id": "-P37dB0aofE0sqJ4dmhl"
+            },
+            {
+                "name": "oficio2nome",
+                "current": "alquimia",
+                "max": "",
+                "id": "-P37fVA4P4f-KvpCROBX"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTm_menacenameability",
+                "current": "acuidade com arma(humano)",
+                "max": "",
+                "id": "-P7y1lJzGg4iqH0oVkNS"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTm_menaceabilitydescription",
+                "current": "Quando usa uma arma corpo a corpo leve ou uma arma de arremesso, você pode usar sua Destreza em vez de Força nos testes de ataque e rolagens de dano.\nPré-requisito: Des 1.",
+                "max": "",
+                "id": "-P7y1lK-JFuh5JAbkV1p"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTm_menacenameabilityinput",
+                "current": "acuidade com arma(humano)",
+                "max": "",
+                "id": "-P7y1lK1pKgzqKQAVmyb"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTm_menaceabilitydescriptioninput",
+                "current": "Quando usa uma arma corpo a corpo leve ou uma arma de arremesso, você pode usar sua Destreza em vez de Força nos testes de ataque e rolagens de dano.\nPré-requisito: Des 1.",
+                "max": "",
+                "id": "-P7y1lK1pKgzqKQAVmyc"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTn_menacenameability",
+                "current": "surto heroico(seguidor)",
+                "max": "",
+                "id": "-P7y1lK2GO_ghXZRy_2K"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTn_menaceabilitydescription",
+                "current": "Uma vez por rodada, você pode gastar 5 PM para\nrealizar uma ação padrão ou de movimento adicional.",
+                "max": "",
+                "id": "-P7y1lK3miUKqcBcZvi3"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTn_menacenameabilityinput",
+                "current": "surto heroico(seguidor)",
+                "max": "",
+                "id": "-P7y1lK5H0-ZaLlrcyh-"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTn_menaceabilitydescriptioninput",
+                "current": "Uma vez por rodada, você pode gastar 5 PM para\nrealizar uma ação padrão ou de movimento adicional.",
+                "max": "",
+                "id": "-P7y1lK6c0nH8aJSudO6"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTo_menacenameability",
+                "current": "proficiência(chicote - seguidor)",
+                "max": "",
+                "id": "-P7y1lK70gZzH4jWcGMZ"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTo_menaceabilitydescription",
+                "current": "Escolha uma proficiência: armas marciais, armas de fogo, armaduras pesadas ou escudos (se for proficiente em armas marciais, você também\npode escolher armas exóticas). Você recebe essa\nproficiência. Você pode escolher este poder outras\nvezes para proficiências diferentes.",
+                "max": "",
+                "id": "-P7y1lK8s9QGThdP-_Co"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTo_menacenameabilityinput",
+                "current": "proficiência(chicote - seguidor)",
+                "max": "",
+                "id": "-P7y1lK9EmymuLA6MpKF"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTo_menaceabilitydescriptioninput",
+                "current": "Escolha uma proficiência: armas marciais, armas de fogo, armaduras pesadas ou escudos (se for proficiente em armas marciais, você também\npode escolher armas exóticas). Você recebe essa\nproficiência. Você pode escolher este poder outras\nvezes para proficiências diferentes.",
+                "max": "",
+                "id": "-P7y1lKAif3ToDtqnA88"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTp_menacenameability",
+                "current": "marca da presa +1d12",
+                "max": "",
+                "id": "-P7y1lKAif3ToDtqnA89"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTp_menaceabilitydescription",
+                "current": "Você soma sua Sabedoria no total de Pontos de Mana. Uma vez por turno, você pode gastar 1 PM para analisar uma criatura em  alcance curto. Até o fim da cena, você recebe +1d4 nas rolagens de dano contra essa criatura. A cada quatro níveis, você pode gastar +1 PM para aumentar o bônus de dano (veja a tabela da classe). (habilidade mágica)",
+                "max": "",
+                "id": "-P7y1lKBuQzn4OSifnmw"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTp_menacenameabilityinput",
+                "current": "marca da presa +1d12",
+                "max": "",
+                "id": "-P7y1lKBuQzn4OSifnmx"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTp_menaceabilitydescriptioninput",
+                "current": "Você soma sua Sabedoria no total de Pontos de Mana. Uma vez por turno, você pode gastar 1 PM para analisar uma criatura em  alcance curto. Até o fim da cena, você recebe +1d4 nas rolagens de dano contra essa criatura. A cada quatro níveis, você pode gastar +1 PM para aumentar o bônus de dano (veja a tabela da classe). (habilidade mágica)",
+                "max": "",
+                "id": "-P7y1lKCFz2DJiZAz0cP"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTq_menacenameability",
+                "current": "rastreador",
+                "max": "",
+                "id": "-P7y1lKDLpzjqomVUFSf"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTq_menaceabilitydescription",
+                "current": "Você recebe +2 em Sobrevivência. Além disso, pode se mover com seu deslocamento normal enquanto rastreia sem sofrer penalidades no teste de Sobrevivência.",
+                "max": "",
+                "id": "-P7y1lKEasO9lpBYkJnq"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTq_menacenameabilityinput",
+                "current": "rastreador",
+                "max": "",
+                "id": "-P7y1lKEasO9lpBYkJnr"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTq_menaceabilitydescriptioninput",
+                "current": "Você recebe +2 em Sobrevivência. Além disso, pode se mover com seu deslocamento normal enquanto rastreia sem sofrer penalidades no teste de Sobrevivência.",
+                "max": "",
+                "id": "-P7y1lKFLGG03bE8UZBt"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTr_menacenameability",
+                "current": "ambidestria(nvl 2)",
+                "max": "",
+                "id": "-P7y1lKG5gLf7vnGHtwQ"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTr_menaceabilitydescription",
+                "current": "Se estiver empunhando duas armas (e pelo menos uma delas for leve) e fizer a ação\nagredir, você pode fazer dois ataques, um com cada arma. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno. Pré-requisito: Des 2.",
+                "max": "",
+                "id": "-P7y1lKG5gLf7vnGHtwR"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTr_menacenameabilityinput",
+                "current": "ambidestria(nvl 2)",
+                "max": "",
+                "id": "-P7y1lKHNK7TXFzTk2oM"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTr_menaceabilitydescriptioninput",
+                "current": "Se estiver empunhando duas armas (e pelo menos uma delas for leve) e fizer a ação\nagredir, você pode fazer dois ataques, um com cada arma. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno. Pré-requisito: Des 2.",
+                "max": "",
+                "id": "-P7y1lKHNK7TXFzTk2oN"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTs_menacenameability",
+                "current": "explorador(nvl 3)",
+                "max": "",
+                "id": "-P7y1lKI6DPR-0fJPD2M"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTs_menaceabilitydescription",
+                "current": "No 3º nível, escolha um tipo de terreno entre aquático, ártico, colina, deserto, floresta, montanha, pântano, planície, subterrâneo, urbano ou outro. Quando estiver no tipo de terreno escolhido, você soma sua Sabedoria (mínimo +1) nos testes de Ataque, Acrobacia, Atletismo, Furtividade, Percepção e Sobrevivência.",
+                "max": "",
+                "id": "-P7y1lKJGc_ILnKw4dJT"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTs_menacenameabilityinput",
+                "current": "explorador(nvl 3)",
+                "max": "",
+                "id": "-P7y1lKJGc_ILnKw4dJU"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTs_menaceabilitydescriptioninput",
+                "current": "No 3º nível, escolha um tipo de terreno entre aquático, ártico, colina, deserto, floresta, montanha, pântano, planície, subterrâneo, urbano ou outro. Quando estiver no tipo de terreno escolhido, você soma sua Sabedoria (mínimo +1) nos testes de Ataque, Acrobacia, Atletismo, Furtividade, Percepção e Sobrevivência.",
+                "max": "",
+                "id": "-P7y1lKKPYc5s8Uv0_JQ"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTt_menacenameability",
+                "current": "explorador adaptável(nvl 3)",
+                "max": "",
+                "id": "-P7y1lKLRGtS8aObGmzV"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTt_menaceabilitydescription",
+                "current": "Você recebe +2 em testes relativos a mudança de terreno da habilidade Explorador. Além disso, o tempo necessário para trocar de Terreno diminui para um dia.",
+                "max": "",
+                "id": "-P7y1lKMdnZBLQ6BsD_8"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTt_menacenameabilityinput",
+                "current": "explorador adaptável(nvl 3)",
+                "max": "",
+                "id": "-P7y1lKMdnZBLQ6BsD_9"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTt_menaceabilitydescriptioninput",
+                "current": "Você recebe +2 em testes relativos a mudança de terreno da habilidade Explorador. Além disso, o tempo necessário para trocar de Terreno diminui para um dia.",
+                "max": "",
+                "id": "-P7y1lKN0UxJ-dRUlqkl"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTu_menacenameability",
+                "current": "Inimigo de (Trabaxi) Minotauro-bonus",
+                "max": "",
+                "id": "-P7y1lKN0UxJ-dRUlqkm"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTu_menaceabilitydescription",
+                "current": "Quando você usa a habilidade Marca da Presa contra uma criatura do tipo ou da raça escolhida, dobra os dados de bônus no dano. O nome desta habilidade varia de acordo com o tipo de criatura escolhida (Inimigo de Monstros, Inimigo de Mortos-Vivos etc.). Você pode escolher este poder outras vezes para inimigos diferentes.",
+                "max": "",
+                "id": "-P7y1lKO-PpRi-fazhlw"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTu_menacenameabilityinput",
+                "current": "Inimigo de (Trabaxi) Minotauro-bonus",
+                "max": "",
+                "id": "-P7y1lKO-PpRi-fazhlx"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTu_menaceabilitydescriptioninput",
+                "current": "Quando você usa a habilidade Marca da Presa contra uma criatura do tipo ou da raça escolhida, dobra os dados de bônus no dano. O nome desta habilidade varia de acordo com o tipo de criatura escolhida (Inimigo de Monstros, Inimigo de Mortos-Vivos etc.). Você pode escolher este poder outras vezes para inimigos diferentes.",
+                "max": "",
+                "id": "-P7y1lKP0CkY2MJUhlK2"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTv_menacenameability",
+                "current": "sentidos do predador(nvl 4)",
+                "max": "",
+                "id": "-P7y1lKP0CkY2MJUhlK3"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTv_menaceabilitydescription",
+                "current": " A duração de sua Marca da presa aumenta para uma semana. Além disso, quando usa a habilidade, seu deslocamento em direção à criatura marcada é dobrado.",
+                "max": "",
+                "id": "-P7y1lKQzHcy8YQVaQ37"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTv_menacenameabilityinput",
+                "current": "sentidos do predador(nvl 4)",
+                "max": "",
+                "id": "-P7y1lKRMSBOLqyAKXPl"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTv_menaceabilitydescriptioninput",
+                "current": " A duração de sua Marca da presa aumenta para uma semana. Além disso, quando usa a habilidade, seu deslocamento em direção à criatura marcada é dobrado.",
+                "max": "",
+                "id": "-P7y1lKRMSBOLqyAKXPm"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTw_menacenameability",
+                "current": "caminho do explorador(nvl 5)",
+                "max": "",
+                "id": "-P7y1lKSXEJnXzEXjtlS"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTw_menaceabilitydescription",
+                "current": "No 5º nível, você pode atravessar terrenos difíceis sem sofrer redução em seu deslocamento, e o mesmo não o impede de realizar investidas. Adicionalmente, a CD para rastrear você aumenta em +10. Esta habilidade só funciona no terreno no qual você tenha a habilidade Explorador.",
+                "max": "",
+                "id": "-P7y1lKSXEJnXzEXjtlT"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTw_menacenameabilityinput",
+                "current": "caminho do explorador(nvl 5)",
+                "max": "",
+                "id": "-P7y1lKTkhUnhkw5GavK"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJYeBQpTAQ0AYTw_menaceabilitydescriptioninput",
+                "current": "No 5º nível, você pode atravessar terrenos difíceis sem sofrer redução em seu deslocamento, e o mesmo não o impede de realizar investidas. Adicionalmente, a CD para rastrear você aumenta em +10. Esta habilidade só funciona no terreno no qual você tenha a habilidade Explorador.",
+                "max": "",
+                "id": "-P7y1lKTkhUnhkw5GavL"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuF_menacenameability",
+                "current": "saque rápido(nvl 5)",
+                "max": "",
+                "id": "-P7y1lKUZ8ANNB4niOSP"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuF_menaceabilitydescription",
+                "current": "Você recebe +2 em Iniciativa e pode sacar ou guardar itens como uma ação livre (em vez de ação de movimento). Além disso, a ação que você gasta\npara recarregar armas de disparo diminui em uma\ncategoria (ação completa para padrão, padrão para\nmovimento, movimento para livre). Pré-requisito: treinado em Iniciativa.",
+                "max": "",
+                "id": "-P7y1lKUZ8ANNB4niOSQ"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuF_menacenameabilityinput",
+                "current": "saque rápido(nvl 5)",
+                "max": "",
+                "id": "-P7y1lKVVtKJ-5vT40Bv"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuF_menaceabilitydescriptioninput",
+                "current": "Você recebe +2 em Iniciativa e pode sacar ou guardar itens como uma ação livre (em vez de ação de movimento). Além disso, a ação que você gasta\npara recarregar armas de disparo diminui em uma\ncategoria (ação completa para padrão, padrão para\nmovimento, movimento para livre). Pré-requisito: treinado em Iniciativa.",
+                "max": "",
+                "id": "-P7y1lKWwuPB3PBbq165"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuG_menacenameability",
+                "current": "sentidos aguçados(nvl 6)",
+                "max": "",
+                "id": "-P7y1lKWwuPB3PBbq166"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuG_menaceabilitydescription",
+                "current": "Você recebe +2 em Percepção, não fica desprevenido contra inimigos que não possa perceber e,\nsempre que erra um ataque devido a camuflagem, pode rolar mais uma vez o dado da chance de falha.\nPré-requisitos: Sab 1, treinado em Percepção.",
+                "max": "",
+                "id": "-P7y1lKXlLC-WL8jDS0F"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuG_menacenameabilityinput",
+                "current": "sentidos aguçados(nvl 6)",
+                "max": "",
+                "id": "-P7y1lKYTWLtH71KbPOs"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuG_menaceabilitydescriptioninput",
+                "current": "Você recebe +2 em Percepção, não fica desprevenido contra inimigos que não possa perceber e,\nsempre que erra um ataque devido a camuflagem, pode rolar mais uma vez o dado da chance de falha.\nPré-requisitos: Sab 1, treinado em Percepção.",
+                "max": "",
+                "id": "-P7y1lKYTWLtH71KbPOt"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuH_menacenameability",
+                "current": "estilo de duas armas(nvl 7)",
+                "max": "",
+                "id": "-P7y1lKZlhtW61EgIP6E"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuH_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lKZlhtW61EgIP6F"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuH_menacenameabilityinput",
+                "current": "estilo de duas armas(nvl 7)",
+                "max": "",
+                "id": "-P7y1lK_GIWYvxgodDe5"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuH_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lK_GIWYvxgodDe6"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuI_menacenameability",
+                "current": "explorador versátil(nvl 8)",
+                "max": "",
+                "id": "-P7y1lKabh9-gaBQP-3X"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuI_menaceabilitydescription",
+                "current": "Você recebe um terreno adicional pela habilidade Explorador, mantendo os mesmos bônus do primeiro terreno. Você pode comprar este poder uma vez por patamar acima de iniciante. Pré-requisito: Explorador Adaptável e Caminho do Explorador.",
+                "max": "",
+                "id": "-P7y1lKabh9-gaBQP-3Y"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuI_menacenameabilityinput",
+                "current": "explorador versátil(nvl 8)",
+                "max": "",
+                "id": "-P7y1lKbDtGAvwYXsGH6"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuI_menaceabilitydescriptioninput",
+                "current": "Você recebe um terreno adicional pela habilidade Explorador, mantendo os mesmos bônus do primeiro terreno. Você pode comprar este poder uma vez por patamar acima de iniciante. Pré-requisito: Explorador Adaptável e Caminho do Explorador.",
+                "max": "",
+                "id": "-P7y1lKc8HDQdUsT_kyB"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuJ_menacenameability",
+                "current": "atrib. int.(oficio armeiro)",
+                "max": "",
+                "id": "-P7y1lKc8HDQdUsT_kyC"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuJ_menaceabilitydescription",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lKd0B_vPrQScLOK"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuJ_menacenameabilityinput",
+                "current": "atrib. int.(oficio armeiro)",
+                "max": "",
+                "id": "-P7y1lKd0B_vPrQScLOL"
+            },
+            {
+                "name": "repeating_menaceabilities_-P7y1lJZCMWdiPnYbxuJ_menaceabilitydescriptioninput",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lKeiXuF-Nu0zzzW"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_melee_list",
+                "current": "chicote(+2 derrubar/desarmar)",
+                "max": "",
+                "id": "-P7y1lKeiXuF-Nu0zzzX"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_meleedescription",
+                "current": "+13 (1d3+1d8)",
+                "max": "",
+                "id": "-P7y1lKflq6BN2dGE255"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_nomeataque",
+                "current": "chicote(+2 derrubar/desarmar)",
+                "max": "",
+                "id": "-P7y1lKgeNYNK2_2jFjE"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1lKgeNYNK2_2jFjF"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_danoataque",
+                "current": "1d3",
+                "max": "",
+                "id": "-P7y1lKiyi7cFcG1X7ok"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_danoextraataque",
+                "current": 0,
+                "max": "",
+                "id": "-P7y1lKiyi7cFcG1X7ol"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_dadoextraataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-P7y1lKj7w50kqle_YcQ"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_margemcriticoataque",
+                "current": "20",
+                "max": "",
+                "id": "-P7y1lKj7w50kqle_YcR"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_multiplicadorcriticoataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1lKkBXdI7nVBi2SP"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_danocriticoataque",
+                "current": "1d3 + 1d3 + 0 + 0",
+                "max": "",
+                "id": "-P7y1lKlKQ3xllm5la-b"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1lKlKQ3xllm5la-c"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_ataquetipodedano",
+                "current": "corte",
+                "max": "",
+                "id": "-P7y1lKmJovLyo1CaOHQ"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P7y1lKn-509BJBSErvk"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw-_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lKn-509BJBSErvl"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_melee_list",
+                "current": "espada curta",
+                "max": "",
+                "id": "-P7y1lKowE0juKznqrD4"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_meleedescription",
+                "current": "+13 (1d6+1d8, 19)",
+                "max": "",
+                "id": "-P7y1lKowE0juKznqrD5"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_nomeataque",
+                "current": "espada curta",
+                "max": "",
+                "id": "-P7y1lKpxq5DA53RMC9o"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1lKqkeOYILFubgCg"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_danoataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-P7y1lKrfJ1hSokldUXf"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_danoextraataque",
+                "current": 0,
+                "max": "",
+                "id": "-P7y1lKrfJ1hSokldUXg"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_dadoextraataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-P7y1lKsk4D_9FbG5QcH"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-P7y1lKsk4D_9FbG5QcI"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_multiplicadorcriticoataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1lKtV2ESKa7xgRqf"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_danocriticoataque",
+                "current": "1d6 + 1d6 + 0 + 0",
+                "max": "",
+                "id": "-P7y1lKtV2ESKa7xgRqg"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1lKtV2ESKa7xgRqh"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_ataquetipodedano",
+                "current": "perfuração",
+                "max": "",
+                "id": "-P7y1lKu_Jr-QjXqAvIu"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P7y1lKu_Jr-QjXqAvIv"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw0_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lKv_qRfKlPyMiN-"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_melee_list",
+                "current": "machadinha",
+                "max": "",
+                "id": "-P7y1lKv_qRfKlPyMiN0"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_meleedescription",
+                "current": "+13 (1d6+1d8, x3)",
+                "max": "",
+                "id": "-P7y1lKwP8bs1o_I8SIA"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_nomeataque",
+                "current": "machadinha",
+                "max": "",
+                "id": "-P7y1lKwP8bs1o_I8SIB"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1lKx5a3GpspOAkhB"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_danoataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-P7y1lKx5a3GpspOAkhC"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_danoextraataque",
+                "current": 0,
+                "max": "",
+                "id": "-P7y1lKyPCfnnhCs8JE5"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_dadoextraataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-P7y1lKyPCfnnhCs8JE6"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_margemcriticoataque",
+                "current": "20",
+                "max": "",
+                "id": "-P7y1lKzbY3fOsEVkNRQ"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P7y1lKzbY3fOsEVkNRR"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_danocriticoataque",
+                "current": "1d6 + 1d6 + 1d6 + 0 + 0",
+                "max": "",
+                "id": "-P7y1lL-t8D0bRc0Y1W0"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1lL-t8D0bRc0Y1W1"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_ataquetipodedano",
+                "current": "corte",
+                "max": "",
+                "id": "-P7y1lL0nkMTfh_ZzXRt"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P7y1lL0nkMTfh_ZzXRu"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJnljx0VH9atyw1_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lL0nkMTfh_ZzXRv"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_melee_list",
+                "current": "martelo leve",
+                "max": "",
+                "id": "-P7y1lL1gQeui2q5jHjC"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_meleedescription",
+                "current": "+13 (1d4+1d8, x4)",
+                "max": "",
+                "id": "-P7y1lL2jxzhBo7jgoZQ"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_nomeataque",
+                "current": "martelo leve",
+                "max": "",
+                "id": "-P7y1lL2jxzhBo7jgoZR"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1lL2jxzhBo7jgoZS"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_danoataque",
+                "current": "1d4",
+                "max": "",
+                "id": "-P7y1lL35wuPueNSzfKd"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_danoextraataque",
+                "current": 0,
+                "max": "",
+                "id": "-P7y1lL35wuPueNSzfKe"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_dadoextraataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-P7y1lL4gaqYZtJba0v2"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_margemcriticoataque",
+                "current": "20",
+                "max": "",
+                "id": "-P7y1lL5aXp3_89KSOLY"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_multiplicadorcriticoataque",
+                "current": "4",
+                "max": "",
+                "id": "-P7y1lL5aXp3_89KSOLZ"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_danocriticoataque",
+                "current": "1d4 + 1d4 + 1d4 + 1d4 + 0 + 0",
+                "max": "",
+                "id": "-P7y1lL5aXp3_89KSOL_"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1lL6vdr8jfKggP2M"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_ataquetipodedano",
+                "current": "impacto",
+                "max": "",
+                "id": "-P7y1lL6vdr8jfKggP2N"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P7y1lL7CGcS_opLGgVB"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH0_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lL7CGcS_opLGgVC"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_melee_list",
+                "current": "adaga pungente",
+                "max": "",
+                "id": "-P7y1lL813-0hRyAyW6D"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_meleedescription",
+                "current": "+15 (1d4+1d8, 19)",
+                "max": "",
+                "id": "-P7y1lL813-0hRyAyW6E"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_nomeataque",
+                "current": "adaga pungente",
+                "max": "",
+                "id": "-P7y1lL9afv-pfxJwev6"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_bonusataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1lL9afv-pfxJwev7"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_danoataque",
+                "current": "1d4",
+                "max": "",
+                "id": "-P7y1lLC3q769aMnqqeK"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_danoextraataque",
+                "current": 0,
+                "max": "",
+                "id": "-P7y1lLGXYjcCyrrvK8U"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_dadoextraataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-P7y1lLIoKFFCyCo5v6T"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-P7y1lLJLjVVBlcfGmWQ"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_multiplicadorcriticoataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1lLKmPKYTBKuZbNP"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_danocriticoataque",
+                "current": "1d4 + 1d4 + 0 + 0",
+                "max": "",
+                "id": "-P7y1lLKmPKYTBKuZbNQ"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1lLLG_vZY82PyXyO"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_ataquetipodedano",
+                "current": "perfurante",
+                "max": "",
+                "id": "-P7y1lLLG_vZY82PyXyP"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P7y1lLMjbyk5fkHXONO"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH1_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lLMjbyk5fkHXONP"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_melee_list",
+                "current": "estrela de prata",
+                "max": "",
+                "id": "-P7y1lLNh82_2qa7apFk"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_meleedescription",
+                "current": "+13 (1d3+0)",
+                "max": "",
+                "id": "-P7y1lLNh82_2qa7apFl"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_nomeataque",
+                "current": "estrela de prata",
+                "max": "",
+                "id": "-P7y1lLO58omgDlFkHbb"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1lLO58omgDlFkHbc"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_danoataque",
+                "current": "1d3",
+                "max": "",
+                "id": "-P7y1lLPhrTxX-kb2TUI"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_danoextraataque",
+                "current": 0,
+                "max": "",
+                "id": "-P7y1lLPhrTxX-kb2TUJ"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_dadoextraataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1lLQLlML_2R588DM"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_margemcriticoataque",
+                "current": "20",
+                "max": "",
+                "id": "-P7y1lLR45YAh6Hsq4-b"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_multiplicadorcriticoataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1lLR45YAh6Hsq4-c"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_danocriticoataque",
+                "current": "1d3 + 1d3 + 0 + 0",
+                "max": "",
+                "id": "-P7y1lLSzEE3RnS4cyc9"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1lLTy8IeB9z4ET0Q"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_ataquetipodedano",
+                "current": "corte",
+                "max": "",
+                "id": "-P7y1lLTy8IeB9z4ET0R"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P7y1lLU6lOzOArn32fH"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH2_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lLU6lOzOArn32fI"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_melee_list",
+                "current": "estrela de prata(sagrado)",
+                "max": "",
+                "id": "-P7y1lLg5u80JV5oI7es"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_meleedescription",
+                "current": "+13 (1d3+2d8)",
+                "max": "",
+                "id": "-P7y1lLhtAB6iGsFjVMS"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_nomeataque",
+                "current": "estrela de prata(sagrado)",
+                "max": "",
+                "id": "-P7y1lLi-fkN4PGnxPtU"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1lLjGpF1jojb9-JZ"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_danoataque",
+                "current": "1d3",
+                "max": "",
+                "id": "-P7y1lLkOGVEkTXK1V4y"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_danoextraataque",
+                "current": 0,
+                "max": "",
+                "id": "-P7y1lLnQlb-FWpan4zm"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_dadoextraataque",
+                "current": "2d8",
+                "max": "",
+                "id": "-P7y1lLozbZyHCQvuPnd"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_margemcriticoataque",
+                "current": "20",
+                "max": "",
+                "id": "-P7y1lLphktMI8ysRgQM"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_multiplicadorcriticoataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1lLqz5s8d4UM5-o5"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_danocriticoataque",
+                "current": "1d3 + 1d3 + 0 + 0",
+                "max": "",
+                "id": "-P7y1lLqz5s8d4UM5-o6"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1lLrm9kjReObWr--"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_ataquetipodedano",
+                "current": "corte",
+                "max": "",
+                "id": "-P7y1lLskp4Q4-vWuXle"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P7y1lLto0CFq7op8Fwl"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH3_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lLu-xc0cqRzKSI9"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_melee_list",
+                "current": "cimitarra",
+                "max": "",
+                "id": "-P7y1lLu-xc0cqRzKSIA"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_meleedescription",
+                "current": "+18 (1d6+0, 17)",
+                "max": "",
+                "id": "-P7y1lLv3Sos2zBqopd8"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_nomeataque",
+                "current": "cimitarra",
+                "max": "",
+                "id": "-P7y1lLwsal0wW1sEk40"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_bonusataque",
+                "current": "5",
+                "max": "",
+                "id": "-P7y1lLwsal0wW1sEk41"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_danoataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-P7y1lLxcCZRZIDHVRU2"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_danoextraataque",
+                "current": 0,
+                "max": "",
+                "id": "-P7y1lLynpxpyE5Z5eYy"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_dadoextraataque",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1lLynpxpyE5Z5eYz"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_margemcriticoataque",
+                "current": "17",
+                "max": "",
+                "id": "-P7y1lLzXAYn8-E__n8_"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_multiplicadorcriticoataque",
+                "current": "2",
+                "max": "",
+                "id": "-P7y1lLzXAYn8-E__n8a"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_danocriticoataque",
+                "current": "1d6 + 1d6 + 0 + 0",
+                "max": "",
+                "id": "-P7y1lM-nsnlDTfb91Lq"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_ataquepericia",
+                "current": "@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}",
+                "max": "",
+                "id": "-P7y1lM-nsnlDTfb91Lr"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_ataquetipodedano",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lM0g3DbBYFtK-of"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_modatributodano",
+                "current": "0",
+                "max": "",
+                "id": "-P7y1lM0g3DbBYFtK-og"
+            },
+            {
+                "name": "repeating_menacemelee_-P7y1lJoVjkNYCwLIsH4_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-P7y1lM1q_1-OV1yP3VX"
+            }
+        ],
+        "abilities": [
+            {
+                "name": "Iniciativa",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:default} {{name=Teste de iniciativa do @{selected|token_name}:}} {{Resultado=[[1d20+@{iniciativatotal}&{tracker}]]}}",
+                "order": -1
+            }
+        ]
+    }
+}
