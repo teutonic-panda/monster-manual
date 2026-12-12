@@ -26,6 +26,7 @@
 	{
 		"title": "Bonus Base de Perícia",
 		"entries": [
+			{"label": "proficiências", "text": "(E) é bônus de Especialista do ladino.\n (T) é bônus de Perícia Treinada\n (N) é bônus de perícia não treinada."},
 			{"label": "Bonus_Treino", "value": 6},
 			{"label": "(E)", "of": "perícia na qual é especialista", "value": "=floor(%Nível/2) + 2*(%Bonus_Treino)"},
 			{"label": "(T)", "of": "perícia treinada", "value": "=floor(%Nível/2) + %Bonus_Treino"},
@@ -35,16 +36,17 @@
     {
       "title": "Testes de Perícia",
       "entries": [
-        { "label": "For (T)", "roll": "%FOR + %{(T)}", "text": "Manobras Ofensivas recebem -5 de penalidade" },
-        { "label": "For (N)", "roll": "%FOR + %{(N)}" },
-        { "label": "Manobra Ofensiva", "roll": "%{For (T)} - 5" },
-        { "label": "Manobra Defensiva", "roll": "%{For (T)}" },
+        { "label": "For (T)", "roll": "%FOR + %{(T)}" },
+			{ "label": "Manobras de Combate", "text": "Manobras Ofensivas recebem -5 de penalidade, enquanto defensivas não sofrem penalidade nenhuma."},
+			{ "label": "Manobra Ofensiva", "roll": "%{For (T)} - 5 + %BA_Arma" },
+			{ "label": "Manobra Defensiva", "roll": "%{For (T)} + %BA_Arma" },
+		{ "label": "For (N)", "roll": "%FOR + %{(N)}" },
         { "label": "Des (T)", "roll": "%DES + %{(T)}" },
         { "label": "Des (N)", "roll": "%DES + %{(N)}", "text": "Mesmo não treinado, Acrobacia, Furtividade e Ladinagem sofrem penalidade de armadura" },
-        { "label": "Iniciativa", "roll": "%{Des (N)}", "kind": "initiative" },
-        { "label": "Acrobacia", "roll": "%{Des (N)} - %Pen_Arm" },
-        { "label": "Furtividade", "roll": "%{Des (N)} - %Pen_Arm" },
-        { "label": "Ladinagem", "roll": "%{Des (N)} - %Pen_Arm" },
+			{ "label": "Iniciativa", "roll": "%{Des (N)}", "kind": "initiative" },
+			{ "label": "Acrobacia", "roll": "%{Des (N)} - %Pen_Arm" },
+			{ "label": "Furtividade", "roll": "%{Des (N)} - %Pen_Arm" },
+			{ "label": "Ladinagem", "roll": "%{Des (N)} - %Pen_Arm" },
         { "label": "Con (T)", "roll": "%CON + %{(T)}" },
         { "label": "Con (N)", "roll": "%CON + %{(N)}" },
         { "label": "Int (T)", "value": "Criatura Irracional" },
@@ -70,6 +72,9 @@
 		"entries": [
 			{ "label": "Arma", "value": "Espada Longa"},
 				{ "label": "PV Arma", "value": 50, "max": 50},
+				{ "label": "Emp_Arma", "of": "Arma Empunhada", "value": 1, "check": true, "on": true},
+				{ "label": "BA_Arma", "of": "Bônus da Arma em Rolagens de Ataque", "value": "=0 * %Emp_Arma" },
+				{ "label": "BD_Arma", "of": "Bônus da Arma em Rolagens de Dano", "value": "=0 * %Emp_Arma" },
 			{ "label": "Armadura", "value": "Armadura do Golem"},
 				{ "label": "PV Armadura", "value": 100, "max": 100},
 				{ "label": "RD_Item_Armadura", "value": 5 },
@@ -83,7 +88,7 @@
     {
       "title": "Ataques",
       "entries": [
-        { "label": "Espadada", "kind": "attack", "roll": "%{For (T)}-2", "damage": "1d8+%FOR+5", "threat": 19 },
+        { "label": "Espadada", "kind": "attack", "roll": "%{For (T)}-2 + %BA_Arma", "damage": "1d8+%FOR+5+%BD_Arma", "threat": 19 },
 		{ "label": "Pancada", "kind": "attack", "roll": "%{For (T)}-2", "damage": "1d3+%FOR+5" }
       ]
     }
