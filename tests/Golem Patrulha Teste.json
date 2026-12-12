@@ -57,6 +57,13 @@
         { "label": "Car (N)", "roll": "%CAR + %{(N)}" }
       ]
     },
+    {
+      "title": "Ataques",
+      "entries": [
+        { "label": "Espadada", "kind": "attack", "roll": "%{For (T)}-2 + %BA_Arma", "damage": "1d8+%FOR+5+%BD_Arma", "threat": 19 },
+		{ "label": "Pancada", "kind": "attack", "roll": "%{For (T)}-2", "damage": "1d3+%FOR+5" }
+      ]
+    },
 	{
 		"title": "Defesas, Resistências e RDs",
 		"entries": [
@@ -84,13 +91,6 @@
 				{ "label": "Res_Arm", "value": "=2 * %Arm_Inteira" },
 				{"label": "Pen_Arm", "of": "penalidade de armadura", "value": "=0 * %Arm_Inteira"}
 		]
-	},
-    {
-      "title": "Ataques",
-      "entries": [
-        { "label": "Espadada", "kind": "attack", "roll": "%{For (T)}-2 + %BA_Arma", "damage": "1d8+%FOR+5+%BD_Arma", "threat": 19 },
-		{ "label": "Pancada", "kind": "attack", "roll": "%{For (T)}-2", "damage": "1d3+%FOR+5" }
-      ]
-    }
+	}
   ]
 }
