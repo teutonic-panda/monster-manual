@@ -1,0 +1,101 @@
+{
+  "format": "criticaltable-sheet",
+  "name": "Golem Patrulha",
+  "system": "Tormenta 20",
+  "sections": [
+    {
+      "title": "Atributos",
+      "entries": [
+        { "label": "FOR", "of": "Força", "roll": "+10" },
+        { "label": "DES", "of": "Destreza", "roll": "-1" },
+        { "label": "CON", "of": "Constituição", "roll": "+7" },
+        { "label": "INT", "of": "Inteligência", "roll": "-256" },
+        { "label": "SAB", "of": "Sabedoria", "roll": "+3" },
+        { "label": "CAR", "of": "Carisma", "roll": "-2" }
+      ]
+    },
+    {
+      "title": "Status e Defesas",
+      "entries": [
+		{"label": "Solo", "check": true, "on": true},
+		{"label": "Nível", "value": 20},
+        { "label": "PV", "value": 20, "max": "=(%Nível)*(%CON + 11)*%Solo + (%Nível)*(%CON + 1)*(1 - %Solo)" },
+        { "label": "PM", "value": 40, "max": 40 }
+      ]
+    },
+	{
+		"title": "Bonus Base de Perícia",
+		"entries": [
+			{"label": "Bonus_Treino", "value": 6},
+			{"label": "(E)", "of": "perícia na qual é especialista", "value": "=floor(%Nível/2) + 2*(%Bonus_Treino)"},
+			{"label": "(T)", "of": "perícia treinada", "value": "=floor(%Nível/2) + %Bonus_Treino"},
+			{"label": "(N)", "of": "perícia não treinada", "value": "=floor(%Nível/2)"},
+			{"label": "Pen_Arm", "of": "penalidade de armadura", "value": 0}
+		]
+	},
+    {
+      "title": "Testes de Perícia",
+      "entries": [
+        { "label": "For (T)", "roll": "%FOR + %(T)",
+			"entries": [
+				{ "notes": "Manobras Ofensivas recebem -5 de penalidade"},
+				{ "label": "Manobra Ofensiva", "roll": "%parent -5"},
+				{ "label": "Manobra Defensiva", "roll": "%parent"}
+			]
+		},
+        { "label": "For (N)", "roll": "%FOR + %(N)" },
+        { "label": "Des (T)", "roll": "%DES + %(T)" },
+        { "label": "Des (N)", "roll": "%DES + %(N)",
+			"entries": [
+				{ "label": "Iniciativa", "roll": "%parent", "kind": "initiative" },
+				{ "notes": "Mesmo não treinado, essas perícias sofrem penalidade de armadura"},
+				{ "label": "Acrobacia", "roll": "%parent - %Pen_Arm"},
+				{ "label": "Furtividade", "roll": "%parent - %Pen_Arm"},
+				{ "label": "Ladinagem", "roll": "%parent - %Pen_Arm"}
+			]
+		},
+        { "label": "Con (T)", "roll": "%CON + %(T)" },
+        { "label": "Con (N)", "roll": "%CON + %(N)" },
+        { "label": "Int (T)", "use": "Criatura Irracional" },
+        { "label": "Int (N)", "use": "Criatura Irracional" },
+        { "label": "Sab (T)", "roll": "%SAB + %(T)" },
+        { "label": "Sab (N)", "roll": "%SAB + %(N)" },
+        { "label": "Car (T)", "roll": "%CAR + %(T)" },
+        { "label": "Car (N)", "roll": "%CAR + %(N)" }
+      ]
+    },
+	{
+		"title": "Defesas, Resistências e RDs",
+		"entries": [
+			{ "label": "Defesa", "value": "=10+%(T)+%Def_Arm" },
+			{ "label": "RD", "value": "=0+%RD_Arm" },
+			{ "label": "Fortitude", "roll": "%{Con (T)}+2+%Res_Arm" },
+			{ "label": "Reflexos", "roll": "%{Des (N)}+%Res_Arm" },
+			{ "notes": "Criaturas irracionais passam automaticamente em testes de Vontade"},
+			{ "label": "Vontade", "use": "Imune por ser irracional"}
+		]
+	},
+	{
+		"title": "Equipamento de NPC",
+		"entries": [
+			{ "label": "Arma", "value": "Espada Longa"},
+				{ "label": "PV Arma", "value": 50, "max": 50},
+			{ "label": "Armadura", "value": "Armadura do Golem"},
+				{ "label": "PV Armadura", "value": 100, "max": 100},
+				{ "label": "Arm_Inteira", "check": true, "on": true },
+				{ "label": "Def_Arm", "value": "=6 * %Arm_Inteira" },
+				{ "label": "RD_Arm", "value": "=5 * %Arm_Inteira" },
+				{ "label": "Res_Arm", "value": "=2 * %Arm_Inteira" }
+		]
+	},
+    {
+      "title": "Ataques",
+      "entries": [
+        { "label": "Espadada", "kind": "attack", "roll": "%{For (T)}-2", "damage": "1d8+%FOR+5", "threat": "19" },
+		{ "label": "Pancada", "kind": "attack", "roll": "%{For (T)}-2", "damage": "1d3+%FOR+5" }
+		
+      ]
+    }
+  ],
+  "notes": "Perícias Treinadas: ... | Raça, Classe, Nível, Origem, Divindade, Poderes e Equipamentos."
+}
