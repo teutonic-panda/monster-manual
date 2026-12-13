@@ -1,0 +1,522 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-P2Yxaub3xTQOViVitHR",
+        "name": "Aenan",
+        "avatar": "https://files.d20.io/images/380260575/UuJQQ7dLgvlPmjGh55AvtQ/max.png?1707948813",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "",
+        "tags": "[]",
+        "controlledby": "all",
+        "inplayerjournals": "all",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-P2YxerbK9NQJV1ao4Ai"
+            },
+            {
+                "name": "for_mod",
+                "current": -1,
+                "max": "",
+                "id": "-P2YxerdU8XVrzAKB0Pu"
+            },
+            {
+                "name": "des_mod",
+                "current": 10,
+                "max": "",
+                "id": "-P2Yxere2Lky7x6WiUql"
+            },
+            {
+                "name": "con_mod",
+                "current": 4,
+                "max": "",
+                "id": "-P2YxerfDxvkZPXPHoU-"
+            },
+            {
+                "name": "int_mod",
+                "current": 5,
+                "max": "",
+                "id": "-P2YxergsRrccCqTp8nt"
+            },
+            {
+                "name": "sab_mod",
+                "current": 0,
+                "max": "",
+                "id": "-P2Yxerh7aBCuWWAcY-T"
+            },
+            {
+                "name": "car_mod",
+                "current": 1,
+                "max": "",
+                "id": "-P2YxeriE0ULTkZvnLeR"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 6,
+                "max": "",
+                "id": "-P2YxerjgCVrdgmMJq1U"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 0,
+                "max": "",
+                "id": "-P2YxerpJ7S2D2qCeLwu"
+            },
+            {
+                "name": "defesatotal",
+                "current": 55,
+                "max": "",
+                "id": "-P2YxerqNX0FOddxiMWY"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-P2YxerrPjhcAeVvF9la"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-P2YxertbLXryq0ntmwJ"
+            },
+            {
+                "name": "charnivel",
+                "current": "22",
+                "max": "",
+                "id": "-P2Yxh7WjusVOZQv9j-j"
+            },
+            {
+                "name": "trace",
+                "current": "elfo",
+                "max": "",
+                "id": "-P2Z-wNNM97kNuMVSpX0"
+            },
+            {
+                "name": "torigin",
+                "current": "escravo",
+                "max": "",
+                "id": "-P2Z-x-aC-_caSkWw6QX"
+            },
+            {
+                "name": "tlevel",
+                "current": "ladino/sombra de tenebra 22",
+                "max": "",
+                "id": "-P2Z-zlEJbWcNWgCKYCO"
+            },
+            {
+                "name": "for",
+                "current": "8",
+                "max": "",
+                "id": "-P2Z01RzXQ82OlLx9IoP"
+            },
+            {
+                "name": "des",
+                "current": "30",
+                "max": "",
+                "id": "-P2Z03wEsJgYshMrVYTB"
+            },
+            {
+                "name": "con",
+                "current": "18",
+                "max": "",
+                "id": "-P2Z05kkB_6v90rpmYwl"
+            },
+            {
+                "name": "int",
+                "current": "20",
+                "max": "",
+                "id": "-P2Z0767xl_24czVu5jj"
+            },
+            {
+                "name": "car",
+                "current": "12",
+                "max": "",
+                "id": "-P2Z08pUG_fz-x8HXaKe"
+            },
+            {
+                "name": "vidatotal",
+                "current": "177",
+                "max": "",
+                "id": "-P2Z0AqjhbqmZhV0uNUu"
+            },
+            {
+                "name": "vida",
+                "current": "114",
+                "max": 177,
+                "id": "-P2Z0AyTKZGGDcmDkR8z"
+            },
+            {
+                "name": "manatotal",
+                "current": "105",
+                "max": "",
+                "id": "-P2Z0D8cngCJds2m4GMC"
+            },
+            {
+                "name": "mana",
+                "current": "103",
+                "max": 105,
+                "id": "-P2Z0DPh-3onTZeYQ7W4"
+            },
+            {
+                "name": "armadura1",
+                "current": "Armadura/caveira maldita",
+                "max": "",
+                "id": "-P2Z0j98RPHBT5SdI7jl"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "7",
+                "max": "",
+                "id": "-P2Z0jb0bjhgfa_kSRRQ"
+            },
+            {
+                "name": "armadura2",
+                "current": "bonus de magia",
+                "max": "",
+                "id": "-P2Z0mfVZo2GQ5UJ4dHq"
+            },
+            {
+                "name": "armaduradefesa2",
+                "current": "10",
+                "max": "",
+                "id": "-P2Z0nFdWPT2RQvpzmlk"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "18",
+                "max": "",
+                "id": "-P2Z0oddCAytpxqW73ax"
+            },
+            {
+                "name": "acrobacia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z0w-tXCOlQQ5gncd6"
+            },
+            {
+                "name": "atletismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z0xj0IYF2yQh5bo8E"
+            },
+            {
+                "name": "conhecimento_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z0zEnwvwec97VNphh"
+            },
+            {
+                "name": "cura_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z0zTqppLknj21pSVe"
+            },
+            {
+                "name": "enganacao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z10qttcQ0-kX5tcdW"
+            },
+            {
+                "name": "fortitude_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z10xsS3_ENMbqsvUb"
+            },
+            {
+                "name": "furtividade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z1137ryMNlc0y2l3M"
+            },
+            {
+                "name": "enganacaooutros",
+                "current": "7",
+                "max": "",
+                "id": "-P2Z12b72nYEA-l6IhHR"
+            },
+            {
+                "name": "fortitudeoutros",
+                "current": "5",
+                "max": "",
+                "id": "-P2Z1398217i7nTU58ae"
+            },
+            {
+                "name": "furtividadeoutros",
+                "current": "12",
+                "max": "",
+                "id": "-P2Z13bkat-m6r7hXOoW"
+            },
+            {
+                "name": "iniciativa_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z14u9kjYuW6S3OvpS"
+            },
+            {
+                "name": "ladinagem_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z177Ok0to3A0YKpDF"
+            },
+            {
+                "name": "ladinagemoutros",
+                "current": "8",
+                "max": "",
+                "id": "-P2Z17sNaCWSZUDuob2O"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z1A3WDyoQ2qBuo3iX"
+            },
+            {
+                "name": "misticismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z1AAeKI29iq841kHj"
+            },
+            {
+                "name": "misticismooutros",
+                "current": "2",
+                "max": "",
+                "id": "-P2Z1BtdwijnftpnB3g3"
+            },
+            {
+                "name": "percepcao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z1F9uzF1hzUeyqXRE"
+            },
+            {
+                "name": "percepcaooutros",
+                "current": "2",
+                "max": "",
+                "id": "-P2Z1Foq64Yug8QY6Mdi"
+            },
+            {
+                "name": "pontaria_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z1HZNInOHKPyOI5IS"
+            },
+            {
+                "name": "reflexos_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z1Jw8iCiOumKAaUCr"
+            },
+            {
+                "name": "reflexosoutros",
+                "current": "3",
+                "max": "",
+                "id": "-P2Z1Kf7L7Cn6we7ygRv"
+            },
+            {
+                "name": "vontade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P2Z1LzlYscFyNM5XHd0"
+            },
+            {
+                "name": "vontadeoutros",
+                "current": "8",
+                "max": "",
+                "id": "-P2Z1NAP0aIWf2Y5gbyx"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1jZ7rT15L6Smu36N_nomeataque",
+                "current": "sussurro",
+                "max": "",
+                "id": "-P2Z1kg8eXRiMId_t6kw"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1kslvGX8gpW7KoZ0_nomeataque",
+                "current": "arco curto",
+                "max": "",
+                "id": "-P2Z1ltsxTmj76ziM3Br"
+            },
+            {
+                "name": "lutaatributo2",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P2Z2HDsFFDs2iBOOawZ"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1jZ7rT15L6Smu36N_ataquetipodedano",
+                "current": "perfuração",
+                "max": "",
+                "id": "-P2Z2K0U8ZEPk4OkKatq"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1jZ7rT15L6Smu36N_ataquealcance",
+                "current": "curto",
+                "max": "",
+                "id": "-P2Z2L2c6N8lQHPJ4ZE0"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1jZ7rT15L6Smu36N_bonusataque",
+                "current": "3",
+                "max": "",
+                "id": "-P2Z2RustzhPz5xa2bI7"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1jZ7rT15L6Smu36N_danoataque",
+                "current": "1d4",
+                "max": "",
+                "id": "-P2Z2TCcOq16u7xMvMuw"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1jZ7rT15L6Smu36N_danocriticoataque",
+                "current": "1d4 + 1d4",
+                "max": "",
+                "id": "-P2Z2TEGBLpNjMT4boh8"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1jZ7rT15L6Smu36N_danoextraataque",
+                "current": "3",
+                "max": "",
+                "id": "-P2Z2VvsW3LzwGFp1x62"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1jZ7rT15L6Smu36N_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P2Z2WbN-KsS-fHtXQ3R"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1jZ7rT15L6Smu36N_margemcriticoataque",
+                "current": "18",
+                "max": "",
+                "id": "-P2Z2Z8U2VzZlo5vrAXu"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1kslvGX8gpW7KoZ0_ataquepericia",
+                "current": "@{pontariatotal}",
+                "max": "",
+                "id": "-P2Z6NLNRdX1bjvaOcbw"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1kslvGX8gpW7KoZ0_ataquetipodedano",
+                "current": "perfuração",
+                "max": "",
+                "id": "-P2Z6Q49VuF6fPB_S7Sf"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1kslvGX8gpW7KoZ0_ataquealcance",
+                "current": "longo",
+                "max": "",
+                "id": "-P2Z6RRFWcLH5EMbFnSU"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1kslvGX8gpW7KoZ0_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P2Z6fvVvA2Rwh3xNZNY"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1kslvGX8gpW7KoZ0_bonusataque",
+                "current": "4",
+                "max": "",
+                "id": "-P2Z6j0NijE-jKYVGCmd"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1kslvGX8gpW7KoZ0_danoataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-P2Z6lvVVI6I_vX8CRrB"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1kslvGX8gpW7KoZ0_danocriticoataque",
+                "current": "1d6 + 1d6 + 1d6",
+                "max": "",
+                "id": "-P2Z6lx8qmKe-okLSuGg"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1kslvGX8gpW7KoZ0_danoextraataque",
+                "current": "3",
+                "max": "",
+                "id": "-P2Z6mwcngxqKBwLRIBo"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1kslvGX8gpW7KoZ0_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-P2Z6oNsXFdtwFYkUIbi"
+            },
+            {
+                "name": "repeating_attacks_-P2Z1kslvGX8gpW7KoZ0_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P2Z6p1-Md8dDvbIIiBJ"
+            },
+            {
+                "name": "charnotes",
+                "current": "destreza normal: 28(banquete dos heróis)\nbaba de troll: 1d4+1 em um teste\nmissa 2d6 em um teste\n\n+2 em pericias treinadas(bonus de treino, nvl 22)\n\n+3 para achar armas na missão do arsenal, incluindo a holy avenger.\n\ntreta 5",
+                "max": "",
+                "id": "-P3gU-lPxBLM-OI3-y30"
+            },
+            {
+                "name": "acrobaciaoutros",
+                "current": "0",
+                "max": "",
+                "id": "-P6VN-8URXDDbPaUf_yp"
+            },
+            {
+                "name": "atletismooutros",
+                "current": "0",
+                "max": "",
+                "id": "-P6VN-ZzUgYwVGFwwetk"
+            },
+            {
+                "name": "conhecimentooutros",
+                "current": "0",
+                "max": "",
+                "id": "-P6VN067zhnP-rIaP-Xt"
+            },
+            {
+                "name": "curaoutros",
+                "current": "0",
+                "max": "",
+                "id": "-P6VN0eMfKkVLFHOP5X3"
+            },
+            {
+                "name": "iniciativaoutros",
+                "current": "0",
+                "max": "",
+                "id": "-P6VN44-HkgelCkYgmp6"
+            },
+            {
+                "name": "lutaoutros",
+                "current": "2",
+                "max": "",
+                "id": "-P6VND8G2Rg-o1Cs6dJR"
+            },
+            {
+                "name": "pontariaoutros",
+                "current": "0",
+                "max": "",
+                "id": "-P6VNG6N5SgVKy1D3iU0"
+            },
+            {
+                "name": "vidatemp",
+                "current": "0",
+                "max": "",
+                "id": "-P6VZuRv9JcpT-BwbZFC"
+            },
+            {
+                "name": "manatemp",
+                "current": "0",
+                "max": "",
+                "id": "-P6V__1klnata2Xr263U"
+            }
+        ],
+        "abilities": []
+    }
+}
