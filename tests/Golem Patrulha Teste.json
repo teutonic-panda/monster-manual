@@ -79,17 +79,17 @@
 		"entries": [
 			{ "label": "Arma", "value": "Espada Longa"},
 				{ "label": "PV Arma", "value": 50, "max": 50},
-				{ "label": "Emp_Arma", "of": "Arma Empunhada", "value": 1, "check": true, "on": true},
-				{ "label": "BA_Arma", "of": "Bônus da Arma em Rolagens de Ataque", "value": "=0 * %Emp_Arma" },
-				{ "label": "BD_Arma", "of": "Bônus da Arma em Rolagens de Dano", "value": "=0 * %Emp_Arma" },
+				{ "label": "Arma_Ativa", "of": "Arma Empunhada", "value": 1, "check": true, "on": true},
+				{ "label": "BA_Arma", "of": "Bônus da Arma em Rolagens de Ataque", "value": "=0 * %Arma_Ativa" },
+				{ "label": "BD_Arma", "of": "Bônus da Arma em Rolagens de Dano", "value": "=0 * %Arma_Ativa" },
 			{ "label": "Armadura", "value": "Armadura do Golem"},
 				{ "label": "PV Armadura", "value": 100, "max": 100},
 				{ "label": "RD_Item_Armadura", "value": 5 },
-				{ "label": "Arm_Inteira", "value": 1, "check": true, "on": true },
-				{ "label": "Def_Arm", "value": "=6 * %Arm_Inteira" },
-				{ "label": "RD_Arm", "value": "=5 * %Arm_Inteira" },
-				{ "label": "Res_Arm", "value": "=2 * %Arm_Inteira" },
-				{ "label": "Pen_Arm", "of": "penalidade de armadura", "value": "=0 * %Arm_Inteira"}
+				{ "label": "Armadura_Ativa", "value": 1, "check": true, "on": true },
+				{ "label": "Def_Arm", "value": "=6 * %Armadura_Ativa" },
+				{ "label": "RD_Arm", "value": "=5 * %Armadura_Ativa" },
+				{ "label": "Res_Arm", "value": "=2 * %Armadura_Ativa" },
+				{ "label": "Pen_Arm", "of": "penalidade de armadura", "value": "=0 * %Armadura_Ativa"}
 		]
 	},
 	{
