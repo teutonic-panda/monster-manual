@@ -89,7 +89,16 @@
 				{ "label": "Def_Arm", "value": "=6 * %Arm_Inteira" },
 				{ "label": "RD_Arm", "value": "=5 * %Arm_Inteira" },
 				{ "label": "Res_Arm", "value": "=2 * %Arm_Inteira" },
-				{"label": "Pen_Arm", "of": "penalidade de armadura", "value": "=0 * %Arm_Inteira"}
+				{ "label": "Pen_Arm", "of": "penalidade de armadura", "value": "=0 * %Arm_Inteira"}
+		]
+	},
+	{
+		"title": "Buff List",
+		"notes": "In general, this section lists buffs that the creature starts with and the group can dispell to overcome the challenge",
+		"entries": [
+			{ "label": "BUFF 1", "value": 0 },
+			{ "label": "BUFF 2", "value": 0 },
+			{ "label": "BUFF 3", "value": 0 }
 		]
 	}
   ]
