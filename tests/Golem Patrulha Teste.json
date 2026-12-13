@@ -96,9 +96,9 @@
 		"title": "Buff List",
 		"notes": "In general, this section lists buffs that the creature starts with and the group can dispell to overcome the challenge",
 		"entries": [
-			{ "label": "BUFF 1", "value": 0 },
-			{ "label": "BUFF 2", "value": 0 },
-			{ "label": "BUFF 3", "value": 0 }
+			{ "label": "BUFF 1", "value": 0, "check": true, "on": true },
+			{ "label": "BUFF 2", "value": 0, "check": true, "on": true },
+			{ "label": "BUFF 3", "value": 0, "check": true, "on": true }
 		]
 	}
   ]
