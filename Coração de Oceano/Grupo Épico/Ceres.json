@@ -1,0 +1,2402 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-OeOjPuXmIt_dEUhjpGf",
+        "name": "Ceres, Filha de Tenebra",
+        "avatar": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiNmBEG0RrSs_0NUoH_RMXaj6glt3ci8dANh-ixi5Q4WYF39w8k3LS9LenlZr-_CaTDaGtqr_6w-NpfCcPWiEeZqhC8PfEf9KSpl8U5CahOkixzTRaH-6lGI0Ohg2khR5Oxe4XBSokaPNub5YA5GPYOggUvXh9NSWEdDwN5oXOpUBwuPJG8iOiHHaiVgci/s600/Jad%20Filha%20de%20Tenebra%20Arco.png",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "{\"width\":70,\"height\":70,\"imgsrc\":\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiNmBEG0RrSs_0NUoH_RMXaj6glt3ci8dANh-ixi5Q4WYF39w8k3LS9LenlZr-_CaTDaGtqr_6w-NpfCcPWiEeZqhC8PfEf9KSpl8U5CahOkixzTRaH-6lGI0Ohg2khR5Oxe4XBSokaPNub5YA5GPYOggUvXh9NSWEdDwN5oXOpUBwuPJG8iOiHHaiVgci/s600/Jad%20Filha%20de%20Tenebra%20Arco.png\",\"name\":\"Ceres, Filha de Tenebra\",\"show_tooltip\":false,\"represents\":\"-OeOjPuXmIt_dEUhjpGf\",\"showplayers_bar1\":true,\"showplayers_bar2\":true,\"showplayers_aura1\":true}",
+        "tags": "[]",
+        "controlledby": "all",
+        "inplayerjournals": "all",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-OeOjQj_8o09iQi3r8a0"
+            },
+            {
+                "name": "for_mod",
+                "current": 1,
+                "max": "",
+                "id": "-OeOjQjfLaMGrb7WOpfh"
+            },
+            {
+                "name": "des_mod",
+                "current": 4,
+                "max": "",
+                "id": "-OeOjQjhAbXCFPaXsLEw"
+            },
+            {
+                "name": "con_mod",
+                "current": -2,
+                "max": "",
+                "id": "-OeOjQjiFMHmeJkdY94d"
+            },
+            {
+                "name": "int_mod",
+                "current": 3,
+                "max": "",
+                "id": "-OeOjQjkuZ5hXbGD2qx9"
+            },
+            {
+                "name": "sab_mod",
+                "current": 3,
+                "max": "",
+                "id": "-OeOjQjlhToU0fCb0mWc"
+            },
+            {
+                "name": "car_mod",
+                "current": 9,
+                "max": "",
+                "id": "-OeOjQjmV7Zu1eUbCgUR"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 6,
+                "max": "",
+                "id": "-OeOjQjnOYP53bH6yCi8"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 0,
+                "max": "",
+                "id": "-OeOjQjoBiDrmnFnqNie"
+            },
+            {
+                "name": "defesatotal",
+                "current": 35,
+                "max": "",
+                "id": "-OeOjQjpBhTxauFZZRaG"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-OeOjQjrQ6-0Xuvbm4qO"
+            },
+            {
+                "name": "carga",
+                "current": "29 kg",
+                "max": "",
+                "id": "-OeOjQjsPRffwnqW1xxN"
+            },
+            {
+                "name": "playername",
+                "current": "NPC que nem a Helena",
+                "max": "",
+                "id": "-OeOjWiE2CpAAnhv89bF"
+            },
+            {
+                "name": "charnivel",
+                "current": "22",
+                "max": "",
+                "id": "-OeOjXWjPUt-bZ996Hq6"
+            },
+            {
+                "name": "trace",
+                "current": "Vampira",
+                "max": "",
+                "id": "-OeOjYovvRfv8Jq-ND3s"
+            },
+            {
+                "name": "torigin",
+                "current": "Acólita",
+                "max": "",
+                "id": "-OeOj_AiQ5rNB5hGiI1I"
+            },
+            {
+                "name": "tlevel",
+                "current": "Corruptora (Paladina de Tenebra) 16/ rcanista 6",
+                "max": "",
+                "id": "-OeOk9BMwMoXKdHbDY0M"
+            },
+            {
+                "name": "for",
+                "current": "12",
+                "max": "",
+                "id": "-OeOkmnfoIlWVzWrZR6b"
+            },
+            {
+                "name": "des",
+                "current": "18",
+                "max": "",
+                "id": "-OeOko-y6v18SjhlubKb"
+            },
+            {
+                "name": "con",
+                "current": "6",
+                "max": "",
+                "id": "-OeOkoesg5_GI3ELjGTq"
+            },
+            {
+                "name": "int",
+                "current": "16",
+                "max": "",
+                "id": "-OeOkqDxGEqwsWUQ_C0g"
+            },
+            {
+                "name": "sab",
+                "current": "16",
+                "max": "",
+                "id": "-OeOkrXO4kUQcxVCexa-"
+            },
+            {
+                "name": "car",
+                "current": "28",
+                "max": "",
+                "id": "-OeOkuArRoeaEu16PkFC"
+            },
+            {
+                "name": "repeating_abilities_-OeOldwMZuUaaaZPB6C4_nameability",
+                "current": "== Poderes Extras ==",
+                "max": "",
+                "id": "-OeOlnoGlxEjxvr4XrA_"
+            },
+            {
+                "name": "repeating_abilities_-OeOlqnQeJQH7-1Elw41_nameability",
+                "current": "Aumento de Carisma x3",
+                "max": "",
+                "id": "-OeOlsfrmhs0WaIQNIWk"
+            },
+            {
+                "name": "repeating_abilities_-OeOlsnaCGr2fb5FeWfu_nameability",
+                "current": "Disparo Precisoa",
+                "max": "",
+                "id": "-OeOlvukAMOjUkKFA89v"
+            },
+            {
+                "name": "repeating_abilities_-OeOlsnaCGr2fb5FeWfu_abilitydescription",
+                "current": "Você pode fazer disparo contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade de –5 no teste de ataque. Pré-requisito: Des 1.\n\n*Para se beneficiar com ataques de arremesso, pegar Arremesso Preciso*",
+                "max": "",
+                "id": "-OeOn3gn3WkcxzGhDobw"
+            },
+            {
+                "name": "repeating_abilities_-OeOnO6UAO86-Ss0dlCj_abilitydescription",
+                "current": "Você não tem um dos olhos. Você sofre –2 em Iniciativa, Percepção, Pontaria e Reflexos e fica  automaticamente flanqueado por dois ou mais oponentes em corpo a corpo.",
+                "max": "",
+                "id": "-OeOnQuP1gEelNR036bU"
+            },
+            {
+                "name": "repeating_abilities_-OeOnO6UAO86-Ss0dlCj_nameability",
+                "current": "Caolho",
+                "max": "",
+                "id": "-OeOnX3_LwX5p7nmuZ4w"
+            },
+            {
+                "name": "repeating_abilities_-OeOnXH-zUXYAZHCByHN_nameability",
+                "current": "== Desvantagem ==",
+                "max": "",
+                "id": "-OeOna3EWAj7cpB6_g3h"
+            },
+            {
+                "name": "_reporder_repeating_abilities",
+                "current": "-OeOldwMZuUaaaZPB6C4,-OeOlqnQeJQH7-1Elw41,-OeOlsnaCGr2fb5FeWfu,-OeOo0nm92ZRuvPkiCcd,-OeOtRIlPZZkLiwL-drg,-OeOnXH-zUXYAZHCByHN,-OeOnO6UAO86-Ss0dlCj,-OeOnxDdHRdYvf7T3kRr,-OeOpaSyXzq8NOQuPfpl,-OeOpmxvfNYA2JnGo98W,-OeOq-jjrByuCGFF4Cy-,-OeOqJ9NZ76Ma9kbeUOZ,-OeOqMCduP-njUDPeu5T,-OeOrARjmymAy-sAgFdF,-OeOs9mZ1I5N-pumKfzS",
+                "max": "",
+                "id": "-OeOnachtligTJ69avS4"
+            },
+            {
+                "name": "pontariaoutros",
+                "current": "-2",
+                "max": "",
+                "id": "-OeOnhMn3vdbXlaSHwGM"
+            },
+            {
+                "name": "iniciativaoutros",
+                "current": "-2",
+                "max": "",
+                "id": "-OeOnjP--rKJhq370lFJ"
+            },
+            {
+                "name": "percepcaooutros",
+                "current": "-2",
+                "max": "",
+                "id": "-OeOnohnaZ6Nm4OYYvJ1"
+            },
+            {
+                "name": "reflexosoutros",
+                "current": "1",
+                "max": "",
+                "id": "-OeOnpda96bTTdJ3fgVd"
+            },
+            {
+                "name": "repeating_abilities_-OeOnxDdHRdYvf7T3kRr_nameability",
+                "current": "== Origem ==",
+                "max": "",
+                "id": "-OeOnyoYI8f5RhG2FgYb"
+            },
+            {
+                "name": "repeating_abilities_-OeOo0nm92ZRuvPkiCcd_nameability",
+                "current": "Manto das Sombras (Vampiro)",
+                "max": "",
+                "id": "-OeOoYKfdUNtifPHPpt9"
+            },
+            {
+                "name": "repeating_abilities_-OeOo0nm92ZRuvPkiCcd_abilitydescription",
+                "current": "Você pode lançar Invisibilidade, mas apenas em você. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.",
+                "max": "",
+                "id": "-OeOo_8InlLzVShUaFrl"
+            },
+            {
+                "name": "repeating_abilities_-OeOpaSyXzq8NOQuPfpl_nameability",
+                "current": "Vontade de Ferro (Acólito)",
+                "max": "",
+                "id": "-OeOpi7xpo5UjtcK-VFB"
+            },
+            {
+                "name": "vontadeoutros",
+                "current": "3",
+                "max": "",
+                "id": "-OeOpigM0QxFwQhYPsiV"
+            },
+            {
+                "name": "proficiencias",
+                "current": "+ Car PMs (Corrompido)\n+6 PMs por virtudes Paladinesca (2 da classe + 1 do item)\nRD 10 a Frio\n\nCD [[10 + floor((@{charnivel}/2)) + @{car_mod}]]",
+                "max": "",
+                "id": "-OeOpml3x36omRoQnV_g"
+            },
+            {
+                "name": "repeating_abilities_-OeOpmxvfNYA2JnGo98W_nameability",
+                "current": "> +10 PMs",
+                "max": "",
+                "id": "-OeOps67gNZmeR2YICGz"
+            },
+            {
+                "name": "repeating_abilities_-OeOq-jjrByuCGFF4Cy-_nameability",
+                "current": "Membro da Igreja (Acólito)",
+                "max": "",
+                "id": "-OeOq3bH2fhBe2q9N3h1"
+            },
+            {
+                "name": "repeating_abilities_-OeOq-jjrByuCGFF4Cy-_abilitydescription",
+                "current": "Você consegue hospedagem confortável e informação em qualquer templo de sua divindade, para você e seus aliados.",
+                "max": "",
+                "id": "-OeOq6LxXf-W1GOa8gYu"
+            },
+            {
+                "name": "repeating_abilities_-OeOqJ9NZ76Ma9kbeUOZ_nameability",
+                "current": "== Raça ==",
+                "max": "",
+                "id": "-OeOqLtb2PffM5xYvbQK"
+            },
+            {
+                "name": "repeating_abilities_-OeOqMCduP-njUDPeu5T_nameability",
+                "current": "Presença Majestosa (Benção Vampírica)",
+                "max": "",
+                "id": "-OeOqVQiMHHRqQhGcVBe"
+            },
+            {
+                "name": "repeating_abilities_-OeOqMCduP-njUDPeu5T_abilitydescription",
+                "current": "**CD** [[10 + floor((@{charnivel}/2)) + @{car_mod}]]",
+                "max": "",
+                "id": "-OeOqu0bcfDkAhSJ-VVV"
+            },
+            {
+                "name": "repeating_abilities_-OeOrARjmymAy-sAgFdF_nameability",
+                "current": "Tatuagem Mística (Resquícios da Outra Vida, Infligir Ferimentos)",
+                "max": "",
+                "id": "-OeOrLqZor0XXeb2vWpJ"
+            },
+            {
+                "name": "repeating_abilities_-OeOrARjmymAy-sAgFdF_abilitydescription",
+                "current": "Você pode lançar uma magia de 1º\ncírculo a sua escolha (atributo-chave Carisma). Caso aprenda novamente essa magia, seu custo diminui em –1 PM.",
+                "max": "",
+                "id": "-OeOrOZwCh55MOAvndcY"
+            },
+            {
+                "name": "repeating_spells1_-OeOrOqlXO0MVz20D2n1_namespell",
+                "current": "Infligir Ferimentos (Tatuagem Mística)",
+                "max": "",
+                "id": "-OeOrQvZ-ecYAlc4XG91"
+            },
+            {
+                "name": "repeating_abilities_-OeOs9mZ1I5N-pumKfzS_nameability",
+                "current": "Natureza Não Viva (Muito Texto, e ainda tem mais)",
+                "max": "",
+                "id": "-OeOsEri31V_25Pz_mo9"
+            },
+            {
+                "name": "repeating_abilities_-OeOs9mZ1I5N-pumKfzS_abilitydescription",
+                "current": "Você é uma criatura\ndo tipo morto-vivo. Recebe visão no escuro e imunidade a efeitos de cansaço, metabólicos, de trevas e de veneno.\n\n Além disso, não precisa respirar, alimentar-se ou dormir.\n\n Por fim, efeitos mágicos de cura de luz causam dano a você e você não se beneficia de itens da categoria alimentação, mas dano de trevas recupera seus PV.\nPerda da Humanidade. Conforme seus\npoderes vampíricos crescem, sua humanidade vai sucumbindo à monstruosidade em seu interior. Você possui as fraquezas\nvampíricas descritas a seguir, que se tornam mais severas conforme você recebe novas bênçãos vampíricas.\n\n• Chamado das Trevas. Você precisa repousar por oito horas dentro da terra (no subterrâneo, em uma cova ou totalmente coberto de terra).\n\n Se fizer isso, recupera PV e PM por descanso em condições normais (vampiros não são afetados por condições boas ou ruins de descanso). Caso contrário, sofre uma penalidade em perícias de –1 por bênção vampírica que possuir. Essa penalidade desaparece após repousar na terra.\n\n Sede de Sangue. Você precisa consumir pelo menos uma dose de sangue por semana (veja Dieta de Sangue a seguir). Se não fizer isso, sofre os efeitos de fome (veja Fome e Sede em Tormenta20, p. 319).\n\nPara cada bênção vampírica que possuir além da primeira, o intervalo entre suas refeições de sangue diminui em um dia (até um mínimo de uma dose por dia).\n\nSensibilidade ao Sol. Quando exposto à luz solar direta, você fica ofuscado e, a cada rodada, perde 1d6 PV por bênção vampírica que possuir.",
+                "max": "",
+                "id": "-OeOsFjX5ScY4fnFjJJP"
+            },
+            {
+                "name": "repeating_abilities_-OeOtRIlPZZkLiwL-drg_abilitydescription",
+                "current": "Você pode gastar uma ação padrão para drenar sangue de uma criatura viva que esteja agarrando. Você causa 2d6 pontos de dano de perfuração por patamar e recupera a mesma quantidade de PV. Drenar sangue dessa forma conta como se alimentar (veja Dieta de Sangue a seguir).",
+                "max": "",
+                "id": "-OeOtSLStYUw24TFq2s1"
+            },
+            {
+                "name": "repeating_abilities_-OeOtRIlPZZkLiwL-drg_nameability",
+                "current": "Drenar Sangue (Vampiro)",
+                "max": "",
+                "id": "-OeOtU8URxHDDmGXafno"
+            },
+            {
+                "name": "vidatotal",
+                "current": "63",
+                "max": "",
+                "id": "-OeOyUrD21as17yjeY1O"
+            },
+            {
+                "name": "vida",
+                "current": "107",
+                "max": 107,
+                "id": "-OeOyUtI5QypZTDfLrFU"
+            },
+            {
+                "name": "manatotal",
+                "current": "108",
+                "max": "",
+                "id": "-OeOyqoYAzR7AupYdS7z"
+            },
+            {
+                "name": "mana",
+                "current": 104,
+                "max": 120,
+                "id": "-OeOyqqP24H4rVKMNDut"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OeOyzmg0J9l32HniYT9"
+            },
+            {
+                "name": "vontade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OeOz-M6UEys_cWLCzkt"
+            },
+            {
+                "name": "religiao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OeOz6OyX-LfX8BVH3V_"
+            },
+            {
+                "name": "iniciativa_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OeOz76fNezH33zYRYZH"
+            },
+            {
+                "name": "pontaria_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OeOz8XLA5xdn0hwxPy5"
+            },
+            {
+                "name": "cavalgar_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OeOzDdnvFQFwe6ZHdPq"
+            },
+            {
+                "name": "repeating_abilities_-OeOzH-zoWmYNSq5fqTK_nameability",
+                "current": "== Corruptor 16 ==",
+                "max": "",
+                "id": "-OeOzJ3DCNpHgdEU1C5t"
+            },
+            {
+                "name": "charnotes",
+                "current": "Corrompido (Evitar magias que tenham uma CD, mas colocar Mente Divina e Físico Divino na Lista)\nCar Magias divinas que podem ser de primeiro ou segundo Círculo+ Vestimenta da fé (que pode receber aprimoramentos de até Quarto Círculo)\nArcanista.\n4 Magias de Primeiro Círculo\n2 Magias de Segundo\nA CD para resistir a suas magias de encantamento e ilusão aumenta em +2 e suas magias dessas escolas custam –1 PM.\n\nKopesh Pungente (+2/+0) Maciça de Mitral 1d8 18/x4\nTumular. A arma causa +1d8 de dano de trevas. Uma vez por rodada, quando ataca, você pode gastar 2 PM. Se fizer isso, o bônus de dano aumenta para +2d8, mas você perde 1d8 pontos de vida. Uma arma tumular drena o calor ao redor\n\nDrenante. Quando você faz um acerto crítico em uma criatura viva, a criatura fica fraca e você ganha 2d10 pontos de vida temporários. Uma arma drenante emite um brilho púrpura.\n\nVampírica. Quando ataca com esta arma, você pode gastar 1 PM. Se fizer isso, ela causa +2d6 pontos de dano de trevas e você recupera vida igual ao dano de trevas que esse efeito causar.\n\n",
+                "max": "",
+                "id": "-OeP-O_JOMAsiby_ZqjL"
+            },
+            {
+                "name": "repeating_abilities_-OeP-OqYs2nWWD7WHl6Z_nameability",
+                "current": "Corrompido (Tenebra)",
+                "max": "",
+                "id": "-OeP-QBGnMWsmCTGQijk"
+            },
+            {
+                "name": "repeating_abilities_-OeP-OqYs2nWWD7WHl6Z_abilitydescription",
+                "current": "Você soma seu Carisma no seu total de pontos de mana no 1º nível. Além disso, torna-se devoto de um deus disponível para corruptores (Aharadak, Kallyadranoch, Nimb, Sszzaas e Tenebra). Ao contrário de devotos normais, você recebe dois poderes concedidos por se tornar devoto, em vez de apenas um.",
+                "max": "",
+                "id": "-OeP-QmVDkFEWb_evz-z"
+            },
+            {
+                "name": "repeating_abilities_-OeP-YEsH8KUl4qNaesn_nameability",
+                "current": "Visão nas Trevas",
+                "max": "",
+                "id": "-OeP-_-913TE19Ww7ckq"
+            },
+            {
+                "name": "repeating_abilities_-OeP-YEsH8KUl4qNaesn_abilitydescription",
+                "current": "Você enxerga perfeitamente no escuro, incluindo em magias de escuridão.",
+                "max": "",
+                "id": "-OeP-qsKZRY556MgD44F"
+            },
+            {
+                "name": "repeating_abilities_-OeP-xGI-mb-JLeANc-c_nameability",
+                "current": "Passo Sombrio 2PM",
+                "max": "",
+                "id": "-OeP0QtegBYdt04RX-TV"
+            },
+            {
+                "name": "repeating_abilities_-OeP-xGI-mb-JLeANc-c_abilitydescription",
+                "current": "Uma vez por rodada, você pode gastar 2 PM para se teleportar para um espaço desocupado em alcance curto. Se tanto você quanto esse espaço estiverem sob escuridão, o custo deste poder diminui em –1 PM. Você não pode usar este poder se estiver imóvel",
+                "max": "",
+                "id": "-OeP0RR6A6ys35V_I4kT"
+            },
+            {
+                "name": "repeating_abilities_-OeP1-us82aEWhRXq8d1_nameability",
+                "current": "Golpe Ceifador 3PM +4d8",
+                "max": "",
+                "id": "-OeP11YpPM6vaaLCtxre"
+            },
+            {
+                "name": "repeating_abilities_-OeP1-us82aEWhRXq8d1_abilitydescription",
+                "current": " Quando faz um ataque, você pode gastar 3 PM para ceifar o inimigo. \n\nVocê soma seu Carisma no teste de ataque e na rolagem de dano (cumulativo com outros efeitos que somem este atributo). \n\nEste ataque recebe +1d8 pontos de dano de trevas adicional, de forma cumulativa, contra de votos, foras da lei (p. @@), desonrados e espíritos.\n\nMetade do dano de trevas causado é convertido em cura para você (se causar).\n\nA partir do 17º nível, o dano adicional causado ao usar Golpe Ceifador passa a ser +2d8 por instância, e você pode gastar +2 PM ao usar essa habilidade para receber cura igual a todo o dano de trevas causado ou transferir a cura para um aliado em alcance curto.\n\n*Interação com poderes: Arma Sagrada se torna Arma Profana e aumenta o dano de trevas adicional para d12 se estiver usando a arma favorita de sua divindade*",
+                "max": "",
+                "id": "-OeP15QcopPdxc92Ine3"
+            },
+            {
+                "name": "repeating_abilities_-OeP1aMxuSd3VvairgJv_nameability",
+                "current": "Toque da Colheita 4d8",
+                "max": "",
+                "id": "-OeP1cWx2vfBhxrVhGWX"
+            },
+            {
+                "name": "repeating_abilities_-OeP1aMxuSd3VvairgJv_abilitydescription",
+                "current": " A partir do 2º nível, você pode gastar uma ação de movimento e 2 PM para causar seu Carisma +1d8 pontos de dano de trevas em um alvo adjacente. O dano causado é convertido em PVs temporários (se causar) cumulativos até o fim da cena. A cada quatro níveis, você pode gastar +1 PM para aumentar esse dano em +1d8. e\n\nA partir do 6º nível, você pode gastar +2 PM quando usa Toque da Colheita para aplicar uma condição entre Abalado, Fraco ou Frustrado (Von CD Car evita). A partir do 10º nível, você pode conceder os PVs temporários recebidos a um aliado em alcance curto quando usa Toque da Colheita.",
+                "max": "",
+                "id": "-OeP1ejSnWgDLhaxBx6T"
+            },
+            {
+                "name": "repeating_abilities_-OeP2-SCGSAJcTLPmuub_nameability",
+                "current": "Aura Maldita",
+                "max": "",
+                "id": "-OeP217rSU9Vrnvcg-fi"
+            },
+            {
+                "name": "repeating_abilities_-OeP2-SCGSAJcTLPmuub_abilitydescription",
+                "current": "**Aura Maldita.** A partir do 3º nível, você pode gastar 2 PM para gerar uma aura de 9m a partir de você com duração sustentada.\n\n A aura emite uma tumular luz cerúlea e tênue. Além disso, você e os aliados dentro da aura somam seu Carisma nas rolagens de dano.",
+                "max": "",
+                "id": "-OeP21k41hxENkXHNrW4"
+            },
+            {
+                "name": "repeating_abilities_-OeP36qIdPNVSkaSdnMi_nameability",
+                "current": "Conjurador Maldito",
+                "max": "",
+                "id": "-OeP39vYURtbj4XNOOd4"
+            },
+            {
+                "name": "repeating_abilities_-OeP36qIdPNVSkaSdnMi_abilitydescription",
+                "current": " Você pode lançar magias de 1º e 2º círculo que sejam de Adivinhação, Convocação, Necromancia ou Transmutação. Você aprende um número de magias que pertença a essas escolas igual ao seu valor de Carisma. Uma vez por aventura, você pode trocar as magias aprendidas por novas com uma hora de meditação. Para todos os efeitos, essas são magias divinas.\n\nSeu atributo-chave para lançar magias é Sabedoria e o poder Orar lhe permite aprender magias de 1º e 2º círculo que pertençam a essas escolas.",
+                "max": "",
+                "id": "-OeP3CMgQOx62-2ZqHms"
+            },
+            {
+                "name": "repeating_powers_-OeP3PZPnSEZXCXwR8mD_namepower",
+                "current": "Nv 2: Vindificação 3PMs +3/+3d8",
+                "max": "",
+                "id": "-OeP3W9J7uVf28TpWEo5"
+            },
+            {
+                "name": "repeating_powers_-OeP3PZPnSEZXCXwR8mD_powerdescription",
+                "current": "*Julgamento Divino*\nVocê pode gastar 2 PM para marcar um inimigo que tenha causado dano a você ou a seus aliados na cena. Você recebe +1 em testes de ataque e +1d8 em rolagens de dano contra o inimigo escolhido, mas sofre –5 em testes de ataque contra quaisquer outros alvos. No 5º nível, e a cada cinco níveis seguintes, você pode pagar +1 PM para aumentar o bônus de ataque em +1 e o bônus de dano em +1d8. O efeito termina caso o alvo fique inconsciente.",
+                "max": "",
+                "id": "-OeP3zduZ4XxHU0gBdXG"
+            },
+            {
+                "name": "repeating_powers_-OeP4Or1DK95a0k1qGZj_namepower",
+                "current": "Nv 3: Mira Apurada",
+                "max": "",
+                "id": "-OeP4RrLaBqaHpXT2VwK"
+            },
+            {
+                "name": "repeating_powers_-OeP4Or1DK95a0k1qGZj_powerdescription",
+                "current": "Quando usa a ação mirar, você recebe +2 em testes de ataque e na margem de ameaça com ataques à distância até o fim do turno. Pré-requisitos: Sab 1, Disparo Preciso.",
+                "max": "",
+                "id": "-OeP4T1zIMvwWlKecphT"
+            },
+            {
+                "name": "repeating_powers_-OeP4hzRMO5L5UYCz2Mw_namepower",
+                "current": "Nv 4: Disparo Duplo",
+                "max": "",
+                "id": "-OeP4mQusuP7R5ZNB0b4"
+            },
+            {
+                "name": "repeating_powers_-OeP4hzRMO5L5UYCz2Mw_powerdescription",
+                "current": "Você pode gastar 2 flechas ao atacar com um arco. Se acertar, faz duas rolagens de dano contra o mesmo alvo — mas só multiplica uma em caso de acerto crítico. Se fizer isso, recebe –2 em todos os seus testes de ataque até o início do seu próximo turno. Pré-requisitos: Des 2, Disparo Preiciso.",
+                "max": "",
+                "id": "-OeP4qyJ8mYgf63DFF0-"
+            },
+            {
+                "name": "repeating_powers_-OeP5FsTg8ACIYq1BuMy_namepower",
+                "current": "Nv 5: Aumento de Inteligência",
+                "max": "",
+                "id": "-OeP5KQbGV859uWh3IZ2"
+            },
+            {
+                "name": "intimidacao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OeP5MeGwXjfz-cm6Olu"
+            },
+            {
+                "name": "repeating_powers_-OeP5U9dbBXuJbnhwjG7_namepower",
+                "current": "Nv 6: Aura Poderosa",
+                "max": "",
+                "id": "-OeP5Wf9buneRr5F_ohD"
+            },
+            {
+                "name": "repeating_powers_-OeP5XFjktO0Knt7pEve_namepower",
+                "current": "Nv 7: Aura Gravitacional",
+                "max": "",
+                "id": "-OeP5YuhL7XpwbKt8FqE"
+            },
+            {
+                "name": "repeating_powers_-OeP5XFjktO0Knt7pEve_powerdescription",
+                "current": " Enquanto sua aura estiver ativa, todo inimigo dentro dela fica lento. Pré-requisito: 6º nível de paladino.",
+                "max": "",
+                "id": "-OeP5d_oMKRQKd3pRvWl"
+            },
+            {
+                "name": "repeating_powers_-OeP5ievxGfTUEMxN6Qw_namepower",
+                "current": "nv 8: Alma de Aventureiro (Arqueiro)",
+                "max": "",
+                "id": "-OeP5kNcKo0BqQcpWhQx"
+            },
+            {
+                "name": "repeating_powers_-OeP5ievxGfTUEMxN6Qw_powerdescription",
+                "current": "Se estiver usando uma arma de ataque à distância, você soma sua Sabedoria em rolagens de dano (limitado pelo seu nível [[floor(@{charnivel}/4)]] ). Pré-requisito: Sab 1.",
+                "max": "",
+                "id": "-OeP6PsfbkAFV5YVvQWP"
+            },
+            {
+                "name": "repeating_powers_-OeP6q39M186i0X8yOwU_namepower",
+                "current": "Nv 9: estilo de Disparo",
+                "max": "",
+                "id": "-OeP6sQrk7AhipAJEzeV"
+            },
+            {
+                "name": "repeating_powers_-OeP77tCeN2Y6xkRpC3x_namepower",
+                "current": "Nv 10: Inventário Organizado",
+                "max": "",
+                "id": "-OeP7IBYWQgjkL1OxHcD"
+            },
+            {
+                "name": "repeating_powers_-OeP77tCeN2Y6xkRpC3x_powerdescription",
+                "current": "Você soma sua Inteligência no limite de espaços que pode carregar. Para você, itens muito leves ou pequenos, que normalmente ocupam meio espaço, em vez disso ocupam 1/4 de espaço. Pré-requisito: Int 1.",
+                "max": "",
+                "id": "-OeP7W2nZTCmNno47zzU"
+            },
+            {
+                "name": "repeating_equipment_-OeP7XilJ7Z6k5Kviu5l_equipname",
+                "current": "Inventário Organizado",
+                "max": "",
+                "id": "-OeP7_JPyyZ2kT0P0R3C"
+            },
+            {
+                "name": "repeating_equipment_-OeP7XilJ7Z6k5Kviu5l_equipweight",
+                "current": "-3",
+                "max": "",
+                "id": "-OeP7a4oAAWmX6xWLE34"
+            },
+            {
+                "name": "repeating_powers_-OeP7me6FyBOBTAOFAIC_namepower",
+                "current": "Nv 11: Temperança",
+                "max": "",
+                "id": "-OeP7pzVKKFhexDdOIzr"
+            },
+            {
+                "name": "repeating_powers_-OeP7me6FyBOBTAOFAIC_powerdescription",
+                "current": "*Virtude Paladinesca*\nQuando ingere um alimento, item alquímico ou poção, você consome apenas metade do item. Na prática, cada item desses rende duas “doses” para você.",
+                "max": "",
+                "id": "-OeP87Tvp8oVCSAsACQH"
+            },
+            {
+                "name": "repeating_powers_-OeP8D38SiqZ-MxpYqKv_namepower",
+                "current": "Nv 12: Castidade",
+                "max": "",
+                "id": "-OeP8FMs9qcvrjDFVtqR"
+            },
+            {
+                "name": "repeating_powers_-OeP8D38SiqZ-MxpYqKv_powerdescription",
+                "current": "*Virtude Paladinesca*\nVocê se torna imune a efeitos de encantamento e recebe +5 em testes de Intuição para perceber blefes. ",
+                "max": "",
+                "id": "-OeP8I2WPXabef4QPz8n"
+            },
+            {
+                "name": "intuicaooutros",
+                "current": "5",
+                "max": "",
+                "id": "-OeP8LRbBRFNZA9uiPoF"
+            },
+            {
+                "name": "repeating_powers_-OeP8wZlMH-kCIdNUzCl_namepower",
+                "current": "Nv 13: Precisão Letal",
+                "max": "",
+                "id": "-OeP8zaqtwUVukwYfv1f"
+            },
+            {
+                "name": "repeating_powers_-OeP8wZlMH-kCIdNUzCl_powerdescription",
+                "current": "A margem de ameaça de seus ataques aumenta em +1. Pré-requisito: 11º nível de personagem.",
+                "max": "",
+                "id": "-OeP9-8tSYp70A4rC4Y7"
+            },
+            {
+                "name": "repeating_powers_-OeP9-XTVHAAviA1R1Ah_namepower",
+                "current": "Nv 14: Professoral 2 PM",
+                "max": "",
+                "id": "-OeP94rdgRSWqDTKeVmb"
+            },
+            {
+                "name": "repeating_powers_-OeP9-XTVHAAviA1R1Ah_powerdescription",
+                "current": "Você extrai o potencial dos seus aliados através de lições, uma vez por cena, você pode gastar 2 PM e fazer um teste de Inteligência (CD 15), se passar, concede a um aliado em alcance curto +1 ponto em um atributo a sua escolha até o fim da cena (esse ganho não fornece PV, PM ou perícias adicionais). Pré-requisito: Int 3.",
+                "max": "",
+                "id": "-OeP97JK3K5rFGfz5jSM"
+            },
+            {
+                "name": "repeating_powers_-OeP9IVIjfqBmt4JBGL9_namepower",
+                "current": "Nv 17: Estudar o Adversário",
+                "max": "",
+                "id": "-OeP9LZ453xR6_cf9qP3"
+            },
+            {
+                "name": "repeating_powers_-OeP9IVIjfqBmt4JBGL9_powerdescription",
+                "current": "Na primeira vez na rodada em que erra um ataque, você recebe um bônus cumulativo de +2 em testes de ataque contra o mesmo alvo até o fim da cena. Pré-requisito: Int 1.",
+                "max": "",
+                "id": "-OeP9MWca_PmvyqAzyJB"
+            },
+            {
+                "name": "repeating_powers_-OeP9QKv5tIzlSd6Zje8_namepower",
+                "current": "Nv 16: Arcanista",
+                "max": "",
+                "id": "-OeP9UWlc1uHin6yTdKa"
+            },
+            {
+                "name": "repeating_abilities_-OeP9WUrpqLClulQk5E8_nameability",
+                "current": "== Arcanista 6 ==",
+                "max": "",
+                "id": "-OeP9Yjuwr1D8k41IdDH"
+            },
+            {
+                "name": "repeating_abilities_-OeP9ek6DLpj1liYZ2cb_nameability",
+                "current": "Feiticeiro",
+                "max": "",
+                "id": "-OeP9ghA6d0MRncpmyS2"
+            },
+            {
+                "name": "repeating_abilities_-OeP9ek6DLpj1liYZ2cb_abilitydescription",
+                "current": " Você lança magias através de um poder inato que corre em seu sangue. Escolha uma linhagem como origem de seus poderes (veja a página 39). Você recebe a herança básica da linhagem escolhida.\n\n Você não depende de nenhum item ou estudo, mas sua capacidade de aprender magias é limitada — você aprende uma magia nova a cada nível ímpar (3º, 5º, 7º etc.), em vez de a cada nível. Seu atributo-chave para magias é Carisma.",
+                "max": "",
+                "id": "-OeP9ofS88EccfuiM1SC"
+            },
+            {
+                "name": "repeating_abilities_-OePAELoxci4MJ0BMm4i_nameability",
+                "current": "Linhagem Feérica Básica",
+                "max": "",
+                "id": "-OePAHPUTewhn8WYNkgC"
+            },
+            {
+                "name": "repeating_abilities_-OePAELoxci4MJ0BMm4i_abilitydescription",
+                "current": "Você se torna treinado em Enganação e aprende uma magia de 1º círculo de encantamento ou ilusão, arcana ou divina, a sua escolha.",
+                "max": "",
+                "id": "-OePAPyBndtV3e3y76CN"
+            },
+            {
+                "name": "repeating_spells1_-OePAkNY-bNoy9vF8iRu_namespell",
+                "current": "Perturbação Sombria (L. Feérica Básica)",
+                "max": "",
+                "id": "-OePAoZ-NLwQ5r9ITeRy"
+            },
+            {
+                "name": "enganacao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-OePBJx621JB5H1MDoCa"
+            },
+            {
+                "name": "repeating_abilities_-OePBT0ScZjVuakLwdlc_nameability",
+                "current": "Magias",
+                "max": "",
+                "id": "-OePBU-y-8w0Hhq1H0Kk"
+            },
+            {
+                "name": "repeating_abilities_-OePBT0ScZjVuakLwdlc_abilitydescription",
+                "current": "Você pode lançar magias arcanas de 1º círculo. A cada quatro níveis, pode lançar magias de um círculo maior (2º círculo no 5º nível, 3º círculo no 9º nível e assim por diante).\n\nVocê começa com três magias de 1º círculo. A cada nível, aprende uma magia de qualquer círculo que possa lançar.\n\nSeu atributo-chave para lançar magias é definido pelo seu Caminho (veja acima) e você soma o bônus do atributo-chave no seu total de PM. Veja o Capítulo 4 para as regras de magia.",
+                "max": "",
+                "id": "-OePBavJkksoeCUq5JF_"
+            },
+            {
+                "name": "_reporder_repeating_powers",
+                "current": "-OeP3PZPnSEZXCXwR8mD,-OeP4Or1DK95a0k1qGZj,-OeP4hzRMO5L5UYCz2Mw,-OeP5FsTg8ACIYq1BuMy,-OeP5U9dbBXuJbnhwjG7,-OeP5XFjktO0Knt7pEve,-OeP5ievxGfTUEMxN6Qw,-OeP6q39M186i0X8yOwU,-OeP77tCeN2Y6xkRpC3x,-OeP7me6FyBOBTAOFAIC,-OeP8D38SiqZ-MxpYqKv,-OeP8wZlMH-kCIdNUzCl,-OeP9-XTVHAAviA1R1Ah,-OePBsLonV-xQSeiG6e6,-OeP9QKv5tIzlSd6Zje8,-OeP9IVIjfqBmt4JBGL9,-OePCTNfsLJYVoWLsxJs,-OePCZxParhXK0cTvF84,-OePCbyqqQEHYoAeVFSi,-OePDkl9P7imzNOJFwke,-OePE761EkqyiBuZbaCH,-OePE8zfUkflx5cGYZki,-P65UT-xRnZ7oRMyc1Mu,-OhZAFlK0BudZ-vjN-iO,-OhZAJH9gFa0-J47d5Tc,-OhZCEfjZOZk-LexuIcj,-OhZIgJNIm866LUnn6Il",
+                "max": "",
+                "id": "-OePBrstfisdhzRaSRZn"
+            },
+            {
+                "name": "repeating_powers_-OePBsLonV-xQSeiG6e6_namepower",
+                "current": "Nv 15: Manto de Batalha",
+                "max": "",
+                "id": "-OePBtpUwVk4yALZ7Iox"
+            },
+            {
+                "name": "repeating_powers_-OePBsLonV-xQSeiG6e6_powerdescription",
+                "current": "Você aprende e pode lançar Vestimenta da Fé, e pode usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um clérigo de seu nível. Pré-requisito: 5º nível de paladino.",
+                "max": "",
+                "id": "-OePC7sEzQDetaa91ivL"
+            },
+            {
+                "name": "repeating_powers_-OePCTNfsLJYVoWLsxJs_namepower",
+                "current": "Nv 18: Envolto em Mistério",
+                "max": "",
+                "id": "-OePCXNcbfZbIzSmuqg2"
+            },
+            {
+                "name": "repeating_powers_-OePCTNfsLJYVoWLsxJs_powerdescription",
+                "current": "Sua aparência e postura assombrosas o permitem manipular e assustar pessoas ignorantes ou supersticiosas. O mestre define o que exatamente você pode fazer e quem se encaixa nessa descrição. Como regra geral, você recebe +5 em Enganação e Intimidação contra pessoas não treinadas em Conhecimento ou Misticismo.",
+                "max": "",
+                "id": "-OePCZbB5GOhBiqAaLXb"
+            },
+            {
+                "name": "repeating_powers_-OePCZxParhXK0cTvF84_namepower",
+                "current": "Intimidação (Envolto em Mistério)",
+                "max": "",
+                "id": "-OePCbcsc_RJtaQL_i8s"
+            },
+            {
+                "name": "repeating_powers_-OePCbyqqQEHYoAeVFSi_namepower",
+                "current": "Enganação (Envolto em Mistério)",
+                "max": "",
+                "id": "-OePCdF_zMit9tu7bwx9"
+            },
+            {
+                "name": "repeating_powers_-OePCZxParhXK0cTvF84_powerdescription",
+                "current": "}}\n&{template:t20}{{character=@{Ceres, Filha de Tenebra|character_name}}}{{rollname=Intimidação}}{{theroll=[[1d20+[[@{Ceres, Filha de Tenebra|intimidacaototal} + [Envolto em Mistério] 5]]]]",
+                "max": "",
+                "id": "-OePCu_4WAwKwjST6jmE"
+            },
+            {
+                "name": "repeating_powers_-OePCbyqqQEHYoAeVFSi_powerdescription",
+                "current": "}}\n&{template:t20}{{character=@{Ceres, Filha de Tenebra|character_name}}}{{rollname=Enganação}}{{theroll=[[1d20+[[@{Ceres, Filha de Tenebra|enganacaototal} + [Envolto em Mistério] 5]]]]",
+                "max": "",
+                "id": "-OePD6kpI4w1o8s2_X-I"
+            },
+            {
+                "name": "repeating_powers_-OePDkl9P7imzNOJFwke_namepower",
+                "current": "Nv 19: Familiar Rato",
+                "max": "",
+                "id": "-OePDmUHGS1QoJu89YK8"
+            },
+            {
+                "name": "repeating_powers_-OePDkl9P7imzNOJFwke_powerdescription",
+                "current": "Você pode usar seu atributo-chave em Fortitude, no lugar de Constituição.",
+                "max": "",
+                "id": "-OePE2bk1X8BP4-ac9FL"
+            },
+            {
+                "name": "fortitudeatributo2",
+                "current": "@{car_mod}",
+                "max": "",
+                "id": "-OePE3jaKF7B7zWr_9hN"
+            },
+            {
+                "name": "repeating_powers_-OePE761EkqyiBuZbaCH_namepower",
+                "current": "Nv 20: Ginete",
+                "max": "",
+                "id": "-OePE8mrLBuH_Si94NWF"
+            },
+            {
+                "name": "repeating_powers_-OePE8zfUkflx5cGYZki_namepower",
+                "current": "Nv 21: Herança Feérica Aprimorada",
+                "max": "",
+                "id": "-OePEBlxqe6QHY3HeOos"
+            },
+            {
+                "name": "repeating_powers_-OePE761EkqyiBuZbaCH_powerdescription",
+                "current": "Você passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano. Além disso, não sofre penalidades para atacar à distância ou lançar magias quando montado. Pré-requisito: treinado em Cavalgar.",
+                "max": "",
+                "id": "-OePF0ux0QSGb5tT_6_z"
+            },
+            {
+                "name": "repeating_powers_-OePE8zfUkflx5cGYZki_powerdescription",
+                "current": "A CD para resistir a suas magias de encantamento e ilusão aumenta em +2 e suas magias dessas escolas custam –1 PM.",
+                "max": "",
+                "id": "-OePF7-fRSKP58t0X_3x"
+            },
+            {
+                "name": "repeating_spells2_-OePFctjZsO9EtehIffj_namespell",
+                "current": "Manto de Batalha (vestimenta da Fé)",
+                "max": "",
+                "id": "-OePFjNoZimPnAS4iwch"
+            },
+            {
+                "name": "ts",
+                "current": "100",
+                "max": "",
+                "id": "-OePGOLpDEbDy8jF3AQy"
+            },
+            {
+                "name": "repeating_powers_-OhZAFlK0BudZ-vjN-iO_namepower",
+                "current": "Itens",
+                "max": "",
+                "id": "-OhZAJ6SPl8lH1byZuvz"
+            },
+            {
+                "name": "repeating_powers_-OhZAJH9gFa0-J47d5Tc_powerdescription",
+                "current": "A queda da cidade-estado de Lenórienn é bem conhecida. Contudo, nem todos sabem sobre o último rei élfico e seu arco encantado.\n\nNo coração da grande tragédia élfica, destaca-se a figura imponente do Rei Khinlanas. Orgulhoso e intransigente, portava-se um como símbolo vivo da superioridade élfica, governando com políticas de isolamento absoluto.\n\nA crença de Khinlanas na perfeição de seu próprio povo se tornou um muro, separando Lenórienn do restante de Lamnor, até mesmo de aliados em potencial. Mesmo quando a Aliança Negra marchou sobre o continente, liderada pelo cruel Thwor Khoshkothruk, o altivo Khinlanas se recusou a buscar ajuda das “raças inferiores”.\n\nA captura de sua filha Tanya pelas mãos do líder bugbear deveria ter sido um alerta, mas seu orgulho inabalável o manteve obstinado. Enquanto as torres delicadas de Lenórienn ardiam, nenhum reforço humano veio em socorro. O destino da cidade foi selado, sangue élfico regou as ruínas.\n\nQuanto a Khinlanas, seu cadáver acabou transformado em parte de um trono para o general bugbear. A lenda, no entanto, não termina com sua morte. Seu arco pessoal sagrado, ofertado pela própria Glórienn, acabaria resgatado por aventureiros.\n\nFeito de madeira verde-oliva e banhado em séculos de magia, ficaria conhecido como Vingança de Khinlanas. Um artefato que evoca a arrogância do monarca, mas também uma promessa de justiça para os elfos.\n\nDiz-se que o arco contém a fúria reprimida de Khinlanas, amplificando a força do portador, especialmente se for elfo ou devoto de Glórienn. Em batalha, seu poder é nutrido pela determinação do arqueiro e, paradoxalmente, pela fama — ou infâmia — que o acompanha.\n\nVingança de Khinlanas é um **arco longo atroz preciso pungente magnífico**. Se você for **elfo** e/ou devoto de Glórienn, recebe um bônus adicional cumulativo de **+1 em testes de ataque e rolagens de dano** (ou seja, +2 se for ambos). Além disso, por pertencer ao rei de uma raça orgulhosa, reage à personalidade de seu portador: você **soma seu Carisma ao dano.**",
+                "max": "",
+                "id": "-OhZALykqHxzU5gtT74I"
+            },
+            {
+                "name": "repeating_powers_-OhZAJH9gFa0-J47d5Tc_namepower",
+                "current": "A Vingança de Khinlanas",
+                "max": "",
+                "id": "-OhZAOiXp9GkEV4Gk-5y"
+            },
+            {
+                "name": "repeating_equipment_-OhZAVOpLB-K0Xtq6oSx_equipname",
+                "current": "A Vingança de Khinlanas",
+                "max": "",
+                "id": "-OhZAccbmoE2uth3UL5y"
+            },
+            {
+                "name": "repeating_attacks_-OhZActZJOCjS1WmNAT7_nomeataque",
+                "current": "A Vingança de KhinLanas",
+                "max": "",
+                "id": "-OhZAjbSZJ0iQrM5n2bI"
+            },
+            {
+                "name": "repeating_attacks_-OhZActZJOCjS1WmNAT7_bonusataque",
+                "current": "4+2",
+                "max": "",
+                "id": "-OhZAkArhnYY8VhrLVdD"
+            },
+            {
+                "name": "repeating_attacks_-OhZActZJOCjS1WmNAT7_danoextraataque",
+                "current": "4 + @{for_mod} + @{des_mod} + @{sab_mod} + @{car_mod} ",
+                "max": "",
+                "id": "-OhZAkY6vrZmHh_MT5PD"
+            },
+            {
+                "name": "repeating_attacks_-OhZActZJOCjS1WmNAT7_ataquepericia",
+                "current": "@{pontariatotal}",
+                "max": "",
+                "id": "-OhZAl24AJ4AmAJV-4Yp"
+            },
+            {
+                "name": "repeating_attacks_-OhZActZJOCjS1WmNAT7_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-OhZAmayktEANn_r_RI-"
+            },
+            {
+                "name": "repeating_attacks_-OhZActZJOCjS1WmNAT7_ataquedescricao",
+                "current": "+ @{for_mod} + @{des_mod} + @{sab_mod} + @{car_mod} ",
+                "max": "",
+                "id": "-OhZB56MxtFNgy2Qw-nB"
+            },
+            {
+                "name": "repeating_attacks_-OhZActZJOCjS1WmNAT7_margemcriticoataque",
+                "current": "18",
+                "max": "",
+                "id": "-OhZBPBqksJoNBDi1PhO"
+            },
+            {
+                "name": "repeating_attacks_-OhZActZJOCjS1WmNAT7_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-OhZBPsReQkZo6xVgTN_"
+            },
+            {
+                "name": "repeating_attacks_-OhZActZJOCjS1WmNAT7_danocriticoataque",
+                "current": "d8 + d8 + d8",
+                "max": "",
+                "id": "-OhZBPuI5fCYrdzQqDVr"
+            },
+            {
+                "name": "repeating_attacks_-OhZActZJOCjS1WmNAT7_danoataque",
+                "current": "d8",
+                "max": "",
+                "id": "-OhZBVdeYBzkY8K1h_kR"
+            },
+            {
+                "name": "repeating_equipment_-OhZAVOpLB-K0Xtq6oSx_equipweight",
+                "current": "2",
+                "max": "",
+                "id": "-OhZC01hE1hnzjtg2aHA"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "19",
+                "max": "",
+                "id": "-OhZC2V4Y0zd0EoD-zYY"
+            },
+            {
+                "name": "repeating_powers_-OhZCEfjZOZk-LexuIcj_namepower",
+                "current": "Anel do Sustento",
+                "max": "",
+                "id": "-OhZCGox12CqJr8WXjRJ"
+            },
+            {
+                "name": "repeating_powers_-OhZCEfjZOZk-LexuIcj_powerdescription",
+                "current": "Você não precisa comer\nou beber e precisa dormir apenas duas horas por\nnoite para descansar. Os efeitos do anel só se ativam\napós uma semana de uso.",
+                "max": "",
+                "id": "-OhZCHvw0xk3D7jP2Eqz"
+            },
+            {
+                "name": "repeating_spells2_-OhZCxGVN-kuIRQU-17Z_namespell",
+                "current": "Emular Magia (Corruptora)",
+                "max": "",
+                "id": "-OhZD-CUG7Jz6l3KUsuo"
+            },
+            {
+                "name": "repeating_equipment_-OhZIcvqUYtlR6b9g0Ad_equipname",
+                "current": "Vestido Noturno dedicado a Tenebra",
+                "max": "",
+                "id": "-OhZIewBh8wrl7ESPKnH"
+            },
+            {
+                "name": "repeating_equipment_-OhZIcvqUYtlR6b9g0Ad_equipweight",
+                "current": "0",
+                "max": "",
+                "id": "-OhZIg5HixiJ6nb7IsWa"
+            },
+            {
+                "name": "repeating_powers_-OhZIgJNIm866LUnn6Il_namepower",
+                "current": "Vestido Noturno",
+                "max": "",
+                "id": "-OhZIi4cWUCxMZFxQGfk"
+            },
+            {
+                "name": "repeating_powers_-OhZIgJNIm866LUnn6Il_powerdescription",
+                "current": "*Item Litúrgico de Tenebra*\nEste vestido negro possui pequenos diamantes costurados em seu tecido, que cintilam como as estrelas do céu noturno. Conta como uma veste de seda aprimorada cravejada de gemas, fornecendo +2 em Enganação e Reflexos.\n\nSe você for um devoto de Tenebra e vestir este item, pode gastar uma ação padrão e 5 PM para ficar invisível até o fim da cena (recebe camuflagem total e +10 em testes de Furtividade contra ouvir, e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques). Esse efeito termina se você fizer uma ação hostil direta contra uma criatura (para mais detalhes, veja a magia Invisibilidade).\n\nAcessório médio, preço T$ 21.000.",
+                "max": "",
+                "id": "-OhZIl04-O4m9JdKyO9-"
+            },
+            {
+                "name": "repeating_equipment_-Oifsa30aLtpLkLiHvFa_equipname",
+                "current": "Anel do sustento",
+                "max": "",
+                "id": "-Oifsd-VW7Kiww0gkaqn"
+            },
+            {
+                "name": "repeating_equipment_-Oifsa30aLtpLkLiHvFa_equipweight",
+                "current": "0.5",
+                "max": "",
+                "id": "-Oifse-k4dUQrozWBXLQ"
+            },
+            {
+                "name": "repeating_equipment_-OifsfFgZD8DkGJOeJJ0_equipname",
+                "current": "Coroa Magestosa",
+                "max": "",
+                "id": "-Oifsh5l-wbGLoX-3j4c"
+            },
+            {
+                "name": "repeating_equipment_-OifsfFgZD8DkGJOeJJ0_equipweight",
+                "current": "1",
+                "max": "",
+                "id": "-Oift3B2QeOmQFEmU_gQ"
+            },
+            {
+                "name": "repeating_equipment_-OiftLHZLQQTe4zgK5Lk_equipname",
+                "current": "Caveira Maldita",
+                "max": "",
+                "id": "-OiftN4-Mzx63tzVODJJ"
+            },
+            {
+                "name": "repeating_equipment_-OiftLHZLQQTe4zgK5Lk_equipweight",
+                "current": "1",
+                "max": "",
+                "id": "-OiftNvJnUGFy7kn3tBS"
+            },
+            {
+                "name": "enganacaooutros",
+                "current": "2",
+                "max": "",
+                "id": "-OifudCDcyEWeHJA5nDo"
+            },
+            {
+                "name": "fortitudeoutros",
+                "current": "1",
+                "max": "",
+                "id": "-Oifuf5xX3lqzFeQt8jA"
+            },
+            {
+                "name": "armadura1",
+                "current": "Armadura",
+                "max": "",
+                "id": "-OifvX2IqiXLX1twd899"
+            },
+            {
+                "name": "armadura2",
+                "current": "Caveira Maldita",
+                "max": "",
+                "id": "-OifvYtn88RLAYZKteLk"
+            },
+            {
+                "name": "armaduradefesa2",
+                "current": "2",
+                "max": "",
+                "id": "-OifvZUHNNx0VQRPppOV"
+            },
+            {
+                "name": "repeating_equipment_-OifwnZzHNpH0HCeij6P_equipname",
+                "current": "Infligir Ferimentos 7d8+7",
+                "max": "",
+                "id": "-Oifwqx1rOcgOubtl_RL"
+            },
+            {
+                "name": "repeating_equipment_-OifwnZzHNpH0HCeij6P_equipquantity",
+                "current": "5",
+                "max": "",
+                "id": "-OifwrTDcp7GoWOGXfkX"
+            },
+            {
+                "name": "repeating_equipment_-OifwnZzHNpH0HCeij6P_equipweight",
+                "current": "0.5",
+                "max": "",
+                "id": "-OifwseJn5t5hh_y7CfQ"
+            },
+            {
+                "name": "repeating_equipment_-OifxBuHXP-Dr7SR0vDI_equipname",
+                "current": "Liquor de Wynna (3d4+3)",
+                "max": "",
+                "id": "-OifxHKaY6BVGq2oBuPq"
+            },
+            {
+                "name": "repeating_equipment_-OifxBuHXP-Dr7SR0vDI_equipweight",
+                "current": "0.5",
+                "max": "",
+                "id": "-OifxIGSdEXMpg-nfCfQ"
+            },
+            {
+                "name": "repeating_equipment_-OifxBuHXP-Dr7SR0vDI_equipquantity",
+                "current": "11/2",
+                "max": "",
+                "id": "-OifxIxMKAVdbEsvsQ9A"
+            },
+            {
+                "name": "repeating_equipment_-OifxtJx0qNJWdX0r8XY_equipquantity",
+                "current": "18/2",
+                "max": "",
+                "id": "-Oifxtt_dBFC2p50JN3N"
+            },
+            {
+                "name": "repeating_equipment_-OifxtJx0qNJWdX0r8XY_equipname",
+                "current": "Vitalidade Fantasma 7d10",
+                "max": "",
+                "id": "-OifxxlBZ9Llw4cK3HoI"
+            },
+            {
+                "name": "repeating_equipment_-OifxtJx0qNJWdX0r8XY_equipweight",
+                "current": "0.5",
+                "max": "",
+                "id": "-OifxyQP2eaK82UaC_vw"
+            },
+            {
+                "name": "repeating_equipment_-OifyT8Tck7tqLYNZHdN_equipname",
+                "current": "arma Mágica +3/+3 +2d6",
+                "max": "",
+                "id": "-OifyXLpcRxsGiliplDJ"
+            },
+            {
+                "name": "repeating_equipment_-OifyT8Tck7tqLYNZHdN_equipquantity",
+                "current": "10",
+                "max": "",
+                "id": "-OifyXsJ4qlE5Zlhou1C"
+            },
+            {
+                "name": "repeating_equipment_-OifyT8Tck7tqLYNZHdN_equipweight",
+                "current": "0.5",
+                "max": "",
+                "id": "-OifyYeZ21aLBBfYIpBr"
+            },
+            {
+                "name": "repeating_equipment_-OifzAXHWK08D8zBjaGR_equipquantity",
+                "current": "19/2",
+                "max": "",
+                "id": "-OifzB2jUiDWJguE5lc6"
+            },
+            {
+                "name": "repeating_equipment_-OifzAXHWK08D8zBjaGR_equipname",
+                "current": "Invisibilidade (Cena)",
+                "max": "",
+                "id": "-OifzDuB6B7bOxEiGUZZ"
+            },
+            {
+                "name": "repeating_equipment_-OifzAXHWK08D8zBjaGR_equipweight",
+                "current": "0.5",
+                "max": "",
+                "id": "-OifzEfrMDzbrDE78BFR"
+            },
+            {
+                "name": "repeating_equipment_-OifzWGqfAaoTJD3pjCb_equipquantity",
+                "current": "10",
+                "max": "",
+                "id": "-OifzWkpTvc4Ciq_tIv2"
+            },
+            {
+                "name": "repeating_equipment_-OifzWGqfAaoTJD3pjCb_equipname",
+                "current": "Pele de Pedra RD 10",
+                "max": "",
+                "id": "-OifzZHTJEG3hFaBbw2s"
+            },
+            {
+                "name": "repeating_equipment_-OifzWGqfAaoTJD3pjCb_equipweight",
+                "current": "0.5",
+                "max": "",
+                "id": "-Oifz_EFpqD4SydwIbpW"
+            },
+            {
+                "name": "repeating_equipment_-Oig-aaKsnbh2tD9Eajp_equipquantity",
+                "current": "10",
+                "max": "",
+                "id": "-Oig-b34Br2DTCJqzlvI"
+            },
+            {
+                "name": "repeating_equipment_-Oig-aaKsnbh2tD9Eajp_equipname",
+                "current": "Mente Divina",
+                "max": "",
+                "id": "-Oig-dF60Gofr7g8Q3E1"
+            },
+            {
+                "name": "repeating_equipment_-Oig-aaKsnbh2tD9Eajp_equipweight",
+                "current": "0.5",
+                "max": "",
+                "id": "-Oig-e60R3W3p2kOxbUH"
+            },
+            {
+                "name": "repeating_equipment_-Oig-eHIOUqRtd6IP6ey_equipquantity",
+                "current": "10",
+                "max": "",
+                "id": "-Oig-eyxmT8SZ9UsGwmc"
+            },
+            {
+                "name": "repeating_equipment_-Oig-eHIOUqRtd6IP6ey_equipname",
+                "current": "Físico Divino",
+                "max": "",
+                "id": "-Oig-gb9qtjbmGp9yAU_"
+            },
+            {
+                "name": "repeating_equipment_-Oig-eHIOUqRtd6IP6ey_equipweight",
+                "current": "0.5",
+                "max": "",
+                "id": "-Oig-h_1o9ep-kObhc_G"
+            },
+            {
+                "name": "repeating_equipment_-Oig-kaGImONXMqSJaB9_equipname",
+                "current": "Mochila de Carga+",
+                "max": "",
+                "id": "-Oig-nZos8W6gPuBzv1C"
+            },
+            {
+                "name": "repeating_equipment_-Oig-kaGImONXMqSJaB9_equipweight",
+                "current": "-20",
+                "max": "",
+                "id": "-Oig-oRoJNcl39SMRoa3"
+            },
+            {
+                "name": "repeating_equipment_-Oig1ZMiPrP1LxhyxH4Y_equipquantity",
+                "current": "2",
+                "max": "",
+                "id": "-Oig1Ztecr_nhsxUpFiG"
+            },
+            {
+                "name": "repeating_equipment_-Oig1ZMiPrP1LxhyxH4Y_equipname",
+                "current": "Visãoda Verdade",
+                "max": "",
+                "id": "-Oig1aO1LiBZ0O_z956b"
+            },
+            {
+                "name": "repeating_equipment_-Oig1ZMiPrP1LxhyxH4Y_equipweight",
+                "current": "0.5",
+                "max": "",
+                "id": "-Oig1b1hLQgLehv0Pyo7"
+            },
+            {
+                "name": "_reporder_repeating_equipment",
+                "current": "-OeP7XilJ7Z6k5Kviu5l,-OhZAVOpLB-K0Xtq6oSx,-OhZIcvqUYtlR6b9g0Ad,-Oifsa30aLtpLkLiHvFa,-OifsfFgZD8DkGJOeJJ0,-OiftLHZLQQTe4zgK5Lk,-OifwnZzHNpH0HCeij6P,-OifxBuHXP-Dr7SR0vDI,-OifxtJx0qNJWdX0r8XY,-OifyT8Tck7tqLYNZHdN,-OifzAXHWK08D8zBjaGR,-OifzWGqfAaoTJD3pjCb,-Oig-aaKsnbh2tD9Eajp,-Oig-eHIOUqRtd6IP6ey,-Oig1ZMiPrP1LxhyxH4Y,-Oig-kaGImONXMqSJaB9",
+                "max": "",
+                "id": "-Oig1bSvu_0eVOtoLyAm"
+            },
+            {
+                "name": "repeating_equipment_-Oig2FlkLXQDmTAzcwKz_equipquantity",
+                "current": "5",
+                "max": "",
+                "id": "-Oig2GJYHOm1KPHDrAIa"
+            },
+            {
+                "name": "repeating_equipment_-Oig2FlkLXQDmTAzcwKz_equipname",
+                "current": "Crânio Voador 8d8+8",
+                "max": "",
+                "id": "-Oig2IkuhuMQd1ZaAsbR"
+            },
+            {
+                "name": "repeating_equipment_-Oig2vI8TAQm0WhzD2fZ_equipquantity",
+                "current": "5",
+                "max": "",
+                "id": "-Oig2vqOwdt-SCvTyXf8"
+            },
+            {
+                "name": "repeating_equipment_-Oig2vI8TAQm0WhzD2fZ_equipname",
+                "current": "Bola de Fogo 7d6 cena",
+                "max": "",
+                "id": "-Oig2y340ZDtyiwguvY4"
+            },
+            {
+                "name": "furtividadeoutros",
+                "current": "10",
+                "max": "",
+                "id": "-OiiKRHrXC9WV8FK46M2"
+            },
+            {
+                "name": "repeating_equipment_-Ojqkr6gVtAmR4PWki9w_equipname",
+                "current": "Espelho da Oposição",
+                "max": "",
+                "id": "-Ojqku1Q0qy2xsBaoqBg"
+            },
+            {
+                "name": "repeating_equipment_-OjqlxOBzRFgYKjp7MU0_equipname",
+                "current": "Kopesh Tumular",
+                "max": "",
+                "id": "-OjqlzmxRALke_nFbkw0"
+            },
+            {
+                "name": "to",
+                "current": "8800",
+                "max": "",
+                "id": "-Ojqn3y55v0LGOTv-kHI"
+            },
+            {
+                "name": "lutaatributo2",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-Ojs-528hiyQzM8JxE_M"
+            },
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-P3dXXsSRXCIxuVkw_LK"
+            },
+            {
+                "name": "for_mod",
+                "current": 1,
+                "max": "",
+                "id": "-P3dXXsaZvjjxi05VO7a"
+            },
+            {
+                "name": "des_mod",
+                "current": 4,
+                "max": "",
+                "id": "-P3dXXscowpb8hf1n3ja"
+            },
+            {
+                "name": "con_mod",
+                "current": -2,
+                "max": "",
+                "id": "-P3dXXscowpb8hf1n3jb"
+            },
+            {
+                "name": "int_mod",
+                "current": 3,
+                "max": "",
+                "id": "-P3dXXsdjav7YOB-gO7C"
+            },
+            {
+                "name": "sab_mod",
+                "current": 3,
+                "max": "",
+                "id": "-P3dXXsdjav7YOB-gO7D"
+            },
+            {
+                "name": "car_mod",
+                "current": 9,
+                "max": "",
+                "id": "-P3dXXse5qBsyhtgCTJr"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 6,
+                "max": "",
+                "id": "-P3dXXsf10vkh9u1fLgG"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 0,
+                "max": "",
+                "id": "-P3dXXsf10vkh9u1fLgH"
+            },
+            {
+                "name": "defesatotal",
+                "current": 32,
+                "max": "",
+                "id": "-P3dXXsg9DjUAkJWh3Xg"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-P3dXXshkkcNUQgXdo52"
+            },
+            {
+                "name": "carga",
+                "current": "26 kg",
+                "max": "",
+                "id": "-P3dXXsiRVvTbZgA632-"
+            },
+            {
+                "name": "repeating_attacks_-P3dYk3AV6e8cYiMJ552_nomeataque",
+                "current": "Drenar Sangue",
+                "max": "",
+                "id": "-P3dYovUbV-8DRsXWYvA"
+            },
+            {
+                "name": "repeating_attacks_-P3dYk3AV6e8cYiMJ552_multiplicadorcriticoataque",
+                "current": "1",
+                "max": "",
+                "id": "-P3dYpNoh2evw5zbHxyt"
+            },
+            {
+                "name": "repeating_attacks_-P3dYk3AV6e8cYiMJ552_danocriticoataque",
+                "current": "10d6",
+                "max": "",
+                "id": "-P3dYpPeJeNYk7zpkEcC"
+            },
+            {
+                "name": "repeating_attacks_-P3dYk3AV6e8cYiMJ552_ataquedescricao",
+                "current": "Sucesso automático. Requer Agarrando",
+                "max": "",
+                "id": "-P3dYwO_bFadRm1_BcZC"
+            },
+            {
+                "name": "repeating_attacks_-P3dYk3AV6e8cYiMJ552_danoataque",
+                "current": "10d6",
+                "max": "",
+                "id": "-P3dYyMNwwhsZ-ERY3IU"
+            },
+            {
+                "name": "repeating_attacks_-P3dZXTlJqWanRoKBEqB_nomeataque",
+                "current": "Mira Apurada:: A Vingança de KhinLanas",
+                "max": "",
+                "id": "-P3dZZ2gAXpQ0_MzBKc7"
+            },
+            {
+                "name": "repeating_attacks_-P3dZXTlJqWanRoKBEqB_bonusataque",
+                "current": "4+2+[Mira Apurada] 2",
+                "max": "",
+                "id": "-P3dZclLDMSJS779_oWI"
+            },
+            {
+                "name": "repeating_attacks_-P3dZXTlJqWanRoKBEqB_margemcriticoataque",
+                "current": "16",
+                "max": "",
+                "id": "-P3dZdVkui5QKqN7ln30"
+            },
+            {
+                "name": "repeating_attacks_-P3dZXTlJqWanRoKBEqB_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P3dZeFf5qFpUNcjcXZo"
+            },
+            {
+                "name": "repeating_attacks_-P3dZXTlJqWanRoKBEqB_danocriticoataque",
+                "current": "d8 + d8 + d8",
+                "max": "",
+                "id": "-P3dZeHLpXrXaneg9_yX"
+            },
+            {
+                "name": "repeating_attacks_-P3dZXTlJqWanRoKBEqB_danoataque",
+                "current": "d8",
+                "max": "",
+                "id": "-P3dZf_tvA6WgKETuvSl"
+            },
+            {
+                "name": "repeating_attacks_-P3dZXTlJqWanRoKBEqB_danoextraataque",
+                "current": "4 + @{for_mod} + @{des_mod} + @{sab_mod} + @{car_mod} ",
+                "max": "",
+                "id": "-P3dZmZSW__wKX8RcAP5"
+            },
+            {
+                "name": "repeating_attacks_-P3dZXTlJqWanRoKBEqB_ataquepericia",
+                "current": "@{pontariatotal}",
+                "max": "",
+                "id": "-P3dZoAIBGUS2UmxflUL"
+            },
+            {
+                "name": "repeating_attacks_-P3dZXTlJqWanRoKBEqB_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P3dZoca4KrB-XSLgcbe"
+            },
+            {
+                "name": "_reporder_repeating_attacks",
+                "current": "-OhZActZJOCjS1WmNAT7,-P3dZXTlJqWanRoKBEqB,-P3dYk3AV6e8cYiMJ552",
+                "max": "",
+                "id": "-P3dZxzv-VJmAqdUYFHi"
+            },
+            {
+                "name": "repeating_attacks_-P3dZHvs-HpZ9BDCAEDZ_nomeataque",
+                "current": "Disparo Duplo:: A Vingança de KhinLanas",
+                "max": "",
+                "id": "-P3d_IwqueYcJ-WyzRaJ"
+            },
+            {
+                "name": "repeating_attacks_-P3dZHvs-HpZ9BDCAEDZ_bonusataque",
+                "current": "4+2- [Disparo Duplo] 2",
+                "max": "",
+                "id": "-P3d_RZ9tus3_X10GH9T"
+            },
+            {
+                "name": "repeating_attacks_-P3dZHvs-HpZ9BDCAEDZ_danoataque",
+                "current": "d8",
+                "max": "",
+                "id": "-P3d_T3BGbFjShshitig"
+            },
+            {
+                "name": "repeating_attacks_-P3dZHvs-HpZ9BDCAEDZ_danocriticoataque",
+                "current": "d8 + d8 + d8",
+                "max": "",
+                "id": "-P3d_T58j5HfGPpTp4vp"
+            },
+            {
+                "name": "repeating_attacks_-P3dZHvs-HpZ9BDCAEDZ_danoextraataque",
+                "current": "4 + @{for_mod} + @{des_mod} + @{sab_mod} + @{car_mod}  + [segunda flecha] d8 + 4 + @{des_mod} + @{for_mod} + @{des_mod} + @{sab_mod} + @{car_mod} ",
+                "max": "",
+                "id": "-P3d__9ImevNH5Iu5RP_"
+            },
+            {
+                "name": "repeating_attacks_-P3dZHvs-HpZ9BDCAEDZ_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P3d__x8Y1-RKQrlXtse"
+            },
+            {
+                "name": "repeating_attacks_-P3dZHvs-HpZ9BDCAEDZ_margemcriticoataque",
+                "current": "18",
+                "max": "",
+                "id": "-P3d_bAp0klhIoV2D5G0"
+            },
+            {
+                "name": "repeating_attacks_-P3dZnEt58eQIJH4Nl5N_nomeataque",
+                "current": "Disparo Duplo + Mira Apurada:: A Vingança de KhinLanas",
+                "max": "",
+                "id": "-P3d_sCmVK5hBlfQHBNf"
+            },
+            {
+                "name": "repeating_attacks_-P3dZnEt58eQIJH4Nl5N_bonusataque",
+                "current": "4+2+[Mira Apurada] 2 - [Disparo Duplo] 2",
+                "max": "",
+                "id": "-P3d_zJ7Lfnt9JWzfPj2"
+            },
+            {
+                "name": "repeating_attacks_-P3dZnEt58eQIJH4Nl5N_danoataque",
+                "current": "d8",
+                "max": "",
+                "id": "-P3da-jBvO8QKLErefC_"
+            },
+            {
+                "name": "repeating_attacks_-P3dZnEt58eQIJH4Nl5N_danocriticoataque",
+                "current": "d8 + d8 + d8",
+                "max": "",
+                "id": "-P3da-kzYqLe9_1ndKOw"
+            },
+            {
+                "name": "repeating_attacks_-P3dZnEt58eQIJH4Nl5N_danoextraataque",
+                "current": "4 + @{for_mod} + @{des_mod} + @{sab_mod} + @{car_mod}  + [Segundo Tiro] d8 + 4 + @{des_mod} + @{for_mod} + @{des_mod} + @{sab_mod} + @{car_mod} ",
+                "max": "",
+                "id": "-P3da4uoSBtEmtMXVdzq"
+            },
+            {
+                "name": "repeating_attacks_-P3dZnEt58eQIJH4Nl5N_margemcriticoataque",
+                "current": "16",
+                "max": "",
+                "id": "-P3da84fNwKp5wKG0uiw"
+            },
+            {
+                "name": "repeating_attacks_-P3dZnEt58eQIJH4Nl5N_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P3da8UevGImpp73oZ6F"
+            },
+            {
+                "name": "repeating_attacks_-P3dZnEt58eQIJH4Nl5N_ataquepericia",
+                "current": "@{pontariatotal}",
+                "max": "",
+                "id": "-P3da8w5k_dRrxRT5RjB"
+            },
+            {
+                "name": "repeating_attacks_-P3dZnEt58eQIJH4Nl5N_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P3da9Zd4U_fkyQG1jyy"
+            },
+            {
+                "name": "repeating_spells1_-OePAkNY-bNoy9vF8iRu_spelldescription",
+                "current": "Com a proteção de Tenebra, você emana uma aura de sombras com 6m de raio. As sombras se movem de formas estranhas, com rangidos e gemidos sem explicação, vultos fugidios nas janelas e faces macabras urrando para sumir no instante seguinte. As demais criaturas na área sofrem –5 em testes de Percepção. Medo.\n\n**+2 PM:** muda o efeito para aura de 9m.\n\n**+5 PM:** muda o alcance para toque e o alvo para 1 criatura ou objeto. O alvo emana a aura.\n\n**+5 PM:** você pode escolher quais criaturas são afetadas pela aura. Requer 2º círculo.\n\n**+9 PM:** muda o alcance para curto, o alvo para área (esfera de 6m de raio), a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 5° círculo.\n\n**+2 PM (Apenas Devotos de Tenebra):** adiciona resistência (Vontade parcial). Além do normal, criaturas que comecem seu turno dentro da área ficam abaladas. Passar no teste de resistência evita a condição e impede que a criatura seja abalada por esta magia até o fim da cena. Requer 2° círculo.",
+                "max": "",
+                "id": "-P3ddai04jf2J6XZLI4T"
+            },
+            {
+                "name": "repeating_spells1_-OePAkNY-bNoy9vF8iRu_spelltipo",
+                "current": "Ilusão",
+                "max": "",
+                "id": "-P3ddeAI-kNorY3775nX"
+            },
+            {
+                "name": "repeating_spells1_-OePAkNY-bNoy9vF8iRu_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3ddiEtYfjV6hVlG4At"
+            },
+            {
+                "name": "repeating_spells1_-OePAkNY-bNoy9vF8iRu_spellalcance",
+                "current": "Pessoal",
+                "max": "",
+                "id": "-P3ddjCukd3Vic_Awhw2"
+            },
+            {
+                "name": "repeating_spells1_-OePAkNY-bNoy9vF8iRu_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-P3ddmIIFwvAHu41qt3u"
+            },
+            {
+                "name": "repeating_spells1_-OePAkNY-bNoy9vF8iRu_spellalvoarea",
+                "current": "você",
+                "max": "",
+                "id": "-P3ddp2Pbd8ch02ahqqW"
+            },
+            {
+                "name": "repeating_spells1_-OePAkNY-bNoy9vF8iRu_spellresistencia",
+                "current": "nenhuma",
+                "max": "",
+                "id": "-P3ddrcuxpA1e-18xFhs"
+            },
+            {
+                "name": "repeating_spells1_-P3ddvQSxxXD6qQD6iuN_namespell",
+                "current": "FEITICEIRA",
+                "max": "",
+                "id": "-P3ddxkz5NWkgS1VJDPU"
+            },
+            {
+                "name": "_reporder_repeating_spells1",
+                "current": "-P3ddzHJVh2mQaSZTfFt,-OeOrOqlXO0MVz20D2n1,-P3dgsvTxmgj3g2zd7NU,-P3dh6CY4ANCUwzO9dZI,-P3dhNnTwOI7ZbsNrnvN,-P3dhS2VuZzabdKeJee5,-P3dhTdA-F74uqXwe8zQ,-P3ddvQSxxXD6qQD6iuN,-OePAkNY-bNoy9vF8iRu,-P3de7H8UoCL2VdZ0st5,-P3deYPVlSZnvnpBsFzy,-P3dewfhr74zdQD23Bny,-P3dfILov6azpXobUZbZ",
+                "max": "",
+                "id": "-P3ddyKycYFp-gy_wYb9"
+            },
+            {
+                "name": "repeating_spells1_-P3ddzHJVh2mQaSZTfFt_namespell",
+                "current": "QAREEN",
+                "max": "",
+                "id": "-P3de-ns7onCCgjCe0_e"
+            },
+            {
+                "name": "repeating_spells1_-P3de7H8UoCL2VdZ0st5_namespell",
+                "current": "Resistência a Energia",
+                "max": "",
+                "id": "-P3de9Gvx7IJBl0OhFgO"
+            },
+            {
+                "name": "repeating_spells1_-P3de7H8UoCL2VdZ0st5_spelldescription",
+                "current": "Ao lançar esta magia, escolha entre ácido, eletricidade, fogo, frio, luz ou trevas. O alvo recebe redução de dano 10 contra o tipo de dano escolhido.\n\n**+2 PM:** aumenta a redução de dano em +5.\n\n**+2 PM:** muda a duração para um dia. Requer 2º círculo.\n\n**+5 PM:** muda o alcance para curto e o alvo para criaturas escolhidas. Requer 3º círculo.\n\n**+5 PM:** muda o efeito para redução de dano contra todos os tipos listados na. Requer 3º círculo.\n\n**+9 PM:** muda o efeito para imunidade a um tipo listado na magia. Requer 4º círculo.",
+                "max": "",
+                "id": "-P3deBLXMzFOF8TaM6RB"
+            },
+            {
+                "name": "repeating_spells1_-P3de7H8UoCL2VdZ0st5_spelltipo",
+                "current": "Abjuração",
+                "max": "",
+                "id": "-P3deD5nhTezZwT8wgco"
+            },
+            {
+                "name": "repeating_spells1_-P3de7H8UoCL2VdZ0st5_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3deFtk-PswaqRbV639"
+            },
+            {
+                "name": "repeating_spells1_-P3de7H8UoCL2VdZ0st5_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-P3deGpYLvkE-VcNQ5i4"
+            },
+            {
+                "name": "repeating_spells1_-P3de7H8UoCL2VdZ0st5_spellalvoarea",
+                "current": "1 criatura",
+                "max": "",
+                "id": "-P3deKtL5nmHajC6bL1X"
+            },
+            {
+                "name": "repeating_spells1_-P3de7H8UoCL2VdZ0st5_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-P3deNLFofQ-NFuMzybG"
+            },
+            {
+                "name": "repeating_spells1_-P3deYPVlSZnvnpBsFzy_namespell",
+                "current": "Vitalidade Fantasma",
+                "max": "",
+                "id": "-P3de_auWL56fGdolV6g"
+            },
+            {
+                "name": "repeating_spells1_-P3deYPVlSZnvnpBsFzy_spelldescription",
+                "current": "Você suga energia vital da terra, recebendo 2d10 pontos de vida temporários. Os PV temporários desaparecem ao final da cena.\n\n**+2 PM:** aumenta os PV temporários recebidos em +1d10. Caso a magia cause dano, em vez disso aumenta o dano causado em +1d10.\n\n**+5 PM:** muda o alvo para Área: esfera com 6m de raio centrada em você e a resistência para Fortitude reduz à metade. Em vez do normal, você suga energia das criaturas vivas na área, causando 1d10 pontos de dano de trevas e recebendo PV temporários iguais ao dano total causado. Os PV temporários desaparecem ao final da cena. Requer 2º círculo.",
+                "max": "",
+                "id": "-P3deaIcs8Kyj-mLJ8g-"
+            },
+            {
+                "name": "repeating_spells1_-P3deYPVlSZnvnpBsFzy_spelltipo",
+                "current": "Necromancia",
+                "max": "",
+                "id": "-P3debgEp_lDBl5FHBe_"
+            },
+            {
+                "name": "repeating_spells1_-P3deYPVlSZnvnpBsFzy_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-P3dedCcfbjiwR0DO__v"
+            },
+            {
+                "name": "repeating_spells1_-P3deYPVlSZnvnpBsFzy_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3dem4sMrs_FXNrTKRV"
+            },
+            {
+                "name": "repeating_spells1_-P3deYPVlSZnvnpBsFzy_spellalcance",
+                "current": "Pessoal",
+                "max": "",
+                "id": "-P3deookWxm1PNXCIWT0"
+            },
+            {
+                "name": "repeating_spells1_-P3deYPVlSZnvnpBsFzy_spellalvoarea",
+                "current": "você",
+                "max": "",
+                "id": "-P3der5602VpL709o9Jy"
+            },
+            {
+                "name": "repeating_spells1_-P3dewfhr74zdQD23Bny_namespell",
+                "current": "Armadura Arcana",
+                "max": "",
+                "id": "-P3dez4i-4CCz6G8E2n1"
+            },
+            {
+                "name": "repeating_spells1_-P3dewfhr74zdQD23Bny_spelldescription",
+                "current": "Esta magia cria uma película protetora invisível, mas tangível, fornecendo +5 na Defesa. Esse bônus é cumulativo com outras magias, mas não com bônus fornecido por armaduras.\n\n**+1 PM:** muda a execução para reação. Em vez do normal, quando sofre um ataque, você cria um escudo mágico que fornece +5 na Defesa contra esse ataque (cumulativo com o bônus do efeito básico desta magia e de armaduras).\n\n**+2 PM:** aumenta o bônus na Defesa em +1.\n\n**+2 PM:** muda a duração para um dia.",
+                "max": "",
+                "id": "-P3deza7BrPz5M_Zywxv"
+            },
+            {
+                "name": "repeating_spells1_-P3dewfhr74zdQD23Bny_spelltipo",
+                "current": "Abjuração",
+                "max": "",
+                "id": "-P3df-jnwcXYuddA1nOo"
+            },
+            {
+                "name": "repeating_spells1_-P3dewfhr74zdQD23Bny_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3df16uYduyY9jbId87"
+            },
+            {
+                "name": "repeating_spells1_-P3dewfhr74zdQD23Bny_spellalcance",
+                "current": "pessoal",
+                "max": "",
+                "id": "-P3df1plgL0p_XfwTV7e"
+            },
+            {
+                "name": "repeating_spells1_-P3dewfhr74zdQD23Bny_spellduracao",
+                "current": "Cena",
+                "max": "",
+                "id": "-P3df2_dYXDSpzrnNN-M"
+            },
+            {
+                "name": "repeating_spells1_-P3dewfhr74zdQD23Bny_spellalvoarea",
+                "current": "Você",
+                "max": "",
+                "id": "-P3df3jOD8X4cfrP5LEp"
+            },
+            {
+                "name": "repeating_spells1_-P3dfILov6azpXobUZbZ_namespell",
+                "current": "Ossos de Adamante",
+                "max": "",
+                "id": "-P3dfKN-88xJ8n-9p7w3"
+            },
+            {
+                "name": "repeating_spells1_-P3dfILov6azpXobUZbZ_spelldescription",
+                "current": "Esta magia confere resistência extraordinária ao esqueleto, evitando ataques que causam fraturas graves. O alvo recebe redução de impacto 5 e fortificação 25%. Devido à rigidez do esqueleto, o corpo do alvo se torna incapaz de mudar de forma (como usar ou encerrar a habilidade Forma Selvagem). Se sofrer um efeito de metamorfose, em vez de mudar de forma o alvo perde 1d6 PV por PM gasto no efeito e fica lento. Essa condição não pode ser removida enquanto Ossos de Adamante estiver em efeito. Esta magia não afeta construtos.\n\n**+2 PM:** muda a redução de impacto para RD 5 e a fortificação para 50%. Requer 2º círculo.\n\n**+2 PM:** muda o alcance para toque e o alvo para 1 criatura viva.",
+                "max": "",
+                "id": "-P3dfKsbkiLo0cEzR1zX"
+            },
+            {
+                "name": "repeating_spells1_-P3dfILov6azpXobUZbZ_spelltipo",
+                "current": "Transmutação",
+                "max": "",
+                "id": "-P3dfOlObnvFIs19p2F7"
+            },
+            {
+                "name": "repeating_spells1_-P3dfILov6azpXobUZbZ_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3dfPtOesSNYtNkSbSg"
+            },
+            {
+                "name": "repeating_spells1_-P3dfILov6azpXobUZbZ_spellalcance",
+                "current": "Pessoal",
+                "max": "",
+                "id": "-P3dfSNAxtDz8I5WAriG"
+            },
+            {
+                "name": "repeating_spells1_-P3dfILov6azpXobUZbZ_spellduracao",
+                "current": "Cena",
+                "max": "",
+                "id": "-P3dfSwdAnCokurjjfWo"
+            },
+            {
+                "name": "repeating_spells1_-P3dfILov6azpXobUZbZ_spellalvoarea",
+                "current": "Você",
+                "max": "",
+                "id": "-P3dfUKnsuGxcQ9trp3N"
+            },
+            {
+                "name": "repeating_spells2_-P3dfZQnnIH2Kq35iELy_namespell",
+                "current": "FEITICEIRA",
+                "max": "",
+                "id": "-P3dfbEj6lYsdY0ONh4d"
+            },
+            {
+                "name": "repeating_spells2_-P3dfbVLNF7m2ZV7OmA8_namespell",
+                "current": "Toque Vampírico",
+                "max": "",
+                "id": "-P3dfkd_QGTKVApIHPhV"
+            },
+            {
+                "name": "repeating_spells2_-P3dfkmdXPcvNNfPdq2T_namespell",
+                "current": "Montaria Arcana",
+                "max": "",
+                "id": "-P3dfnXvsAHXI23AE7sZ"
+            },
+            {
+                "name": "repeating_spells2_-P3dfbVLNF7m2ZV7OmA8_spelldescription",
+                "current": "Sua mão brilha com energia sombria, causando 6d6 pontos de dano de trevas. Você recupera pontos de vida iguais à metade do dano causado (se causou algum dano).\n\n**+2 PM:** muda a resistências para nenhum como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia, e recupera pontos de vida iguais à metade do dano da magia.\n\n**+2 PM:** aumenta o dano em +2d6.\n\n**+2 PM:** muda o alcance para pessoal, o alvo para você e a duração para cena. Em vez do normal, a cada rodada você pode gastar uma ação padrão para tocar 1 criatura e causar 3d6 pontos de dano. Você recupera pontos de vida iguais à metade do dano causado. Requer 3º círculo.",
+                "max": "",
+                "id": "-P3dfrKMJNv5Qcfbin9M"
+            },
+            {
+                "name": "repeating_spells2_-P3dfbVLNF7m2ZV7OmA8_spelltipo",
+                "current": "Necromancia",
+                "max": "",
+                "id": "-P3dftC6TPRTgnmlVK7W"
+            },
+            {
+                "name": "repeating_spells2_-P3dfbVLNF7m2ZV7OmA8_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-P3dfwAel8fLekMnVMtE"
+            },
+            {
+                "name": "repeating_spells2_-P3dfbVLNF7m2ZV7OmA8_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-P3dfyEPGH6j8XkdBXht"
+            },
+            {
+                "name": "repeating_spells2_-P3dfbVLNF7m2ZV7OmA8_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-P3dfz_CAnNCzTsP_2cu"
+            },
+            {
+                "name": "repeating_spells2_-P3dfbVLNF7m2ZV7OmA8_spellalvoarea",
+                "current": "1 Criatura",
+                "max": "",
+                "id": "-P3dg7zpQUU-9PVZ8ddI"
+            },
+            {
+                "name": "repeating_spells2_-P3dfkmdXPcvNNfPdq2T_spelldescription",
+                "current": "Montaria Arcana pode atravessar terreno difícil sem redução em seu deslocamento. Você pode usar Misticismo no lugar de Cavalgar para efeitos desta montaria (incluindo ser considerado treinado).\n\n**+1 PM:** além do normal, criaturas do tipo animal em alcance curto da montaria devem fazer um teste de Vontade. Se passarem, ficam abaladas pela cenase falharem, ficam apavoradas por 1d4 rodadas, depois abaladas pela cena.\n\n**+3 PM:** muda a duração para permanente e adiciona penalidade de –3 PM.\n\n**+3 PM:** aumenta o tamanho da montaria em uma categoria. Isso também aumenta o número de criaturas que ela pode carregar — duas para uma criatura Enorme, seis para Colossal. Uma única criatura controla a montaria as outras apenas são deslocadas.\n\n**+3 PM:** muda o nível do parceiro para mestre. Requer 3º círculo.",
+                "max": "",
+                "id": "-P3dgHZE0sngy4R-BB70"
+            },
+            {
+                "name": "repeating_spells2_-P3dfkmdXPcvNNfPdq2T_spelltipo",
+                "current": "Convocação",
+                "max": "",
+                "id": "-P3dgJDvPuysqZIiutR2"
+            },
+            {
+                "name": "repeating_spells2_-P3dfkmdXPcvNNfPdq2T_spellexecucao",
+                "current": "padrão",
+                "max": "",
+                "id": "-P3dgSPeM2Zf2490-qwf"
+            },
+            {
+                "name": "repeating_spells2_-P3dfkmdXPcvNNfPdq2T_spellalcance",
+                "current": "curto",
+                "max": "",
+                "id": "-P3dgUSvwLw2iCgX838x"
+            },
+            {
+                "name": "repeating_spells2_-P3dfkmdXPcvNNfPdq2T_spellduracao",
+                "current": "1 dia",
+                "max": "",
+                "id": "-P3dgWaA7EeSCxnT11wH"
+            },
+            {
+                "name": "repeating_spells2_-P3dfkmdXPcvNNfPdq2T_spellalvoarea",
+                "current": "criatura conjurada",
+                "max": "",
+                "id": "-P3dgYRx-Ll_5z892nUu"
+            },
+            {
+                "name": "repeating_spells1_-P3dgsvTxmgj3g2zd7NU_namespell",
+                "current": "CORRUPTORA",
+                "max": "",
+                "id": "-P3dgv3uerWGydE87huM"
+            },
+            {
+                "name": "repeating_spells2_-P3dgxE8g1FocS4PRMjb_namespell",
+                "current": "CORRUPTORA",
+                "max": "",
+                "id": "-P3dgz8OXPqZ7-K3PWxE"
+            },
+            {
+                "name": "_reporder_repeating_spells2",
+                "current": "-P3dgxE8g1FocS4PRMjb,-OePFctjZsO9EtehIffj,-OhZCxGVN-kuIRQU-17Z,-P3diQaI4aPmJ9W11Dx8,-P3diXhe75a2yHM8CMkM,-P3dfZQnnIH2Kq35iELy,-P3dfbVLNF7m2ZV7OmA8,-P3dfkmdXPcvNNfPdq2T",
+                "max": "",
+                "id": "-P3dgzmzFMGxEMIvYca5"
+            },
+            {
+                "name": "repeating_spells1_-P3dh6CY4ANCUwzO9dZI_spelldescription",
+                "current": "O alvo emana sombras em uma área com 6m de raio. Criaturas dentro da área recebem camuflagem leve por escuridão leve. As sombras não podem ser iluminadas por nenhuma fonte de luz natural. O objeto pode ser guardado (em um bolso, por exemplo) para interromper a escuridão, que voltará a funcionar caso o objeto seja revelado. Se lançar a magia num objeto de uma criatura involuntária, ela tem direito a um teste de Vontade para anulá-la. Escuridão anula Luz.\n\n**+1 PM:** aumenta a área da escuridão em +1,5m de raio.\n\n**+2 PM:** muda o efeito para fornecer camuflagem total por escuridão total. As sombras bloqueiam a visão na área e através dela.\n\n**+2 PM:** muda o alvo para 1 criatura e a resistência para Fortitude parcial. Você lança a magia nos olhos do alvo, que fica cego pela cena. Se passar na resistência, fica cego por 1 rodada. Requer 2º círculo.\n\n**+3 PM:** muda a duração para um dia.\n\n**+5 PM:** muda o alcance para pessoal e o alvo para você. Em vez do normal, você é coberto por sombras, recebendo +10 em testes de Furtividade e camuflagem leve. Requer 2º círculo.",
+                "max": "",
+                "id": "-P3dh7RwIhgUlksKxXvy"
+            },
+            {
+                "name": "repeating_spells1_-P3dh6CY4ANCUwzO9dZI_namespell",
+                "current": "Escuridão",
+                "max": "",
+                "id": "-P3dhA90EomENT7MDyuP"
+            },
+            {
+                "name": "repeating_spells1_-P3dh6CY4ANCUwzO9dZI_spelltipo",
+                "current": "Necromancia",
+                "max": "",
+                "id": "-P3dhElcT07wLUuzAzmI"
+            },
+            {
+                "name": "repeating_spells1_-P3dh6CY4ANCUwzO9dZI_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3dhFpC77KHfSXdW_0r"
+            },
+            {
+                "name": "repeating_spells1_-P3dh6CY4ANCUwzO9dZI_spellalcance",
+                "current": "Curto",
+                "max": "",
+                "id": "-P3dhHgR2pHvK1lZ-nKF"
+            },
+            {
+                "name": "repeating_spells1_-P3dh6CY4ANCUwzO9dZI_spellduracao",
+                "current": "Cena",
+                "max": "",
+                "id": "-P3dhKgI7oq12N_gFNuv"
+            },
+            {
+                "name": "repeating_spells1_-P3dh6CY4ANCUwzO9dZI_spellalvoarea",
+                "current": "1 Objeto",
+                "max": "",
+                "id": "-P3dhMPnhD8YJMkqBQYt"
+            },
+            {
+                "name": "repeating_spells1_-P3dhNnTwOI7ZbsNrnvN_namespell",
+                "current": "Profanar",
+                "max": "",
+                "id": "-P3dhRoHnz-WIZHi2-8M"
+            },
+            {
+                "name": "repeating_spells1_-P3dhS2VuZzabdKeJee5_namespell",
+                "current": "Orientação",
+                "max": "",
+                "id": "-P3dhTNNnxeBL9zL-1t_"
+            },
+            {
+                "name": "repeating_spells1_-P3dhTdA-F74uqXwe8zQ_namespell",
+                "current": "Bênção",
+                "max": "",
+                "id": "-P3dhY0HNC7GdBp7lrVT"
+            },
+            {
+                "name": "repeating_spells1_-P3dhNnTwOI7ZbsNrnvN_spelldescription",
+                "current": "Você enche a área com energia negativa. Dano de trevas é maximizado dentro da área. Isso também afeta PV curados em mortos-vivos por esses efeitos. Esta magia não pode ser lançada em uma área contendo um símbolo visível dedicado a uma divindade que não a sua. Profanar anula Consagrar.\n\n**+1 PM:** além do normal, mortos-vivos na área recebem +2 na Defesa e +2 em todos os testes.\n\n**+2 PM:** aumenta os bônus para mortos-vivos em +1. (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n\n**+9 PM:** muda a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 4º círculo.",
+                "max": "",
+                "id": "-P3dhfdp-S4-l2UkYf3v"
+            },
+            {
+                "name": "repeating_spells1_-P3dhNnTwOI7ZbsNrnvN_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3dhh8fKbk_3FrUr-Eb"
+            },
+            {
+                "name": "repeating_spells1_-P3dhNnTwOI7ZbsNrnvN_spellalcance",
+                "current": "Longo",
+                "max": "",
+                "id": "-P3dhiEA7wGLNRrD0qBz"
+            },
+            {
+                "name": "repeating_spells1_-P3dhNnTwOI7ZbsNrnvN_spellduracao",
+                "current": "1 dia",
+                "max": "",
+                "id": "-P3dhkcEzCeGyN8p6moi"
+            },
+            {
+                "name": "repeating_spells1_-P3dhNnTwOI7ZbsNrnvN_spelltipo",
+                "current": "Necromancia",
+                "max": "",
+                "id": "-P3dhn6fHnYuPlc342PU"
+            },
+            {
+                "name": "repeating_spells1_-P3dhNnTwOI7ZbsNrnvN_spellalvoarea",
+                "current": "Esfera 9m de Raio",
+                "max": "",
+                "id": "-P3dhp5FzQjjIHou-9O1"
+            },
+            {
+                "name": "repeating_spells1_-P3dhS2VuZzabdKeJee5_spelltipo",
+                "current": "Advinhação",
+                "max": "",
+                "id": "-P3dhrfJt6UXVYjY3kZZ"
+            },
+            {
+                "name": "repeating_spells1_-P3dhS2VuZzabdKeJee5_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3dhtT3DV98iOnT0zIT"
+            },
+            {
+                "name": "repeating_spells1_-P3dhS2VuZzabdKeJee5_spellalcance",
+                "current": "Curto",
+                "max": "",
+                "id": "-P3dhzzaFdYPZjiZyq6r"
+            },
+            {
+                "name": "repeating_spells1_-P3dhS2VuZzabdKeJee5_spellduracao",
+                "current": "1 Rodada",
+                "max": "",
+                "id": "-P3di2Hl_v7VXFW3LClW"
+            },
+            {
+                "name": "repeating_spells1_-P3dhS2VuZzabdKeJee5_spellalvoarea",
+                "current": "1 Criatura",
+                "max": "",
+                "id": "-P3di3OR7ED4qrYabj5S"
+            },
+            {
+                "name": "repeating_spells1_-P3dhS2VuZzabdKeJee5_spelldescription",
+                "current": "Em seu próximo teste de perícia, o alvo pode rolar dois dados e ficar com o melhor resultado.\n\n**+2 PM:** muda a duração para cena. Em vez do normal, escolha um atributo. Sempre que o alvo fizer um teste de perícia baseado no atributo escolhido, pode rolar dois dados e ficar com o melhor resultado. Não se aplica a testes de ataque ou resistência. Requer 2º círculo.\n\n**+5 PM:** como acima, mas, em vez de um atributo, escolha entre atributos físicos (Força, Destreza e Constituição) ou mentais (Inteligência, Sabedoria e Carisma). Requer 3º círculo.\n\n**+5 PM:** muda o alvo para criaturas escolhidas. Requer 3º círculo.",
+                "max": "",
+                "id": "-P3di7-3CYA40FchpYlD"
+            },
+            {
+                "name": "repeating_spells1_-P3dhTdA-F74uqXwe8zQ_spelltipo",
+                "current": "Encantamento",
+                "max": "",
+                "id": "-P3diC7JIvjXrfWyQhls"
+            },
+            {
+                "name": "repeating_spells1_-P3dhTdA-F74uqXwe8zQ_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3diDyqY63TRWp6YyAm"
+            },
+            {
+                "name": "repeating_spells1_-P3dhTdA-F74uqXwe8zQ_spellalcance",
+                "current": "Curto",
+                "max": "",
+                "id": "-P3diExJij8qSjORLFgA"
+            },
+            {
+                "name": "repeating_spells1_-P3dhTdA-F74uqXwe8zQ_spellduracao",
+                "current": "Cena",
+                "max": "",
+                "id": "-P3diH1VNwVkIUBc4bno"
+            },
+            {
+                "name": "repeating_spells1_-P3dhTdA-F74uqXwe8zQ_spellalvoarea",
+                "current": "aliados",
+                "max": "",
+                "id": "-P3diI7GgNQctzsuuo0x"
+            },
+            {
+                "name": "repeating_spells1_-P3dhTdA-F74uqXwe8zQ_spelldescription",
+                "current": "Abençoa seus aliados, que recebem +1 em testes de ataque e rolagens de dano. Bênção anula Perdição.\n\n**+1 PM:** muda o alvo para 1 cadáver e a duração para 1 semana. O cadáver não se decompõe nem pode ser transformado em morto-vivo.\n\n**+2 PM:** aumenta os bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n\n**+1 PM:** também deixa o alvo abençoado. (DB #219)",
+                "max": "",
+                "id": "-P3diLdmIqGguAgbgEy9"
+            },
+            {
+                "name": "repeating_spells2_-P3diQaI4aPmJ9W11Dx8_namespell",
+                "current": "Físico Divino",
+                "max": "",
+                "id": "-P3diXZoDQCTCnbWDbXx"
+            },
+            {
+                "name": "repeating_spells2_-P3diXhe75a2yHM8CMkM_namespell",
+                "current": "Mente Divina",
+                "max": "",
+                "id": "-P3diZGsCl8V8tA3WNTS"
+            },
+            {
+                "name": "repeating_spells2_-P3diQaI4aPmJ9W11Dx8_spelldescription",
+                "current": "Você fortalece o corpo do alvo. Ele recebe +2 em Força, Destreza ou Constituição, a sua escolha. Esse aumento não oferece PV ou PM adicionais.\n\n**+3 PM:** muda o alcance para curto e o alvo para criaturas escolhidas.\n\n**+3 PM:** em vez do normal, o alvo recebe +2 nos três atributos físicos. Requer 3º círculo.\n\n**+7 PM:** em vez do normal, o alvo recebe +4 no atributo escolhido. Requer 4º círculo.\n\n**+12 PM:** em vez do normal, o alvo recebe +4 nos três atributos físicos. Requer 5º círculo.",
+                "max": "",
+                "id": "-P3dimaXMEON_NAk4DZf"
+            },
+            {
+                "name": "repeating_spells2_-P3diQaI4aPmJ9W11Dx8_spelltipo",
+                "current": "Transmutação",
+                "max": "",
+                "id": "-P3dipYSqUAqZIumyKeX"
+            },
+            {
+                "name": "repeating_spells2_-P3diQaI4aPmJ9W11Dx8_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3dis8ATxznTykab1ZC"
+            },
+            {
+                "name": "repeating_spells2_-P3diQaI4aPmJ9W11Dx8_spellalcance",
+                "current": "Toue",
+                "max": "",
+                "id": "-P3dit1Rdi71zQVYpcRK"
+            },
+            {
+                "name": "repeating_spells2_-P3diQaI4aPmJ9W11Dx8_spellduracao",
+                "current": "Cena",
+                "max": "",
+                "id": "-P3divACPOJNLj2OqahJ"
+            },
+            {
+                "name": "repeating_spells2_-P3diQaI4aPmJ9W11Dx8_spellalvoarea",
+                "current": "1 Criatura",
+                "max": "",
+                "id": "-P3dixsb4tfOiGYORgo1"
+            },
+            {
+                "name": "repeating_spells2_-P3diXhe75a2yHM8CMkM_spelldescription",
+                "current": "Você fortalece a mente do alvo. Ele recebe +2 em Inteligência, Sabedoria ou Carisma, a sua escolha. Esse aumento não oferece PV, PM ou perícias adicionais.\n\n**+3 PM:** muda o alcance para curto e o alvo para criaturas escolhidas.\n\n**+3 PM:** em vez do normal, o alvo recebe +2 nos três atributos mentais. Requer 3º círculo.\n\n**+7 PM:** em vez do normal, o alvo recebe +4 no atributo escolhido. Requer 4º círculo.\n\n**+12 PM:** em vez do normal, o alvo recebe +4 nos três atributos mentais. Requer 5º círculo.",
+                "max": "",
+                "id": "-P3dj1nCjvNSRciD-9Ei"
+            },
+            {
+                "name": "repeating_spells2_-P3diXhe75a2yHM8CMkM_spelltipo",
+                "current": "Advinhação",
+                "max": "",
+                "id": "-P3dj4I4ImEx_LhVmSHB"
+            },
+            {
+                "name": "repeating_spells2_-P3diXhe75a2yHM8CMkM_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3dj5No8z6Zt-H1lRi1"
+            },
+            {
+                "name": "repeating_spells2_-P3diXhe75a2yHM8CMkM_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-P3dj8OBoi1jf0EM9S8_"
+            },
+            {
+                "name": "repeating_spells2_-P3diXhe75a2yHM8CMkM_spellduracao",
+                "current": "Cena",
+                "max": "",
+                "id": "-P3djA3bG2eRntXirlzk"
+            },
+            {
+                "name": "repeating_spells2_-P3diXhe75a2yHM8CMkM_spellalvoarea",
+                "current": "1 Criatura",
+                "max": "",
+                "id": "-P3djBk2GZeD-2O6zUQK"
+            },
+            {
+                "name": "repeating_spells2_-OhZCxGVN-kuIRQU-17Z_spelldescription",
+                "current": "Pela duração de Emular Magia, você pode lançar uma única magia que tenha visto ser lançada em alcance curto desde sua última rodada.\nA magia deve ser de um tipo (arcana ou divina) e de um círculo a que você tenha acesso.\n\n**+1 PM:** a magia emulada pode ser de qualquer tipo, arcana ou divina.",
+                "max": "",
+                "id": "-P3djHWzjPw_HemtPkc9"
+            },
+            {
+                "name": "repeating_spells2_-OhZCxGVN-kuIRQU-17Z_spelltipo",
+                "current": "Evocação",
+                "max": "",
+                "id": "-P3djJiB3gJL5SV_cKwu"
+            },
+            {
+                "name": "repeating_spells2_-OhZCxGVN-kuIRQU-17Z_spellexecucao",
+                "current": "movimento",
+                "max": "",
+                "id": "-P3djMPjiCutLtpJAhAy"
+            },
+            {
+                "name": "repeating_spells2_-OhZCxGVN-kuIRQU-17Z_spellalcance",
+                "current": "pessoal",
+                "max": "",
+                "id": "-P3djO_o88NyF7b_Z7Bb"
+            },
+            {
+                "name": "repeating_spells2_-OhZCxGVN-kuIRQU-17Z_spellduracao",
+                "current": "cena",
+                "max": "",
+                "id": "-P3djQeMX5DSwfX_hRce"
+            },
+            {
+                "name": "repeating_spells2_-OhZCxGVN-kuIRQU-17Z_spellalvoarea",
+                "current": "você",
+                "max": "",
+                "id": "-P3djUGwRf1upOehR_YE"
+            },
+            {
+                "name": "repeating_spells2_-OePFctjZsO9EtehIffj_spelldescription",
+                "current": "Você fortalece um item, aumentando o bônus de Defesa de uma armadura ou escudo em +2. No caso de um vestuário, ele passa a oferecer +2 na Defesa (não cumulativo com armadura). Os efeitos desta magia contam como um bônus de encanto.\n\n**+3 PM:** o objeto oferece o mesmo bônus em testes de resistência. Requer 3º círculo.\n\n**+4 PM:** aumenta o bônus em +1.\n\n**+7 PM:** o objeto também oferece redução de dano 5. Requer 4º círculo.",
+                "max": "",
+                "id": "-P3dkCaBhl5qtSSXj2lr"
+            },
+            {
+                "name": "repeating_spells2_-OePFctjZsO9EtehIffj_spelltipo",
+                "current": "Abjuração",
+                "max": "",
+                "id": "-P3dkIfSXFH6NoFQA514"
+            },
+            {
+                "name": "repeating_spells2_-OePFctjZsO9EtehIffj_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P3dkJq5UwvdR5K56-dd"
+            },
+            {
+                "name": "repeating_spells2_-OePFctjZsO9EtehIffj_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-P3dkMqLeEm1M08Myh9E"
+            },
+            {
+                "name": "repeating_spells2_-OePFctjZsO9EtehIffj_spellduracao",
+                "current": "1dia",
+                "max": "",
+                "id": "-P3dkNS0x87jfoW2-daM"
+            },
+            {
+                "name": "repeating_spells2_-OePFctjZsO9EtehIffj_spellalvoarea",
+                "current": "1 armadura, escudo ou item vestido",
+                "max": "",
+                "id": "-P3dkUH_BDUOjB3a6WIZ"
+            },
+            {
+                "name": "repeating_attacks_-P3dpTY9dJH5O6nnlTb6_nomeataque",
+                "current": "Khopesh Pungente Maciça de Mitral, Tumular, Drenante e Vampírica",
+                "max": "",
+                "id": "-P3dpdx1jfoZ4wNHErXT"
+            },
+            {
+                "name": "repeating_attacks_-P3dpTY9dJH5O6nnlTb6_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P3dpe_YfHUmiBccYRsV"
+            },
+            {
+                "name": "repeating_attacks_-P3dpTY9dJH5O6nnlTb6_danoataque",
+                "current": "d8",
+                "max": "",
+                "id": "-P3dpgstzZsnGqTwqFvP"
+            },
+            {
+                "name": "repeating_attacks_-P3dpTY9dJH5O6nnlTb6_danocriticoataque",
+                "current": "d8 + d8 + d8 + d8",
+                "max": "",
+                "id": "-P3dpguss-4Zlh9DKi1k"
+            },
+            {
+                "name": "repeating_attacks_-P3dpTY9dJH5O6nnlTb6_margemcriticoataque",
+                "current": "17",
+                "max": "",
+                "id": "-P3dphby0b4oVRc8UivI"
+            },
+            {
+                "name": "repeating_attacks_-P3dpTY9dJH5O6nnlTb6_multiplicadorcriticoataque",
+                "current": "4",
+                "max": "",
+                "id": "-P3dpiIPy_XXt-TmeKag"
+            },
+            {
+                "name": "repeating_attacks_-P3dpTY9dJH5O6nnlTb6_bonusataque",
+                "current": "2",
+                "max": "",
+                "id": "-P3dpjr9h1_B5o5n2Hc-"
+            },
+            {
+                "name": "repeating_attacks_-P3dpTY9dJH5O6nnlTb6_danoextraataque",
+                "current": "0+ [tumular] 8 + [Carisma] @{car_mod}",
+                "max": "",
+                "id": "-P3dq1UZTIti8IEk01oh"
+            },
+            {
+                "name": "repeating_attacks_-P3dpTY9dJH5O6nnlTb6_ataquedescricao",
+                "current": "Tumular (2PM) Causa + [[8]] de dano e perde [[8]] de vida; Vampírica (1PM) [[2d6]] ; Drenante:: Acertos Críticos deixam alvo fraco e Ceres ganha [[2d10]] PVs temporários",
+                "max": "",
+                "id": "-P3dq8byMOpgVKrkGe12"
+            },
+            {
+                "name": "repeating_attacks_-P3g-cvhKRoSuMiZZnRW_nomeataque",
+                "current": "Golpe Ceifador [[4PMs]] + Disparo Duplo:: A Vingança de KhinLanas",
+                "max": "",
+                "id": "-P3g-lmPr_fJpKLNaBAF"
+            },
+            {
+                "name": "repeating_attacks_-P3g-cvhKRoSuMiZZnRW_bonusataque",
+                "current": "4+2- [Disparo Duplo] 2 + [Carisma] @{car_mod}",
+                "max": "",
+                "id": "-P3g-vNKJ6u9NcQJFWwO"
+            },
+            {
+                "name": "repeating_attacks_-P3g-cvhKRoSuMiZZnRW_danoataque",
+                "current": "d8",
+                "max": "",
+                "id": "-P3g-wzTmeO5JNLhYzC6"
+            },
+            {
+                "name": "repeating_attacks_-P3g-cvhKRoSuMiZZnRW_danocriticoataque",
+                "current": "d8 + d8 + d8",
+                "max": "",
+                "id": "-P3g-x0UEj8Az1KwnCFp"
+            },
+            {
+                "name": "repeating_attacks_-P3g-cvhKRoSuMiZZnRW_danoextraataque",
+                "current": "4 + @{for_mod} + @{des_mod} + @{sab_mod} + @{car_mod} + [Golpe Ceifador 1] @{car_mod}  +  4d8 + [segunda flecha] d8 + 4 + @{des_mod} + @{for_mod} + @{des_mod} + @{sab_mod} + @{car_mod}  + [Golpe Ceifador 2] @{car_mod}  + 4d8",
+                "max": "",
+                "id": "-P3g0BTJWAVIEznTUyZp"
+            },
+            {
+                "name": "repeating_attacks_-P3g-cvhKRoSuMiZZnRW_ataquepericia",
+                "current": "@{pontariatotal}",
+                "max": "",
+                "id": "-P3g0C3vdCdQUDrV8AAX"
+            },
+            {
+                "name": "repeating_attacks_-P3g-cvhKRoSuMiZZnRW_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P3g0CcIKaEGOLFgqAd9"
+            },
+            {
+                "name": "repeating_attacks_-P3g-cvhKRoSuMiZZnRW_margemcriticoataque",
+                "current": "18",
+                "max": "",
+                "id": "-P3g0EaQxxAh4HAyIOL1"
+            },
+            {
+                "name": "repeating_attacks_-P3g-cvhKRoSuMiZZnRW_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P3g0GIfXmj702RFwY4x"
+            },
+            {
+                "name": "repeating_attacks_-P3dZHvs-HpZ9BDCAEDZ_ataquepericia",
+                "current": "@{pontariatotal}",
+                "max": "",
+                "id": "-P3g0qz6tBR3xvhkK0Gs"
+            },
+            {
+                "name": "repeating_attacks_-P3dZHvs-HpZ9BDCAEDZ_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P3g0rjNdfV3Frxn74Hy"
+            },
+            {
+                "name": "repeating_attacks_-P3g0wrolJ5F525ngYOO_nomeataque",
+                "current": "Golpe Ceifador [[4PMs]] + Disparo Duplo + Mira Apurada:: A Vingança de KhinLanas",
+                "max": "",
+                "id": "-P3g1-bIeMW_ySds6vRa"
+            },
+            {
+                "name": "repeating_attacks_-P3g0wrolJ5F525ngYOO_bonusataque",
+                "current": "4+2+[Mira Apurada] 2 - [Disparo Duplo] 2 + [Carisma] @{car_mod}",
+                "max": "",
+                "id": "-P3g1B0F_FzGss8Nm8oX"
+            },
+            {
+                "name": "repeating_attacks_-P3g0wrolJ5F525ngYOO_danoataque",
+                "current": "d8",
+                "max": "",
+                "id": "-P3g1JwaeUffBbx7o6f0"
+            },
+            {
+                "name": "repeating_attacks_-P3g0wrolJ5F525ngYOO_danocriticoataque",
+                "current": "d8 + d8 + d8",
+                "max": "",
+                "id": "-P3g1JyGIHT-lb_VmgHx"
+            },
+            {
+                "name": "repeating_attacks_-P3g0wrolJ5F525ngYOO_danoextraataque",
+                "current": "4 + @{for_mod} + @{des_mod} + @{sab_mod} + @{car_mod}  + [Golpe Ceifador 1] @{car_mod} + 4d8 +[Segundo Tiro] d8 + 4 + @{des_mod} + @{for_mod} + @{des_mod} + @{sab_mod} + @{car_mod}  + [Golpe Ceifador 2] @{car_mod} + 4d8 ",
+                "max": "",
+                "id": "-P3g1fdGj1plllBtbAUR"
+            },
+            {
+                "name": "repeating_attacks_-P3g0wrolJ5F525ngYOO_margemcriticoataque",
+                "current": "16",
+                "max": "",
+                "id": "-P3g1gCB8Nc_6V6ik1XP"
+            },
+            {
+                "name": "repeating_attacks_-P3g0wrolJ5F525ngYOO_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P3g1geEU4a4k94Hyvsz"
+            },
+            {
+                "name": "repeating_attacks_-P3g0wrolJ5F525ngYOO_ataquepericia",
+                "current": "@{pontariatotal}",
+                "max": "",
+                "id": "-P3g1h71p0lSB8wBOTrS"
+            },
+            {
+                "name": "repeating_attacks_-P3g0wrolJ5F525ngYOO_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P3g1h_N0bQ2ldoU1ug1"
+            },
+            {
+                "name": "repeating_powers_-P65UT-xRnZ7oRMyc1Mu_namepower",
+                "current": "Nv 22: Corcel das Trevas",
+                "max": "",
+                "id": "-P65UVomIAy1ccYkZkf7"
+            },
+            {
+                "name": "repeating_powers_-P65UT-xRnZ7oRMyc1Mu_powerdescription",
+                "current": "O corcel das trevas é um parceiro montaria (Grande) que só segue devotos de Tenebra e fornece os benefícios a seguir. Iniciante: seu deslocamento muda para 12m e você recebe uma ação de movimento extra por turno (apenas para se deslocar).\n\n**Veterano:** como acima, mas seu deslocamento muda para voo 15m e, uma vez por rodada, quando causa dano, você causa +1d6 pontos de dano de frio.\n\n** -> Mestre:** como acima, mas você recebe redução de frio 10 e o dano de frio adicional aumenta para +1d8.",
+                "max": "",
+                "id": "-P65VGYiwOPNiW57aguH"
+            },
+            {
+                "name": "vidatemp",
+                "current": "44",
+                "max": "",
+                "id": "-P6V_r73XrAOM9U5cGk_"
+            },
+            {
+                "name": "manatemp",
+                "current": "12",
+                "max": "",
+                "id": "-P6V_sqwwZMAC4SNP0mO"
+            }
+        ],
+        "abilities": [
+            {
+                "name": "Corcel-das-Trevas",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:t20-info}{{infoname=Nv 22: Corcel das Trevas}}{{description=O corcel das trevas é um parceiro montaria (Grande) que só segue devotos de Tenebra e fornece os benefícios a seguir. Iniciante: seu deslocamento muda para 12m e você recebe uma ação de movimento extra por turno (apenas para se deslocar).\n\n**Veterano:** como acima, mas seu deslocamento muda para voo 15m e, uma vez por rodada, quando causa dano, você causa +1d6 pontos de dano de frio.\n\n** -> Mestre:** como acima, mas você recebe redução de frio 10 e o dano de frio adicional aumenta para +1d8.}}\n&{template:t20}{{character=Corcel das Trevas}}{{rollname=Dano de Frio}}{{theroll=[[1d8]]}}",
+                "order": -1
+            }
+        ]
+    }
+}
