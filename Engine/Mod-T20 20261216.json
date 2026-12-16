@@ -1,0 +1,1000 @@
+{
+  "format": "criticaltable-sheet",
+  "name": "Modelo",
+  "system": "Tormenta20",
+  "sections": [
+    {
+      "title": "Personagem",
+      "entries": [
+        {
+          "label": "Nível",
+          "value": 1
+        },
+        {
+          "label": "PV",
+          "value": 0,
+          "max": 0
+        },
+        {
+          "label": "PM",
+          "value": 0,
+          "max": 0
+        },
+        {
+          "label": "Defesa",
+          "value": 10,
+          "text": "10 · DES +0 · armadura +0 · escudo +0 · outros +0"
+        },
+        {
+          "label": "CD de magia",
+          "value": 10
+        },
+        {
+          "label": "Atributo-chave",
+          "value": "=%Inteligência"
+        }
+      ]
+    },
+    {
+      "title": "Atributos",
+      "columns": 3,
+      "entries": [
+        {
+          "label": "Força",
+          "value": 0,
+          "roll": "+0"
+        },
+        {
+          "label": "Destreza",
+          "value": 0,
+          "roll": "+0"
+        },
+        {
+          "label": "Constituição",
+          "value": 0,
+          "roll": "+0"
+        },
+        {
+          "label": "Inteligência",
+          "value": 0,
+          "roll": "+0"
+        },
+        {
+          "label": "Sabedoria",
+          "value": 0,
+          "roll": "+0"
+        },
+        {
+          "label": "Carisma",
+          "value": 0,
+          "roll": "+0"
+        }
+      ]
+    },
+    {
+      "title": "Perícias",
+      "entries": [
+        {
+          "label": "Acrobacia",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "DES",
+              "of": "Destreza"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Adestramento",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "CAR",
+              "of": "Carisma"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Atletismo",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "FOR",
+              "of": "Força"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Atuação",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "CAR",
+              "of": "Carisma"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Cavalgar",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "DES",
+              "of": "Destreza"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Conhecimento",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "INT",
+              "of": "Inteligência"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Cura",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "SAB",
+              "of": "Sabedoria"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Diplomacia",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "CAR",
+              "of": "Carisma"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Enganação",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "CAR",
+              "of": "Carisma"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Fortitude",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "CON",
+              "of": "Constituição"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Furtividade",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "DES",
+              "of": "Destreza"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Guerra",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "INT",
+              "of": "Inteligência"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Iniciativa",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "DES",
+              "of": "Destreza"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ],
+          "kind": "initiative"
+        },
+        {
+          "label": "Intimidação",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "CAR",
+              "of": "Carisma"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Intuição",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "SAB",
+              "of": "Sabedoria"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Investigação",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "INT",
+              "of": "Inteligência"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Jogatina",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "CAR",
+              "of": "Carisma"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Ladinagem",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "DES",
+              "of": "Destreza"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Luta",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "FOR",
+              "of": "Força"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Misticismo",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "INT",
+              "of": "Inteligência"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Nobreza",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "INT",
+              "of": "Inteligência"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Percepção",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "SAB",
+              "of": "Sabedoria"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Pilotagem",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "DES",
+              "of": "Destreza"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Pontaria",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "DES",
+              "of": "Destreza"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Reflexos",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "DES",
+              "of": "Destreza"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Religião",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "SAB",
+              "of": "Sabedoria"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Sobrevivência",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "SAB",
+              "of": "Sabedoria"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "label": "Vontade",
+          "roll": "+0",
+          "parts": [
+            {
+              "label": "SAB",
+              "of": "Sabedoria"
+            },
+            {
+              "label": "½ nível",
+              "value": 0
+            },
+            {
+              "label": "treino",
+              "value": 2,
+              "check": true,
+              "on": false
+            },
+            {
+              "label": "outros",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ataques",
+      "columns": 1,
+      "addable": true,
+      "kind": "Ataque",
+      "fields": [
+        {
+          "name": "Bônus Ataque",
+          "type": "number"
+        },
+        {
+          "name": "Dano",
+          "type": "number"
+        },
+        {
+          "name": "Dano Extra",
+          "type": "formula"
+        },
+        {
+          "name": "Crítico",
+          "type": "number"
+        },
+        {
+          "name": "Multiplicador",
+          "type": "number"
+        },
+        {
+          "name": "Tipo de Dano",
+          "type": "choice",
+          "options": [],
+          "list": "@damage"
+        },
+        {
+          "name": "Perícia utilizada",
+          "type": "choice",
+          "options": [],
+          "list": "@attacks"
+        },
+        {
+          "name": "Alcance",
+          "type": "choice",
+          "options": [],
+          "list": "Alcance"
+        },
+        {
+          "name": "Atributo no dano",
+          "type": "choice",
+          "options": [],
+          "list": "Atributo"
+        },
+        {
+          "name": "Efeito",
+          "type": "choice",
+          "options": [],
+          "list": "@effects"
+        },
+        {
+          "name": "Custo",
+          "type": "number"
+        }
+      ],
+      "entries": [
+        {
+          "label": "Ataque desarmado",
+          "cells": {
+            "Bônus Ataque": 0,
+            "Dano": "1d3",
+            "Crítico": 20,
+            "Multiplicador": 2,
+            "Perícia utilizada": "Luta",
+            "Atributo no dano": "Força"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Habilidades",
+      "columns": 1,
+      "addable": true,
+      "kind": "Poder",
+      "fields": [
+        {
+          "name": "Tipo",
+          "type": "choice",
+          "options": [],
+          "list": "Poder"
+        },
+        {
+          "name": "Execução",
+          "type": "choice",
+          "options": [],
+          "list": "Execução"
+        },
+        {
+          "name": "Custo",
+          "type": "number"
+        },
+        {
+          "name": "Pré-requisito",
+          "type": "text"
+        },
+        {
+          "name": "Efeito",
+          "type": "choice",
+          "options": [],
+          "list": "@effects"
+        },
+        {
+          "name": "Cura",
+          "type": "number"
+        },
+        {
+          "name": "Dano",
+          "type": "number"
+        }
+      ],
+      "entries": [
+        {
+          "label": "Habilidade"
+        }
+      ]
+    },
+    {
+      "title": "Poderes",
+      "columns": 1,
+      "addable": true,
+      "kind": "Poder",
+      "fields": [
+        {
+          "name": "Tipo",
+          "type": "choice",
+          "options": [],
+          "list": "Poder"
+        },
+        {
+          "name": "Execução",
+          "type": "choice",
+          "options": [],
+          "list": "Execução"
+        },
+        {
+          "name": "Custo",
+          "type": "number"
+        },
+        {
+          "name": "Pré-requisito",
+          "type": "text"
+        },
+        {
+          "name": "Efeito",
+          "type": "choice",
+          "options": [],
+          "list": "@effects"
+        },
+        {
+          "name": "Cura",
+          "type": "number"
+        },
+        {
+          "name": "Dano",
+          "type": "number"
+        }
+      ],
+      "entries": [
+        {
+          "label": "Poder"
+        }
+      ]
+    },
+    {
+      "title": "Magias de 1º círculo",
+      "columns": 1,
+      "addable": true,
+      "kind": "Magia",
+      "fields": [
+        {
+          "name": "Círculo",
+          "type": "choice",
+          "options": [],
+          "list": "Círculo"
+        },
+        {
+          "name": "Escola",
+          "type": "choice",
+          "options": [],
+          "list": "Escola"
+        },
+        {
+          "name": "CD",
+          "type": "number"
+        },
+        {
+          "name": "Execução",
+          "type": "choice",
+          "options": [],
+          "list": "Execução"
+        },
+        {
+          "name": "Alcance",
+          "type": "choice",
+          "options": [],
+          "list": "Alcance"
+        },
+        {
+          "name": "Alvo",
+          "type": "text"
+        },
+        {
+          "name": "Área",
+          "type": "text"
+        },
+        {
+          "name": "Duração",
+          "type": "choice",
+          "options": [],
+          "list": "Duração"
+        },
+        {
+          "name": "Resistência",
+          "type": "choice",
+          "options": [],
+          "list": "Resistência"
+        },
+        {
+          "name": "Efeito",
+          "type": "choice",
+          "options": [],
+          "list": "@effects"
+        },
+        {
+          "name": "Dano",
+          "type": "number"
+        },
+        {
+          "name": "Cura",
+          "type": "text"
+        }
+      ],
+      "entries": [
+        {
+          "label": "Magia",
+          "cells": {
+            "Círculo": "1"
+          }
+        }
+      ]
+    }
+  ]
+}

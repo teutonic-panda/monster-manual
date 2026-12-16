@@ -1,0 +1,5123 @@
+{
+ "format": "criticaltable-system",
+ "version": 1,
+ "name": "Tormenta20 20261216",
+ "rolls": {
+  "count": 1,
+  "die": 20,
+  "way": "total",
+  "success": 2,
+  "advantage": true,
+  "explode": false
+ },
+ "criticals": {
+  "threat": 20,
+  "sheetThreat": true,
+  "effect": "dice",
+  "times": 2,
+  "sheetTimes": true,
+  "confirm": false,
+  "missOn1": true,
+  "hitOnBest": true
+ },
+ "measures": {
+  "unit": "m",
+  "diagonals": "double"
+ },
+ "resources": [
+  {
+   "name": "PV",
+   "color": "#e53935",
+   "kind": "bar",
+   "target": true,
+   "pinned": true
+  },
+  {
+   "name": "PM",
+   "color": "#1e88e5",
+   "kind": "bar",
+   "pinned": true
+  },
+  {
+   "name": "Defesa",
+   "color": "#43a047",
+   "kind": "bar",
+   "pinned": true
+  },
+  {
+   "name": "HP Temp",
+   "color": "#fdd835",
+   "kind": "bar"
+  },
+  {
+   "name": "Elevação",
+   "color": "#8e24aa",
+   "kind": "value"
+  },
+  {
+   "name": "Deslocamento",
+   "color": "#4caf50",
+   "kind": "value"
+  },
+  {
+   "name": "RD",
+   "color": "#fb8c00",
+   "kind": "value"
+  },
+  {
+   "name": "RD Fogo",
+   "color": "#00acc1",
+   "kind": "value"
+  },
+  {
+   "name": "RD Frio",
+   "color": "#9e9e9e",
+   "kind": "value"
+  },
+  {
+   "name": "RD Eletricidade",
+   "color": "#e53935",
+   "kind": "value"
+  },
+  {
+   "name": "RD Ácido",
+   "color": "#1e88e5",
+   "kind": "value"
+  },
+  {
+   "name": "RD Luz",
+   "color": "#ffffff",
+   "kind": "value",
+   "pinned": true
+  },
+  {
+   "name": "RD Trevas",
+   "color": "#fb8c00",
+   "kind": "value"
+  },
+  {
+   "name": "RD Corte",
+   "color": "#00acc1",
+   "kind": "value"
+  },
+  {
+   "name": "RD Impacto",
+   "color": "#9e9e9e",
+   "kind": "value"
+  },
+  {
+   "name": "RD Perfuração",
+   "color": "#e53935",
+   "kind": "value"
+  },
+  {
+   "name": "RD Psíquico",
+   "color": "#e53935",
+   "kind": "value"
+  }
+ ],
+ "effects": [
+  {
+   "name": "Abalado",
+   "mods": [
+    {
+     "rollable": "Acrobacia",
+     "value": -2
+    },
+    {
+     "rollable": "Adestramento",
+     "value": -2
+    },
+    {
+     "rollable": "Atletismo",
+     "value": -2
+    },
+    {
+     "rollable": "Atuação",
+     "value": -2
+    },
+    {
+     "rollable": "Cavalgar",
+     "value": -2
+    },
+    {
+     "rollable": "Conhecimento",
+     "value": -2
+    },
+    {
+     "rollable": "Cura",
+     "value": -2
+    },
+    {
+     "rollable": "Diplomacia",
+     "value": -2
+    },
+    {
+     "rollable": "Enganação",
+     "value": -2
+    },
+    {
+     "rollable": "Fortitude",
+     "value": -2
+    },
+    {
+     "rollable": "Furtividade",
+     "value": -2
+    },
+    {
+     "rollable": "Guerra",
+     "value": -2
+    },
+    {
+     "rollable": "Iniciativa",
+     "value": -2
+    },
+    {
+     "rollable": "Intimidação",
+     "value": -2
+    },
+    {
+     "rollable": "Intuição",
+     "value": -2
+    },
+    {
+     "rollable": "Investigação",
+     "value": -2
+    },
+    {
+     "rollable": "Jogatina",
+     "value": -2
+    },
+    {
+     "rollable": "Ladinagem",
+     "value": -2
+    },
+    {
+     "rollable": "Luta",
+     "value": -2
+    },
+    {
+     "rollable": "Misticismo",
+     "value": -2
+    },
+    {
+     "rollable": "Nobreza",
+     "value": -2
+    },
+    {
+     "rollable": "Ofício",
+     "value": -2
+    },
+    {
+     "rollable": "Percepção",
+     "value": -2
+    },
+    {
+     "rollable": "Pilotagem",
+     "value": -2
+    },
+    {
+     "rollable": "Pontaria",
+     "value": -2
+    },
+    {
+     "rollable": "Reflexos",
+     "value": -2
+    },
+    {
+     "rollable": "Religião",
+     "value": -2
+    },
+    {
+     "rollable": "Sobrevivência",
+     "value": -2
+    },
+    {
+     "rollable": "Vontade",
+     "value": -2
+    },
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -2
+    }
+   ],
+   "duration": "scene",
+   "group": "Medo",
+   "repeat": "Apavorado"
+  },
+  {
+   "name": "Apavorado",
+   "mods": [
+    {
+     "rollable": "Acrobacia",
+     "value": -5
+    },
+    {
+     "rollable": "Adestramento",
+     "value": -5
+    },
+    {
+     "rollable": "Atletismo",
+     "value": -5
+    },
+    {
+     "rollable": "Atuação",
+     "value": -5
+    },
+    {
+     "rollable": "Cavalgar",
+     "value": -5
+    },
+    {
+     "rollable": "Conhecimento",
+     "value": -5
+    },
+    {
+     "rollable": "Cura",
+     "value": -5
+    },
+    {
+     "rollable": "Diplomacia",
+     "value": -5
+    },
+    {
+     "rollable": "Enganação",
+     "value": -5
+    },
+    {
+     "rollable": "Fortitude",
+     "value": -5
+    },
+    {
+     "rollable": "Furtividade",
+     "value": -5
+    },
+    {
+     "rollable": "Guerra",
+     "value": -5
+    },
+    {
+     "rollable": "Iniciativa",
+     "value": -5
+    },
+    {
+     "rollable": "Intimidação",
+     "value": -5
+    },
+    {
+     "rollable": "Intuição",
+     "value": -5
+    },
+    {
+     "rollable": "Investigação",
+     "value": -5
+    },
+    {
+     "rollable": "Jogatina",
+     "value": -5
+    },
+    {
+     "rollable": "Ladinagem",
+     "value": -5
+    },
+    {
+     "rollable": "Luta",
+     "value": -5
+    },
+    {
+     "rollable": "Misticismo",
+     "value": -5
+    },
+    {
+     "rollable": "Nobreza",
+     "value": -5
+    },
+    {
+     "rollable": "Ofício",
+     "value": -5
+    },
+    {
+     "rollable": "Percepção",
+     "value": -5
+    },
+    {
+     "rollable": "Pilotagem",
+     "value": -5
+    },
+    {
+     "rollable": "Pontaria",
+     "value": -5
+    },
+    {
+     "rollable": "Reflexos",
+     "value": -5
+    },
+    {
+     "rollable": "Religião",
+     "value": -5
+    },
+    {
+     "rollable": "Sobrevivência",
+     "value": -5
+    },
+    {
+     "rollable": "Vontade",
+     "value": -5
+    },
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -5
+    }
+   ],
+   "duration": "scene",
+   "group": "Medo"
+  },
+  {
+   "name": "Agarrado",
+   "mods": [
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -2
+    },
+    {
+     "rollable": "Luta",
+     "value": -2
+    },
+    {
+     "rollable": "Pontaria",
+     "value": -2
+    }
+   ],
+   "duration": "scene",
+   "group": "Ataque",
+   "includes": [
+    "Desprevenido",
+    "Imóvel"
+   ]
+  },
+  {
+   "name": "Alquebrado",
+   "mods": [],
+   "duration": "scene"
+  },
+  {
+   "name": "Atordoado",
+   "mods": [],
+   "duration": "scene",
+   "turn": [
+    {
+     "part": "action",
+     "value": 0,
+     "set": true
+    },
+    {
+     "part": "move",
+     "value": 0,
+     "set": true
+    }
+   ],
+   "includes": [
+    "Desprevenido"
+   ]
+  },
+  {
+   "name": "Caído",
+   "mods": [
+    {
+     "rollable": "Luta",
+     "value": -5
+    }
+   ]
+  },
+  {
+   "name": "Cego",
+   "mods": [
+    {
+     "rollable": "Força",
+     "value": -5
+    },
+    {
+     "rollable": "Destreza",
+     "value": -5
+    },
+    {
+     "rollable": "Atletismo",
+     "value": -5
+    },
+    {
+     "rollable": "Luta",
+     "value": -5
+    },
+    {
+     "rollable": "Acrobacia",
+     "value": -5
+    },
+    {
+     "rollable": "Cavalgar",
+     "value": -5
+    },
+    {
+     "rollable": "Furtividade",
+     "value": -5
+    },
+    {
+     "rollable": "Iniciativa",
+     "value": -5
+    },
+    {
+     "rollable": "Ladinagem",
+     "value": -5
+    },
+    {
+     "rollable": "Pilotagem",
+     "value": -5
+    },
+    {
+     "rollable": "Pontaria",
+     "value": -5
+    },
+    {
+     "rollable": "Reflexos",
+     "value": -5
+    },
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -5
+    }
+   ],
+   "duration": "scene",
+   "group": "Fraqueza",
+   "includes": [
+    "Desprevenido",
+    "Lento"
+   ],
+   "miss": {
+    "by": 50
+   }
+  },
+  {
+   "name": "Confuso",
+   "mods": [],
+   "duration": "scene",
+   "turnRoll": {
+    "dice": "1d6",
+    "ends": 6
+   }
+  },
+  {
+   "name": "Debilitado",
+   "mods": [
+    {
+     "rollable": "Força",
+     "value": -5
+    },
+    {
+     "rollable": "Destreza",
+     "value": -5
+    },
+    {
+     "rollable": "Constituição",
+     "value": -5
+    },
+    {
+     "rollable": "Atletismo",
+     "value": -5
+    },
+    {
+     "rollable": "Luta",
+     "value": -5
+    },
+    {
+     "rollable": "Acrobacia",
+     "value": -5
+    },
+    {
+     "rollable": "Cavalgar",
+     "value": -5
+    },
+    {
+     "rollable": "Furtividade",
+     "value": -5
+    },
+    {
+     "rollable": "Iniciativa",
+     "value": -5
+    },
+    {
+     "rollable": "Ladinagem",
+     "value": -5
+    },
+    {
+     "rollable": "Pilotagem",
+     "value": -5
+    },
+    {
+     "rollable": "Pontaria",
+     "value": -5
+    },
+    {
+     "rollable": "Reflexos",
+     "value": -5
+    },
+    {
+     "rollable": "Fortitude",
+     "value": -5
+    },
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -5
+    }
+   ],
+   "duration": "scene",
+   "group": "Fraqueza",
+   "repeat": "Inconsciente"
+  },
+  {
+   "name": "Desprevenido",
+   "mods": [
+    {
+     "rollable": "Reflexos",
+     "value": -5
+    }
+   ],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": -5,
+     "when": "while"
+    }
+   ],
+   "group": "Desprevenido"
+  },
+  {
+   "name": "Doente",
+   "mods": [],
+   "duration": "scene"
+  },
+  {
+   "name": "Em Chamas",
+   "mods": [],
+   "res": [
+    {
+     "resource": "PV",
+     "value": "-1d6",
+     "when": "turn"
+    }
+   ],
+   "start": true,
+   "light": {
+    "level": "normal",
+    "range": 3
+   }
+  },
+  {
+   "name": "Enfeitiçado",
+   "mods": [],
+   "duration": "scene"
+  },
+  {
+   "name": "Enjoado",
+   "mods": [],
+   "duration": "scene",
+   "turn": [
+    {
+     "part": "action",
+     "value": 1,
+     "set": true
+    },
+    {
+     "part": "move",
+     "value": 0,
+     "set": true
+    }
+   ]
+  },
+  {
+   "name": "Enredado",
+   "mods": [
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -2
+    },
+    {
+     "rollable": "Luta",
+     "value": -2
+    },
+    {
+     "rollable": "Pontaria",
+     "value": -2
+    }
+   ],
+   "duration": "scene",
+   "group": "Ataque",
+   "includes": [
+    "Lento",
+    "Vulnerável"
+   ]
+  },
+  {
+   "name": "Envenenado",
+   "mods": [],
+   "duration": "scene"
+  },
+  {
+   "name": "Esmorecido",
+   "mods": [
+    {
+     "rollable": "Inteligência",
+     "value": -5
+    },
+    {
+     "rollable": "Sabedoria",
+     "value": -5
+    },
+    {
+     "rollable": "Carisma",
+     "value": -5
+    },
+    {
+     "rollable": "Conhecimento",
+     "value": -5
+    },
+    {
+     "rollable": "Guerra",
+     "value": -5
+    },
+    {
+     "rollable": "Investigação",
+     "value": -5
+    },
+    {
+     "rollable": "Misticismo",
+     "value": -5
+    },
+    {
+     "rollable": "Nobreza",
+     "value": -5
+    },
+    {
+     "rollable": "Ofício",
+     "value": -5
+    },
+    {
+     "rollable": "Cura",
+     "value": -5
+    },
+    {
+     "rollable": "Intuição",
+     "value": -5
+    },
+    {
+     "rollable": "Percepção",
+     "value": -5
+    },
+    {
+     "rollable": "Religião",
+     "value": -5
+    },
+    {
+     "rollable": "Sobrevivência",
+     "value": -5
+    },
+    {
+     "rollable": "Vontade",
+     "value": -5
+    },
+    {
+     "rollable": "Adestramento",
+     "value": -5
+    },
+    {
+     "rollable": "Atuação",
+     "value": -5
+    },
+    {
+     "rollable": "Diplomacia",
+     "value": -5
+    },
+    {
+     "rollable": "Enganação",
+     "value": -5
+    },
+    {
+     "rollable": "Intimidação",
+     "value": -5
+    },
+    {
+     "rollable": "Jogatina",
+     "value": -5
+    }
+   ],
+   "duration": "scene",
+   "group": "Esmorecimento"
+  },
+  {
+   "name": "Exausto",
+   "mods": [],
+   "duration": "scene",
+   "includes": [
+    "Debilitado",
+    "Lento",
+    "Vulnerável"
+   ],
+   "repeat": "Inconsciente"
+  },
+  {
+   "name": "Fascinado",
+   "mods": [
+    {
+     "rollable": "Percepção",
+     "value": -5
+    }
+   ],
+   "duration": "scene",
+   "turn": [
+    {
+     "part": "action",
+     "value": 0,
+     "set": true
+    },
+    {
+     "part": "move",
+     "value": 0,
+     "set": true
+    }
+   ]
+  },
+  {
+   "name": "Fatigado",
+   "mods": [],
+   "duration": "scene",
+   "includes": [
+    "Fraco",
+    "Vulnerável"
+   ],
+   "repeat": "Exausto"
+  },
+  {
+   "name": "Fraco",
+   "mods": [
+    {
+     "rollable": "Força",
+     "value": -2
+    },
+    {
+     "rollable": "Destreza",
+     "value": -2
+    },
+    {
+     "rollable": "Constituição",
+     "value": -2
+    },
+    {
+     "rollable": "Atletismo",
+     "value": -2
+    },
+    {
+     "rollable": "Luta",
+     "value": -2
+    },
+    {
+     "rollable": "Acrobacia",
+     "value": -2
+    },
+    {
+     "rollable": "Cavalgar",
+     "value": -2
+    },
+    {
+     "rollable": "Furtividade",
+     "value": -2
+    },
+    {
+     "rollable": "Iniciativa",
+     "value": -2
+    },
+    {
+     "rollable": "Ladinagem",
+     "value": -2
+    },
+    {
+     "rollable": "Pilotagem",
+     "value": -2
+    },
+    {
+     "rollable": "Pontaria",
+     "value": -2
+    },
+    {
+     "rollable": "Reflexos",
+     "value": -2
+    },
+    {
+     "rollable": "Fortitude",
+     "value": -2
+    },
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -2
+    }
+   ],
+   "duration": "scene",
+   "group": "Fraqueza",
+   "repeat": "Debilitado"
+  },
+  {
+   "name": "Frustrado",
+   "mods": [
+    {
+     "rollable": "Inteligência",
+     "value": -2
+    },
+    {
+     "rollable": "Sabedoria",
+     "value": -2
+    },
+    {
+     "rollable": "Carisma",
+     "value": -2
+    },
+    {
+     "rollable": "Conhecimento",
+     "value": -2
+    },
+    {
+     "rollable": "Guerra",
+     "value": -2
+    },
+    {
+     "rollable": "Investigação",
+     "value": -2
+    },
+    {
+     "rollable": "Misticismo",
+     "value": -2
+    },
+    {
+     "rollable": "Nobreza",
+     "value": -2
+    },
+    {
+     "rollable": "Ofício",
+     "value": -2
+    },
+    {
+     "rollable": "Cura",
+     "value": -2
+    },
+    {
+     "rollable": "Intuição",
+     "value": -2
+    },
+    {
+     "rollable": "Percepção",
+     "value": -2
+    },
+    {
+     "rollable": "Religião",
+     "value": -2
+    },
+    {
+     "rollable": "Sobrevivência",
+     "value": -2
+    },
+    {
+     "rollable": "Vontade",
+     "value": -2
+    },
+    {
+     "rollable": "Adestramento",
+     "value": -2
+    },
+    {
+     "rollable": "Atuação",
+     "value": -2
+    },
+    {
+     "rollable": "Diplomacia",
+     "value": -2
+    },
+    {
+     "rollable": "Enganação",
+     "value": -2
+    },
+    {
+     "rollable": "Intimidação",
+     "value": -2
+    },
+    {
+     "rollable": "Jogatina",
+     "value": -2
+    }
+   ],
+   "duration": "scene",
+   "group": "Esmorecimento",
+   "repeat": "Esmorecido"
+  },
+  {
+   "name": "Imóvel",
+   "mods": [],
+   "duration": "scene",
+   "turn": [
+    {
+     "part": "move",
+     "value": 0,
+     "set": true
+    }
+   ]
+  },
+  {
+   "name": "Inconsciente",
+   "mods": [],
+   "duration": "scene",
+   "turn": [
+    {
+     "part": "action",
+     "value": 0,
+     "set": true
+    },
+    {
+     "part": "move",
+     "value": 0,
+     "set": true
+    },
+    {
+     "part": "reaction",
+     "value": 0,
+     "set": true
+    }
+   ],
+   "includes": [
+    "Indefeso"
+   ]
+  },
+  {
+   "name": "Indefeso",
+   "mods": [
+    {
+     "rollable": "Reflexos",
+     "value": -99
+    }
+   ],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": -5,
+     "when": "while"
+    }
+   ],
+   "group": "Desprevenido",
+   "includes": [
+    "Desprevenido"
+   ]
+  },
+  {
+   "name": "Lento",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Deslocamento",
+     "value": -4,
+     "when": "while"
+    }
+   ]
+  },
+  {
+   "name": "Ofuscado",
+   "mods": [
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -2
+    },
+    {
+     "rollable": "Luta",
+     "value": -2
+    },
+    {
+     "rollable": "Pontaria",
+     "value": -2
+    },
+    {
+     "rollable": "Percepção",
+     "value": -2
+    }
+   ],
+   "duration": "scene",
+   "group": "Ataque"
+  },
+  {
+   "name": "Paralisado",
+   "mods": [],
+   "duration": "scene",
+   "includes": [
+    "Imóvel",
+    "Indefeso"
+   ]
+  },
+  {
+   "name": "Pasmo",
+   "mods": [],
+   "duration": "scene",
+   "turn": [
+    {
+     "part": "action",
+     "value": 0,
+     "set": true
+    },
+    {
+     "part": "move",
+     "value": 0,
+     "set": true
+    }
+   ]
+  },
+  {
+   "name": "Petrificado",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "RD",
+     "value": 8,
+     "when": "while"
+    }
+   ],
+   "includes": [
+    "Inconsciente"
+   ]
+  },
+  {
+   "name": "Sangrando",
+   "mods": [],
+   "res": [
+    {
+     "resource": "PV",
+     "value": "-1d6",
+     "when": "turn"
+    }
+   ],
+   "start": true,
+   "turnRoll": {
+    "dice": "1d20+%{Constituição}",
+    "ends": 15
+   }
+  },
+  {
+   "name": "Sobrecarregado",
+   "mods": [
+    {
+     "rollable": "Acrobacia",
+     "value": -5
+    },
+    {
+     "rollable": "Furtividade",
+     "value": -5
+    },
+    {
+     "rollable": "Ladinagem",
+     "value": -5
+    }
+   ],
+   "res": [
+    {
+     "resource": "Deslocamento",
+     "value": -3,
+     "when": "while"
+    }
+   ]
+  },
+  {
+   "name": "Surdo",
+   "mods": [
+    {
+     "rollable": "Iniciativa",
+     "value": -5
+    }
+   ],
+   "duration": "scene"
+  },
+  {
+   "name": "Surpreendido",
+   "mods": [],
+   "duration": "1",
+   "turn": [
+    {
+     "part": "action",
+     "value": 0,
+     "set": true
+    },
+    {
+     "part": "move",
+     "value": 0,
+     "set": true
+    }
+   ],
+   "includes": [
+    "Desprevenido"
+   ]
+  },
+  {
+   "name": "Vulnerável",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": -2,
+     "when": "while"
+    }
+   ]
+  },
+  {
+   "name": "Camuflagem leve",
+   "mods": [],
+   "miss": {
+    "at": 20
+   }
+  },
+  {
+   "name": "Camuflagem total",
+   "mods": [],
+   "miss": {
+    "at": 50
+   }
+  },
+  {
+   "name": "Invisível",
+   "mods": [
+    {
+     "rollable": "Furtividade",
+     "value": 10
+    }
+   ],
+   "includes": [
+    "Camuflagem total"
+   ]
+  },
+  {
+   "name": "Flanqueando",
+   "mods": [
+    {
+     "rollable": "Rolagens de ataque",
+     "value": 2
+    },
+    {
+     "rollable": "Luta",
+     "value": 2
+    }
+   ],
+   "group": "Flanco"
+  },
+  {
+   "name": "Tocha",
+   "mods": [],
+   "light": {
+    "level": "normal",
+    "range": 6
+   }
+  },
+  {
+   "name": "Desespero Esmagador",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "onSave": "Desespero (resistiu)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Fraco",
+    "Frustrado"
+   ]
+  },
+  {
+   "name": "Desespero (resistiu)",
+   "mods": [],
+   "duration": "1",
+   "group": "Magia",
+   "includes": [
+    "Fraco",
+    "Frustrado"
+   ]
+  },
+  {
+   "name": "Desespero (+2 PM)",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "onSave": "Desespero (+2, resistiu)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 5
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Debilitado",
+    "Esmorecido"
+   ]
+  },
+  {
+   "name": "Desespero (+2, resistiu)",
+   "mods": [],
+   "duration": "1",
+   "group": "Magia",
+   "includes": [
+    "Debilitado",
+    "Esmorecido"
+   ]
+  },
+  {
+   "name": "Desespero (+3 PM, pasmo)",
+   "mods": [],
+   "duration": "1",
+   "save": "Vontade",
+   "group": "Magia",
+   "includes": [
+    "Pasmo"
+   ]
+  },
+  {
+   "name": "Adaga Mental",
+   "mods": [],
+   "duration": "1",
+   "save": "Vontade",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Atordoado"
+   ]
+  },
+  {
+   "name": "Amarras Etéreas",
+   "mods": [],
+   "duration": "scene",
+   "save": "Reflexos",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Agarrado"
+   ]
+  },
+  {
+   "name": "Amedrontar",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "onSave": "Amedrontar (resistiu)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Abalado"
+   ]
+  },
+  {
+   "name": "Amedrontar (resistiu)",
+   "mods": [],
+   "duration": "1d4",
+   "group": "Magia",
+   "includes": [
+    "Abalado"
+   ]
+  },
+  {
+   "name": "Amedrontar (pavor)",
+   "mods": [],
+   "duration": "1",
+   "save": "Vontade",
+   "group": "Magia",
+   "includes": [
+    "Apavorado"
+   ]
+  },
+  {
+   "name": "Anular a Luz (aliados)",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": 4,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Anular a Luz (inimigos)",
+   "mods": [],
+   "duration": "1d4",
+   "group": "Magia",
+   "includes": [
+    "Enjoado"
+   ]
+  },
+  {
+   "name": "Aparência Perfeita",
+   "mods": [
+    {
+     "rollable": "Diplomacia",
+     "value": 5
+    },
+    {
+     "rollable": "Enganação",
+     "value": 5
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Arma Mágica",
+   "mods": [
+    {
+     "rollable": "Rolagens de ataque",
+     "value": 1
+    },
+    {
+     "rollable": "Rolagens de dano",
+     "value": 1
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Armadura Arcana",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": 5,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Aura Divina (devotos)",
+   "mods": [
+    {
+     "rollable": "Fortitude",
+     "value": 10
+    },
+    {
+     "rollable": "Reflexos",
+     "value": 10
+    },
+    {
+     "rollable": "Vontade",
+     "value": 10
+    }
+   ],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": 10,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 15
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Aura Divina (aliados)",
+   "mods": [
+    {
+     "rollable": "Fortitude",
+     "value": 5
+    },
+    {
+     "rollable": "Reflexos",
+     "value": 5
+    },
+    {
+     "rollable": "Vontade",
+     "value": 5
+    }
+   ],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": 5,
+     "when": "while"
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Aura Divina (inimigos)",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "group": "Magia",
+   "includes": [
+    "Esmorecido"
+   ]
+  },
+  {
+   "name": "Banimento",
+   "mods": [],
+   "duration": "1",
+   "save": "Vontade",
+   "onSave": "Banimento (resistiu)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Banimento (resistiu)",
+   "mods": [],
+   "duration": "1d4",
+   "group": "Magia",
+   "includes": [
+    "Enjoado"
+   ]
+  },
+  {
+   "name": "Bênção",
+   "mods": [
+    {
+     "rollable": "Rolagens de ataque",
+     "value": 1
+    },
+    {
+     "rollable": "Rolagens de dano",
+     "value": 1
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Perdição",
+   "mods": [
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -1
+    },
+    {
+     "rollable": "Rolagens de dano",
+     "value": -1
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Buraco Negro",
+   "mods": [],
+   "save": "Fortitude",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 15
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Caído"
+   ]
+  },
+  {
+   "name": "Campo de Força",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "HP Temp",
+     "value": 30,
+     "when": "while"
+    }
+   ],
+   "spent": true,
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Camuflagem Ilusória",
+   "mods": [],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Camuflagem leve"
+   ]
+  },
+  {
+   "name": "Camuflagem Ilusória (+3)",
+   "mods": [],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    },
+    {
+     "resource": "PM",
+     "value": 1,
+     "each": true
+    }
+   ],
+   "group": "Magia",
+   "miss": {
+    "at": 50
+   }
+  },
+  {
+   "name": "Chuva de Meteoros",
+   "mods": [],
+   "save": "Reflexos",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 15
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Caído",
+    "Agarrado"
+   ]
+  },
+  {
+   "name": "Cólera de Azgher",
+   "mods": [],
+   "duration": "1d4",
+   "save": "Reflexos",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 10
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Cego",
+    "Em Chamas"
+   ]
+  },
+  {
+   "name": "Comando (pare)",
+   "mods": [],
+   "duration": "1",
+   "save": "Vontade",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Pasmo"
+   ]
+  },
+  {
+   "name": "Consagrar (mortos-vivos)",
+   "mods": [
+    {
+     "rollable": "Acrobacia",
+     "value": -2
+    },
+    {
+     "rollable": "Adestramento",
+     "value": -2
+    },
+    {
+     "rollable": "Atletismo",
+     "value": -2
+    },
+    {
+     "rollable": "Atuação",
+     "value": -2
+    },
+    {
+     "rollable": "Cavalgar",
+     "value": -2
+    },
+    {
+     "rollable": "Conhecimento",
+     "value": -2
+    },
+    {
+     "rollable": "Cura",
+     "value": -2
+    },
+    {
+     "rollable": "Diplomacia",
+     "value": -2
+    },
+    {
+     "rollable": "Enganação",
+     "value": -2
+    },
+    {
+     "rollable": "Fortitude",
+     "value": -2
+    },
+    {
+     "rollable": "Furtividade",
+     "value": -2
+    },
+    {
+     "rollable": "Guerra",
+     "value": -2
+    },
+    {
+     "rollable": "Iniciativa",
+     "value": -2
+    },
+    {
+     "rollable": "Intimidação",
+     "value": -2
+    },
+    {
+     "rollable": "Intuição",
+     "value": -2
+    },
+    {
+     "rollable": "Investigação",
+     "value": -2
+    },
+    {
+     "rollable": "Jogatina",
+     "value": -2
+    },
+    {
+     "rollable": "Ladinagem",
+     "value": -2
+    },
+    {
+     "rollable": "Luta",
+     "value": -2
+    },
+    {
+     "rollable": "Misticismo",
+     "value": -2
+    },
+    {
+     "rollable": "Nobreza",
+     "value": -2
+    },
+    {
+     "rollable": "Ofício",
+     "value": -2
+    },
+    {
+     "rollable": "Percepção",
+     "value": -2
+    },
+    {
+     "rollable": "Pilotagem",
+     "value": -2
+    },
+    {
+     "rollable": "Pontaria",
+     "value": -2
+    },
+    {
+     "rollable": "Reflexos",
+     "value": -2
+    },
+    {
+     "rollable": "Religião",
+     "value": -2
+    },
+    {
+     "rollable": "Sobrevivência",
+     "value": -2
+    },
+    {
+     "rollable": "Vontade",
+     "value": -2
+    },
+    {
+     "rollable": "Força",
+     "value": -2
+    },
+    {
+     "rollable": "Destreza",
+     "value": -2
+    },
+    {
+     "rollable": "Constituição",
+     "value": -2
+    },
+    {
+     "rollable": "Inteligência",
+     "value": -2
+    },
+    {
+     "rollable": "Sabedoria",
+     "value": -2
+    },
+    {
+     "rollable": "Carisma",
+     "value": -2
+    },
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -2
+    }
+   ],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": -2,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 2
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Controlar Plantas",
+   "mods": [],
+   "duration": "scene",
+   "save": "Reflexos",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Enredado"
+   ]
+  },
+  {
+   "name": "Crânio Voador",
+   "mods": [],
+   "duration": "scene",
+   "save": "Fortitude",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Abalado"
+   ]
+  },
+  {
+   "name": "Despedaçar",
+   "mods": [],
+   "duration": "1",
+   "save": "Fortitude",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Atordoado"
+   ]
+  },
+  {
+   "name": "Dispersar (aliados)",
+   "mods": [
+    {
+     "rollable": "Fortitude",
+     "value": 4
+    },
+    {
+     "rollable": "Reflexos",
+     "value": 4
+    },
+    {
+     "rollable": "Vontade",
+     "value": 4
+    }
+   ],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "RD Trevas",
+     "value": 10,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Dispersar (inimigos)",
+   "mods": [],
+   "duration": "1d4",
+   "group": "Magia",
+   "includes": [
+    "Cego"
+   ]
+  },
+  {
+   "name": "Enfeitiçar",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Enfeitiçado"
+   ]
+  },
+  {
+   "name": "Erupção Glacial",
+   "mods": [],
+   "save": "Reflexos",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Caído"
+   ]
+  },
+  {
+   "name": "Escudo da Fé",
+   "mods": [],
+   "duration": "1",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": 2,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Escuridão",
+   "mods": [],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Camuflagem leve"
+   ]
+  },
+  {
+   "name": "Escuridão (cegar)",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "onSave": "Escuridão (resistiu)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Cego"
+   ]
+  },
+  {
+   "name": "Escuridão (resistiu)",
+   "mods": [],
+   "duration": "1",
+   "group": "Magia",
+   "includes": [
+    "Cego"
+   ]
+  },
+  {
+   "name": "Explosão Caleidoscópica",
+   "mods": [],
+   "duration": "scene",
+   "save": "Fortitude",
+   "onSave": "Caleidoscópica (passou)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 10
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Enjoado"
+   ]
+  },
+  {
+   "name": "Caleidoscópica (passou)",
+   "mods": [],
+   "duration": "1d4",
+   "group": "Magia",
+   "includes": [
+    "Enjoado"
+   ]
+  },
+  {
+   "name": "Caleidoscópica (atordoa)",
+   "mods": [],
+   "duration": "1d4",
+   "save": "Fortitude",
+   "onSave": "Caleidoscópica (1 rod.)",
+   "group": "Magia",
+   "includes": [
+    "Atordoado"
+   ]
+  },
+  {
+   "name": "Caleidoscópica (1 rod.)",
+   "mods": [],
+   "duration": "1",
+   "group": "Magia",
+   "includes": [
+    "Atordoado"
+   ]
+  },
+  {
+   "name": "Ferver Sangue",
+   "mods": [],
+   "duration": "scene",
+   "save": "Fortitude",
+   "res": [
+    {
+     "resource": "PV",
+     "value": "-4d8",
+     "when": "turn"
+    }
+   ],
+   "start": true,
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    },
+    {
+     "resource": "PM",
+     "value": 1,
+     "each": true
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Enjoado"
+   ]
+  },
+  {
+   "name": "Físico Divino (FOR)",
+   "mods": [
+    {
+     "rollable": "Força",
+     "value": 2
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Físico Divino (DES)",
+   "mods": [
+    {
+     "rollable": "Destreza",
+     "value": 2
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Físico Divino (CON)",
+   "mods": [
+    {
+     "rollable": "Constituição",
+     "value": 2
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Físico Divino (todos)",
+   "mods": [
+    {
+     "rollable": "Força",
+     "value": 2
+    },
+    {
+     "rollable": "Destreza",
+     "value": 2
+    },
+    {
+     "rollable": "Constituição",
+     "value": 2
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Mente Divina (INT)",
+   "mods": [
+    {
+     "rollable": "Inteligência",
+     "value": 2
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Mente Divina (SAB)",
+   "mods": [
+    {
+     "rollable": "Sabedoria",
+     "value": 2
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Mente Divina (CAR)",
+   "mods": [
+    {
+     "rollable": "Carisma",
+     "value": 2
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Mente Divina (todos)",
+   "mods": [
+    {
+     "rollable": "Inteligência",
+     "value": 2
+    },
+    {
+     "rollable": "Sabedoria",
+     "value": 2
+    },
+    {
+     "rollable": "Carisma",
+     "value": 2
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Heroísmo",
+   "mods": [
+    {
+     "rollable": "Rolagens de ataque",
+     "value": 4
+    },
+    {
+     "rollable": "Rolagens de dano",
+     "value": 4
+    }
+   ],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "HP Temp",
+     "value": 40,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Hipnotismo",
+   "mods": [],
+   "duration": "1d4",
+   "save": "Vontade",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Fascinado"
+   ]
+  },
+  {
+   "name": "Imagem Espelhada",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": 6,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Imobilizar",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "onSave": "Imobilizar (resistiu)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Paralisado"
+   ]
+  },
+  {
+   "name": "Imobilizar (resistiu)",
+   "mods": [],
+   "duration": "scene",
+   "group": "Magia",
+   "includes": [
+    "Lento"
+   ]
+  },
+  {
+   "name": "Infligir Ferimentos (+1)",
+   "mods": [],
+   "duration": "scene",
+   "save": "Fortitude",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 2
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Fraco"
+   ]
+  },
+  {
+   "name": "Invisibilidade",
+   "mods": [],
+   "duration": "1",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Invisível"
+   ]
+  },
+  {
+   "name": "Lança Ígnea de Aleph",
+   "mods": [],
+   "save": "Reflexos",
+   "res": [
+    {
+     "resource": "PV",
+     "value": "-2d6",
+     "when": "turn"
+    }
+   ],
+   "start": true,
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "light": {
+    "level": "normal",
+    "range": 3
+   },
+   "group": "Magia"
+  },
+  {
+   "name": "Legião",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "onSave": "Legião (resistiu)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 15
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Legião (resistiu)",
+   "mods": [],
+   "duration": "1",
+   "group": "Magia",
+   "includes": [
+    "Abalado"
+   ]
+  },
+  {
+   "name": "Leque Cromático",
+   "mods": [],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Ofuscado"
+   ]
+  },
+  {
+   "name": "Leque (atordoar)",
+   "mods": [],
+   "duration": "1",
+   "save": "Vontade",
+   "group": "Magia",
+   "includes": [
+    "Atordoado"
+   ]
+  },
+  {
+   "name": "Leque (+2 PM)",
+   "mods": [],
+   "duration": "scene",
+   "group": "Magia",
+   "includes": [
+    "Vulnerável"
+   ]
+  },
+  {
+   "name": "Luz",
+   "mods": [],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "light": {
+    "level": "normal",
+    "range": 6
+   },
+   "group": "Magia"
+  },
+  {
+   "name": "Miasma Mefítico",
+   "mods": [],
+   "duration": "1",
+   "save": "Fortitude",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Enjoado"
+   ]
+  },
+  {
+   "name": "Névoa",
+   "mods": [],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Camuflagem leve"
+   ]
+  },
+  {
+   "name": "Névoa (3 m ou mais)",
+   "mods": [],
+   "duration": "scene",
+   "group": "Magia",
+   "includes": [
+    "Camuflagem total"
+   ]
+  },
+  {
+   "name": "Oração (aliados)",
+   "mods": [
+    {
+     "rollable": "Acrobacia",
+     "value": 2
+    },
+    {
+     "rollable": "Adestramento",
+     "value": 2
+    },
+    {
+     "rollable": "Atletismo",
+     "value": 2
+    },
+    {
+     "rollable": "Atuação",
+     "value": 2
+    },
+    {
+     "rollable": "Cavalgar",
+     "value": 2
+    },
+    {
+     "rollable": "Conhecimento",
+     "value": 2
+    },
+    {
+     "rollable": "Cura",
+     "value": 2
+    },
+    {
+     "rollable": "Diplomacia",
+     "value": 2
+    },
+    {
+     "rollable": "Enganação",
+     "value": 2
+    },
+    {
+     "rollable": "Fortitude",
+     "value": 2
+    },
+    {
+     "rollable": "Furtividade",
+     "value": 2
+    },
+    {
+     "rollable": "Guerra",
+     "value": 2
+    },
+    {
+     "rollable": "Iniciativa",
+     "value": 2
+    },
+    {
+     "rollable": "Intimidação",
+     "value": 2
+    },
+    {
+     "rollable": "Intuição",
+     "value": 2
+    },
+    {
+     "rollable": "Investigação",
+     "value": 2
+    },
+    {
+     "rollable": "Jogatina",
+     "value": 2
+    },
+    {
+     "rollable": "Ladinagem",
+     "value": 2
+    },
+    {
+     "rollable": "Luta",
+     "value": 2
+    },
+    {
+     "rollable": "Misticismo",
+     "value": 2
+    },
+    {
+     "rollable": "Nobreza",
+     "value": 2
+    },
+    {
+     "rollable": "Ofício",
+     "value": 2
+    },
+    {
+     "rollable": "Percepção",
+     "value": 2
+    },
+    {
+     "rollable": "Pilotagem",
+     "value": 2
+    },
+    {
+     "rollable": "Pontaria",
+     "value": 2
+    },
+    {
+     "rollable": "Reflexos",
+     "value": 2
+    },
+    {
+     "rollable": "Religião",
+     "value": 2
+    },
+    {
+     "rollable": "Sobrevivência",
+     "value": 2
+    },
+    {
+     "rollable": "Vontade",
+     "value": 2
+    },
+    {
+     "rollable": "Rolagens de ataque",
+     "value": 2
+    },
+    {
+     "rollable": "Rolagens de dano",
+     "value": 2
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    },
+    {
+     "resource": "PM",
+     "value": 1,
+     "each": true
+    }
+   ],
+   "group": "Oração"
+  },
+  {
+   "name": "Oração (inimigos)",
+   "mods": [
+    {
+     "rollable": "Acrobacia",
+     "value": -2
+    },
+    {
+     "rollable": "Adestramento",
+     "value": -2
+    },
+    {
+     "rollable": "Atletismo",
+     "value": -2
+    },
+    {
+     "rollable": "Atuação",
+     "value": -2
+    },
+    {
+     "rollable": "Cavalgar",
+     "value": -2
+    },
+    {
+     "rollable": "Conhecimento",
+     "value": -2
+    },
+    {
+     "rollable": "Cura",
+     "value": -2
+    },
+    {
+     "rollable": "Diplomacia",
+     "value": -2
+    },
+    {
+     "rollable": "Enganação",
+     "value": -2
+    },
+    {
+     "rollable": "Fortitude",
+     "value": -2
+    },
+    {
+     "rollable": "Furtividade",
+     "value": -2
+    },
+    {
+     "rollable": "Guerra",
+     "value": -2
+    },
+    {
+     "rollable": "Iniciativa",
+     "value": -2
+    },
+    {
+     "rollable": "Intimidação",
+     "value": -2
+    },
+    {
+     "rollable": "Intuição",
+     "value": -2
+    },
+    {
+     "rollable": "Investigação",
+     "value": -2
+    },
+    {
+     "rollable": "Jogatina",
+     "value": -2
+    },
+    {
+     "rollable": "Ladinagem",
+     "value": -2
+    },
+    {
+     "rollable": "Luta",
+     "value": -2
+    },
+    {
+     "rollable": "Misticismo",
+     "value": -2
+    },
+    {
+     "rollable": "Nobreza",
+     "value": -2
+    },
+    {
+     "rollable": "Ofício",
+     "value": -2
+    },
+    {
+     "rollable": "Percepção",
+     "value": -2
+    },
+    {
+     "rollable": "Pilotagem",
+     "value": -2
+    },
+    {
+     "rollable": "Pontaria",
+     "value": -2
+    },
+    {
+     "rollable": "Reflexos",
+     "value": -2
+    },
+    {
+     "rollable": "Religião",
+     "value": -2
+    },
+    {
+     "rollable": "Sobrevivência",
+     "value": -2
+    },
+    {
+     "rollable": "Vontade",
+     "value": -2
+    },
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -2
+    },
+    {
+     "rollable": "Rolagens de dano",
+     "value": -2
+    }
+   ],
+   "duration": "scene",
+   "group": "Oração"
+  },
+  {
+   "name": "Palavra (atordoar)",
+   "mods": [],
+   "duration": "1d4+1",
+   "save": "Vontade",
+   "onSave": "Palavra (desprevenido)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 15
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Atordoado"
+   ]
+  },
+  {
+   "name": "Palavra (desprevenido)",
+   "mods": [],
+   "duration": "1d4",
+   "group": "Magia",
+   "includes": [
+    "Desprevenido"
+   ]
+  },
+  {
+   "name": "Palavra (cegar)",
+   "mods": [],
+   "save": "Vontade",
+   "onSave": "Palavra (ofuscar)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 15
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Cego"
+   ]
+  },
+  {
+   "name": "Palavra (ofuscar)",
+   "mods": [],
+   "duration": "1d4",
+   "group": "Magia",
+   "includes": [
+    "Ofuscado"
+   ]
+  },
+  {
+   "name": "Pele de Pedra",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "RD",
+     "value": 5,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Pele de Aço",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "RD",
+     "value": 10,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 10
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Primor Atlético",
+   "mods": [
+    {
+     "rollable": "Atletismo",
+     "value": 10
+    }
+   ],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Deslocamento",
+     "value": 9,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Proteção contra Magia",
+   "mods": [
+    {
+     "rollable": "Fortitude",
+     "value": 5
+    },
+    {
+     "rollable": "Reflexos",
+     "value": 5
+    },
+    {
+     "rollable": "Vontade",
+     "value": 5
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Proteção Divina",
+   "mods": [
+    {
+     "rollable": "Fortitude",
+     "value": 2
+    },
+    {
+     "rollable": "Reflexos",
+     "value": 2
+    },
+    {
+     "rollable": "Vontade",
+     "value": 2
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Raio do Enfraquecimento",
+   "mods": [],
+   "duration": "scene",
+   "save": "Fortitude",
+   "onSave": "Enfraquecimento (passou)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Fatigado"
+   ]
+  },
+  {
+   "name": "Enfraquecimento (passou)",
+   "mods": [],
+   "duration": "scene",
+   "group": "Magia",
+   "includes": [
+    "Vulnerável"
+   ]
+  },
+  {
+   "name": "Raio Polar",
+   "mods": [],
+   "save": "Fortitude",
+   "onSave": "Raio Polar (passou)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 10
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Paralisado"
+   ]
+  },
+  {
+   "name": "Raio Polar (passou)",
+   "mods": [],
+   "duration": "1",
+   "group": "Magia",
+   "includes": [
+    "Lento"
+   ]
+  },
+  {
+   "name": "Raio Solar",
+   "mods": [],
+   "duration": "1",
+   "save": "Reflexos",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Ofuscado"
+   ]
+  },
+  {
+   "name": "Resist. Energia (ácido)",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "RD Ácido",
+     "value": 10,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Resistência a ácido"
+  },
+  {
+   "name": "Resist. Energia (eletr.)",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "RD Eletricidade",
+     "value": 10,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Resistência a eletr."
+  },
+  {
+   "name": "Resist. Energia (fogo)",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "RD Fogo",
+     "value": 10,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Resistência a fogo"
+  },
+  {
+   "name": "Resist. Energia (frio)",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "RD Frio",
+     "value": 10,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Resistência a frio"
+  },
+  {
+   "name": "Resist. Energia (luz)",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "RD Luz",
+     "value": 10,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Resistência a luz"
+  },
+  {
+   "name": "Resist. Energia (trevas)",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "RD Trevas",
+     "value": 10,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Resistência a trevas"
+  },
+  {
+   "name": "Maldição (debilidade)",
+   "mods": [],
+   "save": "Fortitude",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    },
+    {
+     "resource": "PM",
+     "value": 1,
+     "each": true
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Esmorecido"
+   ]
+  },
+  {
+   "name": "Maldição (fraqueza)",
+   "mods": [],
+   "save": "Fortitude",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    },
+    {
+     "resource": "PM",
+     "value": 1,
+     "each": true
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Debilitado",
+    "Lento"
+   ]
+  },
+  {
+   "name": "Maldição (cegueira)",
+   "mods": [],
+   "save": "Fortitude",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    },
+    {
+     "resource": "PM",
+     "value": 1,
+     "each": true
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Cego"
+   ]
+  },
+  {
+   "name": "Maldição (surdez)",
+   "mods": [],
+   "save": "Fortitude",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    },
+    {
+     "resource": "PM",
+     "value": 1,
+     "each": true
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Surdo"
+   ]
+  },
+  {
+   "name": "Roubar a Alma",
+   "mods": [],
+   "save": "Vontade",
+   "onSave": "Roubar a Alma (passou)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 15
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Inconsciente",
+    "Caído"
+   ]
+  },
+  {
+   "name": "Roubar a Alma (passou)",
+   "mods": [],
+   "duration": "1",
+   "group": "Magia",
+   "includes": [
+    "Abalado"
+   ]
+  },
+  {
+   "name": "Silêncio",
+   "mods": [],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    },
+    {
+     "resource": "PM",
+     "value": 1,
+     "each": true
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Surdo"
+   ]
+  },
+  {
+   "name": "Sono",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "onSave": "Sono (resistiu)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Fatigado"
+   ]
+  },
+  {
+   "name": "Sono (resistiu)",
+   "mods": [],
+   "duration": "1d4",
+   "group": "Magia",
+   "includes": [
+    "Fatigado"
+   ]
+  },
+  {
+   "name": "Sono (exaustão)",
+   "mods": [],
+   "duration": "1",
+   "save": "Vontade",
+   "group": "Magia",
+   "includes": [
+    "Exausto"
+   ]
+  },
+  {
+   "name": "Sono (dormir)",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "onSave": "Sono (resistiu)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Inconsciente",
+    "Caído"
+   ]
+  },
+  {
+   "name": "Sopro das Uivantes",
+   "mods": [],
+   "save": "Fortitude",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Caído"
+   ]
+  },
+  {
+   "name": "Sussurros Insanos",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Confuso"
+   ]
+  },
+  {
+   "name": "Talho Invisível",
+   "mods": [],
+   "save": "Fortitude",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 10
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Sangrando"
+   ]
+  },
+  {
+   "name": "Teia",
+   "mods": [],
+   "duration": "scene",
+   "save": "Reflexos",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Enredado"
+   ]
+  },
+  {
+   "name": "Teia (+1 PM)",
+   "mods": [],
+   "duration": "scene",
+   "save": "Reflexos",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 2
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Enredado",
+    "Imóvel"
+   ]
+  },
+  {
+   "name": "Tentáculos de Trevas",
+   "mods": [],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Agarrado"
+   ]
+  },
+  {
+   "name": "Terremoto",
+   "mods": [],
+   "duration": "1",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 10
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Atordoado"
+   ]
+  },
+  {
+   "name": "Tranquilidade",
+   "mods": [],
+   "duration": "scene",
+   "save": "Vontade",
+   "onSave": "Tranquilidade (passou)",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 1
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Tranquilidade (passou)",
+   "mods": [
+    {
+     "rollable": "Rolagens de ataque",
+     "value": -2
+    },
+    {
+     "rollable": "Luta",
+     "value": -2
+    },
+    {
+     "rollable": "Pontaria",
+     "value": -2
+    }
+   ],
+   "duration": "scene",
+   "group": "Magia"
+  },
+  {
+   "name": "Transformação de Guerra",
+   "mods": [
+    {
+     "rollable": "Rolagens de ataque",
+     "value": 6
+    },
+    {
+     "rollable": "Rolagens de dano",
+     "value": 6
+    }
+   ],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": 6,
+     "when": "while"
+    },
+    {
+     "resource": "HP Temp",
+     "value": 30,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 6
+    },
+    {
+     "resource": "PM",
+     "value": 1,
+     "each": true
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Velocidade",
+   "mods": [],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    },
+    {
+     "resource": "PM",
+     "value": 1,
+     "each": true
+    }
+   ],
+   "turn": [
+    {
+     "part": "action",
+     "value": 1
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Velocidade (cena)",
+   "mods": [],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "turn": [
+    {
+     "part": "move",
+     "value": 1
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Vestimenta da Fé",
+   "mods": [],
+   "duration": "scene",
+   "res": [
+    {
+     "resource": "Defesa",
+     "value": 2,
+     "when": "while"
+    }
+   ],
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 3
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Visão da Verdade (+1)",
+   "mods": [
+    {
+     "rollable": "Percepção",
+     "value": 10
+    }
+   ],
+   "duration": "scene",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 11
+    }
+   ],
+   "group": "Magia"
+  },
+  {
+   "name": "Vectorius (ácido)",
+   "mods": [],
+   "duration": "scene",
+   "save": "Reflexos",
+   "cost": [
+    {
+     "resource": "PM",
+     "value": 15
+    }
+   ],
+   "group": "Magia",
+   "includes": [
+    "Vulnerável"
+   ]
+  },
+  {
+   "name": "Vectorius (eletricidade)",
+   "mods": [],
+   "duration": "1",
+   "save": "Reflexos",
+   "group": "Magia",
+   "includes": [
+    "Atordoado"
+   ]
+  }
+ ],
+ "targets": {
+  "players": "apply",
+  "defense": "Defesa",
+  "beats": "ge",
+  "margin": 0,
+  "types": [
+   "corte",
+   "perfuração",
+   "impacto"
+  ],
+  "elements": [
+   "fogo",
+   "frio",
+   "psíquico",
+   "ácido",
+   "eletricidade",
+   "trevas",
+   "luz",
+   "essência"
+  ],
+  "tags": [],
+  "rules": [
+   {
+    "name": "",
+    "kind": "reduce",
+    "types": [],
+    "value": 50,
+    "by": "RD"
+   },
+   {
+    "name": "",
+    "kind": "reduce",
+    "types": [
+     "corte"
+    ],
+    "value": 50,
+    "by": "RD Corte"
+   },
+   {
+    "name": "",
+    "kind": "reduce",
+    "types": [
+     "impacto"
+    ],
+    "value": 50,
+    "by": "RD Impacto"
+   },
+   {
+    "name": "",
+    "kind": "reduce",
+    "types": [
+     "perfuração"
+    ],
+    "value": 50,
+    "by": "RD Perfuração"
+   },
+   {
+    "name": "",
+    "kind": "reduce",
+    "types": [
+     "fogo"
+    ],
+    "value": 50,
+    "by": "RD Fogo"
+   },
+   {
+    "name": "",
+    "kind": "reduce",
+    "types": [
+     "frio"
+    ],
+    "value": 50,
+    "by": "RD Frio"
+   },
+   {
+    "name": "",
+    "kind": "reduce",
+    "types": [
+     "psíquico"
+    ],
+    "value": 50,
+    "by": "RD Psíquico"
+   },
+   {
+    "name": "",
+    "kind": "reduce",
+    "types": [
+     "ácido"
+    ],
+    "value": 50,
+    "by": "RD Ácido"
+   },
+   {
+    "name": "",
+    "kind": "reduce",
+    "types": [
+     "eletricidade"
+    ],
+    "value": 50,
+    "by": "RD Eletricidade"
+   },
+   {
+    "name": "",
+    "kind": "reduce",
+    "types": [
+     "trevas"
+    ],
+    "value": 50,
+    "by": "RD Trevas"
+   },
+   {
+    "name": "",
+    "kind": "reduce",
+    "types": [
+     "luz"
+    ],
+    "value": 50,
+    "by": "RD Luz"
+   }
+  ],
+  "order": "percent",
+  "save": "half",
+  "saveEffects": "none",
+  "attackFrom": [
+   "Luta",
+   "Pontaria",
+   "Atuação"
+  ],
+  "damageFrom": [
+   "FOR",
+   "DES",
+   "INT",
+   "SAB",
+   "Força",
+   "Carisma",
+   "Destreza",
+   "Inteligência",
+   "Sabedoria"
+  ],
+  "stacking": "stack",
+  "saveFrom": [
+   "Reflexos",
+   "Fortitude",
+   "Vontade"
+  ],
+  "soak": [
+   "HP Temp",
+   "PV"
+  ],
+  "marks": {
+   "steps": [],
+   "below": 1,
+   "every": 0
+  },
+  "armorDoes": "off",
+  "armorBy": "",
+  "armor": "",
+  "armorPc": "ask",
+  "armorNpc": "auto",
+  "down": {
+   "pc": {
+    "faint": "0",
+    "dead": "-max(10, %PV.max / 2)"
+   },
+   "npc": {
+    "faint": "0",
+    "dead": "-max(10, %PV.max / 2)"
+   },
+   "monster": {
+    "faint": "",
+    "dead": "0"
+   }
+  }
+ },
+ "turns": {
+  "mode": "warn",
+  "moves": 1,
+  "actions": 1,
+  "bonus": 0,
+  "reactions": 1,
+  "movesAsActions": false,
+  "actionsAsMoves": true,
+  "splitMoves": false,
+  "speed": "Deslocamento",
+  "list": "Execução"
+ },
+ "converters": [
+  {
+   "name": "tormenta20-jogo-do-ano-Roll20-converter20261216.js",
+   "code": "// Tormenta20 (Roll20, Jogo do Ano) character export → CriticalTable sheet. A converter script for a table:\r\n// Game master panel → System → Sheets. Made by tools/roll20-tormenta20/convert.mjs --script; don't edit, make it again.\r\nconst oldSheet = false;\r\nconst formulas = {\"defesafake\":\"@{defesatotal}\",\"defesacaidofake\":\"@{defesatotalcaido}\",\"defesaarmadura\":\"@{armaduradefesa1}+@{defesaarmaduratemp}\",\"defesaescudo\":\"@{armaduradefesa2}+@{defesaescudotemp}\",\"cdtotal\":\"@{metade_do_nivel}+@{cdequips}+@{cdpoderes}+@{cdoutros}+10+@{cdatributo}\",\"acrobaciatotal\":\"@{metade_do_nivel} + @{periciatemp} + @{rolltemp} + @{condicaopericia} + @{acrobaciaatributo2} + @{acrobaciatreino} + @{acrobaciaoutros} -1 * @{penalidades_armadura} -1 * @{penalidades_armadura_carga}\",\"acrobacianivel\":\"@{metade_do_nivel}\",\"acrobaciatreino\":\"@{bonus_treino}*@{acrobacia_treinada}\",\"adestramentototal\":\"@{metade_do_nivel} + @{periciatemp} + @{rolltemp} + @{condicaopericia} + @{adestramentoatributo2} + @{adestramentotreino} + @{adestramentooutros}\",\"adestramentotreino\":\"@{bonus_treino}*@{adestramento_treinada}\",\"atletismototal\":\"@{metade_do_nivel} + @{condicaopericia} + @{atletismoatributo2} + @{atletismotreino} + @{atletismooutros} + @{periciatemp}+@{rolltemp}\",\"atletismotreino\":\"@{bonus_treino}*@{atletismo_treinada}\",\"atuacaototal\":\"@{metade_do_nivel} + @{condicaopericia} + @{atuacaoatributo2} + @{atuacaotreino} + @{atuacaooutros} + @{periciatemp} + @{rolltemp}\",\"atuacaotreino\":\"@{bonus_treino}*@{atuacao_treinada}\",\"cavalgartotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{cavalgaratributo2} + @{cavalgartreino} + @{cavalgaroutros} + @{periciatemp} + @{rolltemp}\",\"cavalgartreino\":\"@{bonus_treino}*@{cavalgar_treinada}\",\"conhecimentototal\":\"@{metade_do_nivel} + @{condicaopericia} + @{conhecimentoatributo2} + @{conhecimentotreino} + @{conhecimentooutros} + @{periciatemp} + @{rolltemp}\",\"conhecimentotreino\":\"@{bonus_treino}*@{conhecimento_treinada}\",\"curatotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{curaatributo2} + @{curatreino} + @{curaoutros} + @{periciatemp} + @{rolltemp}\",\"curatreino\":\"@{bonus_treino}*@{cura_treinada}\",\"diplomaciatotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{diplomaciaatributo2} + @{diplomaciatreino} + @{diplomaciaoutros} + @{periciatemp} + @{rolltemp}\",\"diplomaciatreino\":\"@{bonus_treino}*@{diplomacia_treinada}\",\"enganacaototal\":\"@{metade_do_nivel} + @{condicaopericia} + @{enganacaoatributo2} + @{enganacaotreino} + @{enganacaooutros} + @{periciatemp} + @{rolltemp}\",\"enganacaotreino\":\"@{bonus_treino}*@{enganacao_treinada}\",\"fortitudetotal\":\"@{metade_do_nivel} + @{resistemp} + @{condicaopericia} + @{fortitudeatributo2} + @{fortitudetreino} + @{fortitudeoutros} + @{periciatemp} + @{rolltemp}\",\"fortitudetreino\":\"@{bonus_treino}*@{fortitude_treinada}\",\"furtividadetotal\":\"@{metade_do_nivel} + @{tamanho} + @{condicaopericia} + @{periciatemp} + @{rolltemp} + @{furtividadeatributo2} + @{furtividadetreino} + @{furtividadeoutros} -1 * @{penalidades_armadura} -1 * @{penalidades_armadura_carga}\",\"furtividadetreino\":\"@{bonus_treino}*@{furtividade_treinada}\",\"guerratotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{guerraatributo2} + @{guerratreino} + @{guerraoutros} + @{periciatemp} + @{rolltemp}\",\"guerratreino\":\"@{bonus_treino}*@{guerra_treinada}\",\"iniciativatotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{iniciativaatributo2} + @{iniciativatreino} + @{iniciativaoutros} + @{periciatemp} + @{rolltemp} + @{condicaoiniciativa}\",\"iniciativatreino\":\"@{bonus_treino}*@{iniciativa_treinada}\",\"intimidacaototal\":\"@{metade_do_nivel} + @{condicaopericia} + @{intimidacaoatributo2} + @{intimidacaotreino} + @{intimidacaooutros} + @{periciatemp} + @{rolltemp}\",\"intimidacaotreino\":\"@{bonus_treino}*@{intimidacao_treinada}\",\"intuicaototal\":\"@{metade_do_nivel} + @{condicaopericia} + @{intuicaoatributo2} + @{intuicaotreino} + @{intuicaooutros} + @{periciatemp} + @{rolltemp}\",\"intuicaotreino\":\"@{bonus_treino}*@{intuicao_treinada}\",\"investigacaototal\":\"@{metade_do_nivel} + @{condicaopericia} + @{investigacaoatributo2} + @{investigacaotreino} + @{investigacaooutros} + @{periciatemp} + @{rolltemp}\",\"investigacaotreino\":\"@{bonus_treino}*@{investigacao_treinada}\",\"jogatinatotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{jogatinaatributo2} + @{jogatinatreino} + @{jogatinaoutros} + @{periciatemp} + @{rolltemp}\",\"jogatinatreino\":\"@{bonus_treino}*@{jogatina_treinada}\",\"ladinagemtotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{periciatemp} + @{rolltemp} + @{ladinagematributo2} + @{ladinagemtreino} + @{ladinagemoutros} -1 * @{penalidades_armadura} -1 * @{penalidades_armadura_carga}\",\"ladinagemtreino\":\"@{bonus_treino}*@{ladinagem_treinada}\",\"lutatotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{lutaatributo2} + @{lutatreino} + @{lutaoutros} + @{periciatemp} + @{rolltemp}\",\"lutatreino\":\"@{bonus_treino}*@{luta_treinada}\",\"misticismototal\":\"@{metade_do_nivel} + @{condicaopericia} + @{periciatemp} + @{rolltemp} + @{misticismoatributo2} + @{misticismotreino} + @{misticismooutros}\",\"misticismotreino\":\"@{bonus_treino}*@{misticismo_treinada}\",\"nobrezatotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{nobrezaatributo2} + @{nobrezatreino} + @{nobrezaoutros} + @{periciatemp} + @{rolltemp}\",\"nobrezatreino\":\"@{bonus_treino}*@{nobreza_treinada}\",\"oficiototal\":\"@{metade_do_nivel} + @{condicaopericia} + @{oficioatributo2} + @{oficiotreino} + @{oficiooutros} + @{periciatemp} + @{rolltemp}\",\"oficiotreino\":\"@{bonus_treino}*@{oficio_treinada}\",\"oficio2total\":\"@{metade_do_nivel} + @{condicaopericia} + @{oficio2atributo2} + @{oficio2treino} + @{oficio2outros} + @{periciatemp} + @{rolltemp}\",\"oficio2treino\":\"@{bonus_treino}*@{oficio2_treinada}\",\"percepcaototal\":\"@{metade_do_nivel} + @{condicaopericia} + @{percepcaoatributo2} + @{percepcaotreino} + @{percepcaooutros} + @{periciatemp} + @{rolltemp} + @{condicaopercepcao}\",\"percepcaotreino\":\"@{bonus_treino}*@{percepcao_treinada}\",\"pilotagemtotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{pilotagematributo2} + @{pilotagemtreino} + @{pilotagemoutros} + @{periciatemp} + @{rolltemp}\",\"pilotagemtreino\":\"@{bonus_treino}*@{pilotagem_treinada}\",\"pontariatotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{pontariaatributo2} + @{pontariatreino} + @{pontariaoutros} + @{periciatemp} + @{rolltemp}\",\"pontariatreino\":\"@{bonus_treino}*@{pontaria_treinada}\",\"reflexostotal\":\"@{metade_do_nivel} + @{resistemp} + @{condicaoreflexo} + @{condicaopericia} + @{reflexosatributo2} + @{reflexostreino} + @{reflexosoutros} + @{periciatemp} + @{rolltemp}\",\"reflexostreino\":\"@{bonus_treino}*@{reflexos_treinada}\",\"religiaototal\":\"@{metade_do_nivel} + @{condicaopericia} + @{religiaoatributo2} + @{religiaotreino} + @{religiaooutros} + @{periciatemp} + @{rolltemp}\",\"religiaotreino\":\"@{bonus_treino}*@{religiao_treinada}\",\"sobrevivenciatotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{periciatemp} + @{rolltemp} + @{sobrevivenciaatributo2} + @{sobrevivenciatreino} + @{sobrevivenciaoutros}\",\"sobrevivenciatreino\":\"@{bonus_treino}*@{sobrevivencia_treinada}\",\"vontadetotal\":\"@{metade_do_nivel} + @{resistemp} + @{condicaopericia} + @{vontadeatributo2} + @{vontadetreino} + @{vontadeoutros} + @{periciatemp} + @{rolltemp}\",\"vontadetreino\":\"@{bonus_treino}*@{vontade_treinada}\",\"periciaextratotal\":\"@{metade_do_nivel} + @{condicaopericia} + @{periciatemp} + @{rolltemp} + @{periciaextraatributo2} + @{periciaextratreino} + @{periciaextraoutros}\",\"periciaextratreino\":\"@{bonus_treino}*@{periciaextratreinada}\",\"limite\":\"@{limite}\",\"maxima\":\"@{maxima}\",\"metade_do_nivel\":\"floor(@{charnivel}/2)\",\"vida_max\":\"@{vidatotal} + @{vidatemp}\",\"mana_max\":\"@{manatotal} + @{manatemp}\",\"defesatotalcaido\":\"@{defesatotal}+5\"};\r\nconst defaults = {\"ataquepericia\":\"@{lutatotal}+@{condicaomodataquecc}+@{condicaomodataque}\",\"modatributodano\":\"0\",\"tipocritico\":\"\",\"modatributodefesa\":\"des_mod\",\"defesaatributo\":\"1\",\"tamanho\":\"0\",\"cdatributo\":\"@{int_mod} + @{condicaopermental}\",\"acrobaciaatributo2\":\"@{des_mod} + @{condicaoperfisico} + @{condicaocego}\",\"adestramentoatributo2\":\"@{car_mod} + @{condicaopermental}\",\"atletismoatributo2\":\"@{for_mod} + @{condicaoperfisico} + @{condicaocego}\",\"atuacaoatributo2\":\"@{car_mod} + @{condicaopermental}\",\"cavalgaratributo2\":\"@{des_mod} + @{condicaoperfisico} + @{condicaocego}\",\"conhecimentoatributo2\":\"@{int_mod} + @{condicaopermental}\",\"curaatributo2\":\"@{sab_mod} + @{condicaopermental}\",\"diplomaciaatributo2\":\"@{car_mod} + @{condicaopermental}\",\"enganacaoatributo2\":\"@{car_mod} + @{condicaopermental}\",\"fortitudeatributo2\":\"@{con_mod} + @{condicaoperfisico}\",\"furtividadeatributo2\":\"@{des_mod} + @{condicaoperfisico} + @{condicaocego}\",\"guerraatributo2\":\"@{int_mod} + @{condicaopermental}\",\"iniciativaatributo2\":\"@{des_mod} + @{condicaoperfisico} + @{condicaocego}\",\"intimidacaoatributo2\":\"@{car_mod} + @{condicaopermental}\",\"intuicaoatributo2\":\"@{sab_mod} + @{condicaopermental}\",\"investigacaoatributo2\":\"@{int_mod} + @{condicaopermental}\",\"jogatinaatributo2\":\"@{car_mod} + @{condicaopermental}\",\"ladinagematributo2\":\"@{des_mod} + @{condicaoperfisico} + @{condicaocego}\",\"lutaatributo2\":\"@{for_mod} + @{condicaoperfisico} + @{condicaocego}\",\"misticismoatributo2\":\"@{int_mod} + @{condicaopermental}\",\"nobrezaatributo2\":\"@{int_mod} + @{condicaopermental}\",\"oficioatributo2\":\"@{int_mod} + @{condicaopermental}\",\"oficio2atributo2\":\"@{int_mod} + @{condicaopermental}\",\"percepcaoatributo2\":\"@{sab_mod} + @{condicaopermental}\",\"pilotagematributo2\":\"@{des_mod} + @{condicaoperfisico} + @{condicaocego}\",\"pontariaatributo2\":\"@{des_mod} + @{condicaoperfisico} + @{condicaocego}\",\"reflexosatributo2\":\"@{des_mod} + @{condicaoperfisico} + @{condicaocego}\",\"religiaoatributo2\":\"@{sab_mod} + @{condicaopermental}\",\"sobrevivenciaatributo2\":\"@{sab_mod} + @{condicaopermental}\",\"vontadeatributo2\":\"@{sab_mod} + @{condicaopermental}\",\"periciaextraatributo2\":\"@{for_mod} + @{condicaoperfisico} + @{condicaocego}\",\"cstype\":\"0\",\"character_name\":\"\",\"playername\":\"\",\"trace\":\"\",\"torigin\":\"\",\"tlevel\":\"\",\"xp\":\"\",\"charnivel\":\"1\",\"vidatotal\":\"0\",\"vida\":\"0\",\"vidatemp\":\"0\",\"manatotal\":\"0\",\"mana\":\"0\",\"manatemp\":\"0\",\"nomeataque\":\"\",\"bonusataque\":\"0\",\"danoataque\":\"0\",\"danoextraataque\":\"0\",\"dadoextraataque\":\"0\",\"margemcriticoataque\":\"20\",\"multiplicadorcriticoataque\":\"2\",\"danocriticoataque\":\"0\",\"ataquedescricao\":\"\",\"ataquetipodedano\":\"\",\"ataquealcance\":\"\",\"defesaoutros\":\"0\",\"armadura1\":\"Armadura\",\"armaduradefesa1\":\"0\",\"armadurapenalidade1\":\"0\",\"armadura2\":\"Escudo\",\"armaduradefesa2\":\"0\",\"armadurapenalidade2\":\"0\",\"deslocamento\":\"\",\"nameability\":\"\",\"skillexecucao\":\"\",\"skillpm\":\"\",\"skillfonte\":\"\",\"namepower\":\"\",\"cdequips\":\"0\",\"cdpoderes\":\"0\",\"cdoutros\":\"0\",\"namespell\":\"\",\"spelltipo\":\"\",\"spellcd\":\"0\",\"spellexecucao\":\"\",\"spellalcance\":\"\",\"spellduracao\":\"\",\"spellalvoarea\":\"\",\"spellresistencia\":\"\",\"divindade\":\"\",\"distincao\":\"\",\"acrobacia_treinada\":\"0\",\"acrobaciaoutros\":\"0\",\"adestramento_treinada\":\"0\",\"adestramentooutros\":\"0\",\"atletismo_treinada\":\"0\",\"atletismooutros\":\"0\",\"atuacao_treinada\":\"0\",\"atuacaooutros\":\"0\",\"cavalgar_treinada\":\"0\",\"cavalgaroutros\":\"0\",\"conhecimento_treinada\":\"0\",\"conhecimentooutros\":\"0\",\"cura_treinada\":\"0\",\"curaoutros\":\"0\",\"diplomacia_treinada\":\"0\",\"diplomaciaoutros\":\"0\",\"enganacao_treinada\":\"0\",\"enganacaooutros\":\"0\",\"fortitude_treinada\":\"0\",\"fortitudeoutros\":\"0\",\"furtividade_treinada\":\"0\",\"furtividadeoutros\":\"0\",\"guerra_treinada\":\"0\",\"guerraoutros\":\"0\",\"iniciativa_treinada\":\"0\",\"iniciativaoutros\":\"0\",\"intimidacao_treinada\":\"0\",\"intimidacaooutros\":\"0\",\"intuicao_treinada\":\"0\",\"intuicaooutros\":\"0\",\"investigacao_treinada\":\"0\",\"investigacaooutros\":\"0\",\"jogatina_treinada\":\"0\",\"jogatinaoutros\":\"0\",\"ladinagem_treinada\":\"0\",\"ladinagemoutros\":\"0\",\"luta_treinada\":\"0\",\"lutaoutros\":\"0\",\"misticismo_treinada\":\"0\",\"misticismooutros\":\"0\",\"nobreza_treinada\":\"0\",\"nobrezaoutros\":\"0\",\"oficio_treinada\":\"0\",\"oficiooutros\":\"0\",\"oficio2_treinada\":\"0\",\"oficio2outros\":\"0\",\"percepcao_treinada\":\"0\",\"percepcaooutros\":\"0\",\"pilotagem_treinada\":\"0\",\"pilotagemoutros\":\"0\",\"pontaria_treinada\":\"0\",\"pontariaoutros\":\"0\",\"reflexos_treinada\":\"0\",\"reflexosoutros\":\"0\",\"religiao_treinada\":\"0\",\"religiaooutros\":\"0\",\"sobrevivencia_treinada\":\"0\",\"sobrevivenciaoutros\":\"0\",\"vontade_treinada\":\"0\",\"vontadeoutros\":\"0\",\"periciaextratreinada\":\"0\",\"periciaextra\":\"\",\"periciaextraoutros\":\"0\",\"equipquantity\":\"1\",\"equipname\":\"\",\"equipslot\":\"0\",\"ts\":\"0\",\"to\":\"0\",\"carga\":\"0\",\"extraslot\":\"0\",\"domain_name\":\"\",\"domainlevel\":\"\",\"terrain\":\"\",\"maxdomain\":\"\",\"magicpotential\":\"\",\"court\":\"0\",\"councelor\":\"\",\"councelorskill\":\"\",\"popularity\":\"0\",\"buildingname\":\"\",\"buildingcost\":\"\",\"buildingdesc\":\"\",\"tropsname\":\"\",\"tropsquant\":\"\",\"tropsmanut\":\"\",\"tropspower\":\"\",\"tropsmove\":\"\",\"tropsdefense\":\"\",\"tropsdamage\":\"\",\"rolltemp\":\"0\",\"ataquetemp\":\"0\",\"periciatemp\":\"0\",\"resistemp\":\"0\",\"danotemp\":\"0\",\"defesafaketemp\":\"0\",\"defesaarmaduratemp\":\"0\",\"defesaescudotemp\":\"0\",\"defesaoutrostemp\":\"0\",\"fortemp\":\"0\",\"destemp\":\"0\",\"contemp\":\"0\",\"inttemp\":\"0\",\"sabtemp\":\"0\",\"cartemp\":\"0\",\"abalado\":\"0\",\"agarrado\":\"0\",\"alquebrado\":\"0\",\"apavorado\":\"0\",\"atordoado\":\"0\",\"caido\":\"0\",\"cego\":\"0\",\"confuso\":\"0\",\"debilitado\":\"0\",\"desprevenido\":\"0\",\"doente\":\"0\",\"emchama\":\"0\",\"enfeiticado\":\"0\",\"enjoado\":\"0\",\"enreado\":\"0\",\"envenenado\":\"0\",\"esmorecido\":\"0\",\"exausto\":\"0\",\"fascinado\":\"0\",\"fatigado\":\"0\",\"fraco\":\"0\",\"frustrado\":\"0\",\"imovel\":\"0\",\"inconsciente\":\"0\",\"indefeso\":\"0\",\"lento\":\"0\",\"ofuscado\":\"0\",\"paralizado\":\"0\",\"pasmo\":\"0\",\"petrificacao\":\"0\",\"sangrando\":\"0\",\"surdo\":\"0\",\"surpreendido\":\"0\",\"vulneravel\":\"0\",\"bonus_treino\":\"0\",\"penalidades_armadura\":\"0\",\"penalidades_armadura_carga\":\"0\",\"charname\":\"\",\"defesatotal\":\"10\",\"condicaomodataquecc\":\"0\",\"condicaomodataquedis\":\"0\",\"condicaomodataque\":\"0\",\"condicaoperfisico\":\"0\",\"condicaopermental\":\"0\",\"condicaoresistencia\":\"0\",\"condicaopercepcao\":\"0\",\"condicaoiniciativa\":\"0\",\"condicaodefesa\":\"0\",\"condicaocego\":\"0\",\"condicaoreflexo\":\"0\",\"ficha_monstro\":\"1\",\"ficha_modificadores\":\"1\",\"ficha_dominio\":\"0\",\"game_system\":\"tormenta20jda\"};\r\n\r\n// ---- core: from here to \"core end\" also goes, as is, into the converter script ----\r\nconst ATTRS = [['for', 'Força'], ['des', 'Destreza'], ['con', 'Constituição'], ['int', 'Inteligência'], ['sab', 'Sabedoria'], ['car', 'Carisma']];\r\nconst SKILLS = [\r\n  ['acrobacia', 'Acrobacia'], ['adestramento', 'Adestramento'], ['atletismo', 'Atletismo'], ['atuacao', 'Atuação'],\r\n  ['cavalgar', 'Cavalgar'], ['conhecimento', 'Conhecimento'], ['cura', 'Cura'], ['diplomacia', 'Diplomacia'],\r\n  ['enganacao', 'Enganação'], ['fortitude', 'Fortitude'], ['furtividade', 'Furtividade'], ['guerra', 'Guerra'],\r\n  ['iniciativa', 'Iniciativa'], ['intimidacao', 'Intimidação'], ['intuicao', 'Intuição'], ['investigacao', 'Investigação'],\r\n  ['jogatina', 'Jogatina'], ['ladinagem', 'Ladinagem'], ['luta', 'Luta'], ['misticismo', 'Misticismo'],\r\n  ['nobreza', 'Nobreza'], ['oficio', 'Ofício'], ['oficio2', 'Ofício'], ['percepcao', 'Percepção'],\r\n  ['pilotagem', 'Pilotagem'], ['pontaria', 'Pontaria'], ['reflexos', 'Reflexos'], ['religiao', 'Religião'],\r\n  ['sobrevivencia', 'Sobrevivência'], ['vontade', 'Vontade'],\r\n];\r\n\r\n// ---------- which Roll20 sheet an export is from ----------\r\n// 'old' (the older \"Tormenta20\": attribute scores), 'jda' (Jogo do Ano: modifiers), or null when it isn't a Tormenta20 export.\r\n// A converter script's accepts(data) uses it, so a table with both scripts reads each export with the right one.\r\nfunction sheetModel(doc) {\r\n  const attribs = (doc?.character ?? doc)?.attribs;\r\n  if (!Array.isArray(attribs)) return null;\r\n  const names = new Set(attribs.map((a) => String(a?.name).toLowerCase()));\r\n  if (['charnivel', 'vida', 'mana', 'trace', 'tlevel', 'for', 'des'].filter((n) => names.has(n)).length < 3) return null;\r\n  // marks only one of them stores\r\n  if (['defesadestreza', 'for_mod_fake', 'equipweight'].some((n) => names.has(n))) return 'old';\r\n  if (['fakefor', 'cstype', 'modatributodefesa', 'equipslot'].some((n) => names.has(n)) || [...names].some((n) => n.startsWith('menace_'))) return 'jda';\r\n  // otherwise by the attributes: scores are around 10, modifiers around 2\r\n  const vals = ATTRS.map(([a]) => Number(attribs.find((x) => String(x?.name).toLowerCase() === a)?.current)).filter(Number.isFinite);\r\n  return vals.length && vals.reduce((n, v) => n + v, 0) / vals.length >= 6 ? 'old' : 'jda';\r\n}\r\n\r\n// ---------- one character ----------\r\nconst ROW =/^repeating_([a-z0-9]+)_(-[A-Za-z0-9_-]{19})_(.+)$/;\r\n\r\nfunction convertDoc(doc, fileName) {\r\n  const ch = doc.character ?? doc;\r\n  const stored = {}; // last one wins, as in Roll20\r\n  const lists = {}; // list → Map(rowId → {field: value})\r\n  for (const a of ch.attribs ?? []) {\r\n    const name = String(a.name);\r\n    const row = ROW.exec(name);\r\n    if (row) {\r\n      const [, list, id, field] = row;\r\n      lists[list] ??= new Map();\r\n      if (!lists[list].has(id)) lists[list].set(id, {});\r\n      lists[list].get(id)[field.toLowerCase()] = a.current;\r\n    } else {\r\n      stored[name.toLowerCase()] = a.current;\r\n      if (a.max !== '' && a.max !== undefined) stored[name.toLowerCase() + '_max_stored'] = a.max;\r\n    }\r\n  }\r\n  const warnings = [];\r\n  const num = (v) => { const n = parseFloat(String(v ?? '').replace(',', '.')); return Number.isFinite(n) ? n : 0; };\r\n  const sign = (n) => (n >= 0 ? `+${n}` : `${n}`);\r\n\r\n  // Worker values, redone here.\r\n  const level = num(stored.charnivel ?? 1) || 1;\r\n  const fixed = {\r\n    bonus_treino: level >= 22 ? 8 : level >= 15 ? 6 : level >= 7 ? 4 : 2,\r\n    penalidades_armadura: Math.abs(num(stored.armadurapenalidade1)) + Math.abs(num(stored.armadurapenalidade2)),\r\n  };\r\n  for (const [a] of ATTRS) {\r\n    // The old sheet keeps the score: modifier = floor(score / 2) − 5 (9 → −1, 26 → +8). Jogo do Ano keeps the modifier.\r\n    // Exports often carry stale or duplicated *_mod values (Roll20 then shows 0), so the stored ones aren't used.\r\n    const raw = num(stored[a]);\r\n    fixed[a + '_mod'] = oldSheet ? Math.floor(raw / 2) - 5 : raw;\r\n  }\r\n  // Carga: quantity × weight of each item (the old sheet's \"equipweight\", Jogo do Ano's \"equipslot\"); over 3 × the Força\r\n  // score, the old sheet takes 2 more from the skills with armor penalty.\r\n  const weightKey = oldSheet ? 'equipweight' : 'equipslot';\r\n  const gear = [];\r\n  for (const r of lists.equipment?.values() ?? []) gear.push(r);\r\n  const load = gear.reduce((n, r) => n + num(r.equipquantity) * num(r[weightKey]), 0);\r\n  fixed.penalidades_armadura_carga = oldSheet ? (load > 3 * num(stored.for) ? 2 : 0) : num(stored.penalidades_armadura_carga);\r\n\r\n  // Evaluate any attribute the way Roll20 would.\r\n  const seen = new Set();\r\n  const value = (name, ctx = {}) => {\r\n    name = name.toLowerCase();\r\n    if (name in ctx) return ctx[name];\r\n    if (name in fixed) return fixed[name];\r\n    if (/temp$|^condicao/.test(name)) return 0; // buffs and conditions off\r\n    if (name in formulas) return evaluate(formulas[name], ctx, name);\r\n    const v = name in stored ? stored[name] : defaults[name];\r\n    if (typeof v === 'string' && /@\\{/.test(v)) return evaluate(v, ctx, name);\r\n    return num(v);\r\n  };\r\n  const evaluate = (expr, ctx = {}, who = '?') => {\r\n    if (seen.has(who)) { warnings.push(`loop in ${who}`); return 0; }\r\n    seen.add(who);\r\n    try {\r\n      let s = String(expr).replace(/@\\{([\\w-]+)\\}/g, (_, n) => `(${value(n, ctx)})`);\r\n      s = s.replace(/\\bfloor\\(/g, 'Math.floor(');\r\n      if (!/^[\\d\\s+\\-*/().]*(Math\\.floor[\\d\\s+\\-*/().]*)*$/.test(s)) { warnings.push(`${who}: can't compute \"${expr}\"`); return 0; }\r\n      const r = Function(`return (${s || 0})`)();\r\n      return Number.isFinite(r) ? r : 0;\r\n    } finally { seen.delete(who); }\r\n  };\r\n  const text = (v) => String(v ?? '').trim();\r\n  const clip = (s, n = 80) => (s.length > n ? s.slice(0, n - 1) + '…' : s);\r\n  const rows = (list) => {\r\n    const m = lists[list];\r\n    if (!m) return [];\r\n    const order = text(stored[`_reporder_repeating_${list}`]).split(',').filter((id) => m.has(id));\r\n    return [...new Set([...order, ...m.keys()])].map((id) => m.get(id));\r\n  };\r\n  // What's written about something, with the sheet's values put in: \"Teste: [[1d20+@{atuacaototal}]]\" → \"[[1d20+22]]\",\r\n  // which CriticalTable rolls when it's sent to the chat; one without dice is worked out (\"CD [[10+8+5]]\" → \"CD 23\").\r\n  // \"@{selected|x}\" and \"@{This Character|x}\" are this sheet's; names it doesn't have, and other characters', stay as they are.\r\n  const me = text(ch.name).replace(/\\s/g, '').toLowerCase();\r\n  const sum = (f) => {\r\n    const s = f.replace(/\\s+/g, '').replace(/\\+-/g, '-').replace(/--/g, '+').replace(/\\+\\+/g, '+');\r\n    if (!/^[\\d+\\-*/().]*(floor\\([\\d+\\-*/().]*\\)[\\d+\\-*/().]*)*$/.test(s) || !/\\d/.test(s)) return null;\r\n    try { const r = Function(`return (${s.replace(/floor\\(/g, 'Math.floor(')})`)(); return Number.isFinite(r) ? r : null; } catch { return null; }\r\n  };\r\n  const withValues = (s) => {\r\n    let out = text(s).replace(/@\\{(?:([^|{}]+)\\|)?([\\w-]+)\\}/g, (all, who, n) => {\r\n      if (who && who.toLowerCase() !== 'selected' && who.replace(/\\s/g, '').toLowerCase() !== me) return all;\r\n      const k = n.toLowerCase(), raw = String((k in stored ? stored[k] : defaults[k]) ?? '');\r\n      if (k in fixed || k in formulas || /@\\{/.test(raw) || /^\\s*-?\\d+([.,]\\d+)?\\s*$/.test(raw)) return String(value(k));\r\n      return text(raw) || (k === 'character_name' && text(ch.name)) || all; // a name, a race…\r\n    });\r\n    // inside out: a roll in a roll (\"[[1d20+[[22+5]]]]\") is its number first\r\n    for (let i = 0; i < 5 && /\\[\\[[^\\]]*\\[\\[/.test(out); i++) out = out.replace(/\\[\\[([^[\\]]*)\\]\\](?=[^[]*\\]\\])/g, (all, f) => { const n = sum(f); return n === null ? `(${f})` : String(n); });\r\n    return out.replace(/\\[\\[([^[\\]]*)\\]\\]/g, (_, f) => {\r\n      const n = sum(f);\r\n      return n !== null ? String(n) : `[[${f.replace(/\\s+/g, '').replace(/\\+-/g, '-').replace(/--/g, '+').replace(/\\+\\+/g, '+')}]]`;\r\n    });\r\n  };\r\n\r\n  // ---------- sheet ----------\r\n  const sections = [];\r\n  const notes = [];\r\n  const defense = defenseTotal(value, stored, defaults, num);\r\n  if (stored.defesatotal !== undefined && num(stored.defesatotal) !== defense) {\r\n    warnings.push(`Defesa: computed ${defense}, Roll20 had ${stored.defesatotal} stored`);\r\n  }\r\n  // The spellcasting attribute (a new spell's CD is 10 + half the level + it): Jogo do Ano's cdatributo; on the older sheet, the\r\n  // one its spells' CDs name most.\r\n  const keyAttr = (() => {\r\n    const named = (w) => ATTRS.find(([a]) => new RegExp(`@\\\\{${a}_mod\\\\}|^${a}$`, 'i').test(text(w)))?.[1];\r\n    if (!oldSheet) return named(stored.cdatributo ?? defaults.cdatributo);\r\n    const count = {};\r\n    for (let c = 1; c <= 5; c++) for (const r of rows(`spells${c}`)) { const n = named(r.spellcd); if (n) count[n] = (count[n] ?? 0) + 1; }\r\n    if (Object.keys(count).length) return Object.keys(count).sort((a, b) => count[b] - count[a])[0];\r\n    // none named: with spells, the highest of the casters' attributes (Inteligência, Sabedoria, Carisma); the player may change it\r\n    if (![1, 2, 3, 4, 5].some((c) => rows(`spells${c}`).length)) return undefined;\r\n    return ATTRS.filter(([a]) => ['int', 'sab', 'car'].includes(a)).sort(([a], [b]) => fixed[b + '_mod'] - fixed[a + '_mod'])[0][1];\r\n  })();\r\n  const hpMax = value('vida_max');\r\n  const mpMax = value('mana_max');\r\n  sections.push({\r\n    title: 'Personagem',\r\n    entries: [\r\n      ['Jogador', stored.playername], ['Raça', stored.trace], ['Origem', stored.torigin],\r\n      ['Classe', stored.tlevel], ['Nível', stored.charnivel],\r\n    ].filter(([, v]) => text(v)).map(([label, v]) => ({ label, value: label === 'Nível' ? level : clip(text(v), 200) }))\r\n      .concat([\r\n        { label: 'PV', value: num(stored.vida), max: hpMax },\r\n        { label: 'PM', value: num(stored.mana), max: mpMax },\r\n        { label: 'Defesa', value: defense, text: defenseParts(value, stored, defaults, num, sign) },\r\n        ...(oldSheet ? [] : [{ label: 'CD de magia', value: value('cdtotal') }]),\r\n        ...(keyAttr ? [{ label: 'Atributo-chave', value: `=%${keyAttr}` }] : []),\r\n      ]),\r\n  });\r\n  sections.push({\r\n    title: 'Atributos', columns: 3,\r\n    entries: ATTRS.map(([a, label]) => ({ label, value: fixed[a + '_mod'], roll: sign(fixed[a + '_mod']) })),\r\n  });\r\n  // Armor and shield: each a box (worn or not) with its Defesa and penalty.\r\n  const worn = [[stored.armadura1, stored.armaduradefesa1, stored.armadurapenalidade1], [stored.armadura2, stored.armaduradefesa2, stored.armadurapenalidade2]]\r\n    .filter(([n]) => text(n));\r\n  if (worn.length) sections.push({\r\n    title: 'Armadura e Escudo', labels: { value: 'Defesa' }, fields: [{ name: 'Penalidade', type: 'number' }],\r\n    entries: worn.map(([n, d, p]) => ({ label: clip(text(n)), value: num(d), check: true, on: true, cells: { Penalidade: Math.abs(num(p)) } })),\r\n  });\r\n  const skillTotals = {};\r\n  sections.push({\r\n    title: 'Perícias',\r\n    entries: SKILLS.flatMap(([key, label]) => {\r\n      if (key.startsWith('oficio')) {\r\n        const what = text(stored[key + 'nome']);\r\n        if (!what) return [];\r\n        label = `${label} (${what})`;\r\n      }\r\n      const total = value(key + 'total');\r\n      skillTotals[key] = total;\r\n      const trained = num(stored[key + '_treinada']) === 1;\r\n      // As on Roll20's row: the attribute chosen, training, others; half the level is in the total but not shown.\r\n      const pick = text(stored[key + 'atributo2'] ?? defaults[key + 'atributo2']);\r\n      const attr = ATTRS.find(([a]) => pick.includes(`@{${a}_mod}`));\r\n      // The total as parts (docs/character-sheet-json.md): the attribute is the Atributos entry, so changing either changes\r\n      // the skill; training is a box. What's left (armor and load penalty…) is a part of its own.\r\n      const part = { attr: attr ? fixed[attr[0] + '_mod'] : 0, half: Math.floor(level / 2), train: trained ? fixed.bonus_treino : 0, other: num(stored[key + 'outros']) };\r\n      const rest = total - part.half - part.attr - part.train - part.other;\r\n      const e = {\r\n        label: clip(label), roll: sign(total),\r\n        parts: [\r\n          ...(attr ? [{ label: attr[0].toUpperCase(), of: attr[1] }] : []),\r\n          { label: '½ nível', value: part.half },\r\n          { label: 'treino', value: fixed.bonus_treino, check: true, on: trained },\r\n          { label: 'outros', value: part.other },\r\n          ...(rest ? [{ label: rest < 0 ? 'penalidade' : 'ajuste', value: rest }] : []),\r\n        ],\r\n      };\r\n      if (key === 'iniciativa') e.kind = 'initiative';\r\n      return [e];\r\n    }),\r\n  });\r\n\r\n  // Attacks, powers and spells are actions of the system's kinds (Ataque, Poder, Magia: the Tormenta20 system file): their\r\n  // columns are the kind's fields, and the kind rolls them (hit and damage, the PM cost, the CD and the save). Choices are\r\n  // written as the system's lists name them; what isn't one of them stays as written.\r\n  const given = (v) => (/^-*$/.test(text(v)) ? '' : text(v)); // \"-\": none\r\n  const cap = (v) => v.charAt(0).toUpperCase() + v.slice(1);\r\n  const plain = (s) => text(s).normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();\r\n  const LISTS = {\r\n    Execução: ['Livre', 'Reação', 'Movimento', 'Padrão', 'Completa'],\r\n    Alcance: ['Pessoal', 'Toque', 'Curto', 'Médio', 'Longo', 'Ilimitado'],\r\n    Escola: ['Abjuração', 'Adivinhação', 'Convocação', 'Encantamento', 'Evocação', 'Ilusão', 'Necromancia', 'Transmutação'],\r\n    Duração: ['Instantânea', '1 Rodada', '1d4 rodadas', 'Sustentada', 'Cena', '1 dia', 'Permanente'],\r\n    Resistência: ['Nenhuma', 'Reflexos Metade', 'Reflexos Parcial', 'Fortitude Metade', 'Fortitude Parcial', 'Vontade Anula', 'Vontade Parcial'],\r\n  };\r\n  const ALIAS = { voce: 'Pessoal', dia: '1 dia', rodada: '1 Rodada' };\r\n  // the list's own name: \"padrão\" → Padrão, \"Ação de Movimento\" → Movimento, \"(Necromancia)\" → Necromancia\r\n  const choose = (list, v) => {\r\n    const w = plain(given(v));\r\n    if (!w) return '';\r\n    return LISTS[list].find((o) => plain(o) === w) ?? (ALIAS[w] && LISTS[list].includes(ALIAS[w]) ? ALIAS[w] : undefined)\r\n      ?? LISTS[list].find((o) => new RegExp(`\\\\b${plain(o)}\\\\b`).test(w)) ?? cap(given(v));\r\n  };\r\n  // \"Fortitude reduz à metade\" → Fortitude Metade; \"Fortitude Parcial ou Reflexos anula\" → Fortitude Parcial\r\n  const resistance = (v) => {\r\n    const w = plain(given(v)).replace(/\\./g, '');\r\n    if (!w || /^nenhum/.test(w)) return '';\r\n    const first = w.split(/ ou |\\(/)[0], save = /fortitude|reflexos|vontade/.exec(first)?.[0];\r\n    const how = /metade|reduz/.test(first) ? 'Metade' : /parcial/.test(first) ? 'Parcial' : /anula|desacredita/.test(first) ? 'Anula' : '';\r\n    const name = save && how ? `${cap(save)} ${how}` : '';\r\n    return LISTS.Resistência.includes(name) ? name : cap(given(v));\r\n  };\r\n  // The dice of \"causa 2d8+2 pontos de dano\" (Dano) or \"recupera [[2d8+2]] pontos de vida\" (Cura), before the \"+N PM:\" improvements.\r\n  const rolled = (body) => {\r\n    const main = text(body).split(/\\n\\s*\\+\\d+ PM/)[0];\r\n    const m = /\\[?\\[?(\\d+d\\d+(?:\\s*[+-]\\s*\\d+)?)\\]?\\]?\\s+pontos de (dano|vida)/i.exec(main);\r\n    return m ? { [m[2].toLowerCase() === 'dano' ? 'Dano' : 'Cura']: m[1].replace(/\\s+/g, '') } : {};\r\n  };\r\n  const columns = (spec) => spec.map(([name, type, list]) => ({ name, type, ...(list ? { options: [], list } : {}) }));\r\n  const filled = (cells) => {\r\n    for (const k of Object.keys(cells)) if (cells[k] === '' || cells[k] === undefined) delete cells[k];\r\n    return cells;\r\n  };\r\n  const entryOf = (label, body, cells, steps) => ({\r\n    label: clip(label), ...(body ? { text: clip(body, 4000) } : {}),\r\n    ...(Object.keys(cells).length ? { cells } : {}), ...(steps ? { action: { steps } } : {}),\r\n  });\r\n\r\n  const ATAQUE = columns([['Bônus Ataque', 'number'], ['Dano', 'number'], ['Dano Extra', 'formula'], ['Crítico', 'number'],\r\n    ['Multiplicador', 'number'], ['Tipo de Dano', 'choice', '@damage'], ['Perícia utilizada', 'choice', '@attacks'],\r\n    ['Alcance', 'choice', 'Alcance'], ['Atributo no dano', 'choice', 'Atributo'], ['Efeito', 'choice', '@effects'], ['Custo', 'number']]);\r\n  const attacks = [];\r\n  for (const r of rows('attacks')) {\r\n    const name = text(r.nomeataque);\r\n    if (!/\\p{L}/u.test(name) || (r.danoataque === undefined && r.bonusataque === undefined)) continue; // dividers\r\n    const skill = text(r.ataquepericia || defaults.ataquepericia);\r\n    // Dano: the weapon's own damage (a critical multiplies its dice). Dano Extra: the rest, as written (a partner's 1d8, +4…),\r\n    // added once; a formula, so the player may edit it or add %Carisma. The attribute is its own choice, added by the kind.\r\n    const part = (v) => { const t = text(v).replace(/\\s+/g, ''); return /^[+-]?0*$/.test(t) ? '' : t; };\r\n    const dano = part(r.danoataque);\r\n    const extra = [part(r.dadoextraataque), part(r.danoextraataque)];\r\n    const how = text(r.modatributodano), attr = ATTRS.find(([a]) => how === `@{${a}_mod}`);\r\n    if (how && !attr) { const n = evaluate(how, {}, 'modatributodano'); if (n) extra.push(String(n)); }\r\n    const extraText = extra.filter(Boolean).join('+').replace(/\\+-/g, '-').replace(/^\\+/, '');\r\n    const dice = /\\d*d\\d+/i.test(dano) ? [dano] : [];\r\n    const cells = filled({\r\n      'Bônus Ataque': num(r.bonusataque), Dano: dano,\r\n      'Dano Extra': extraText,\r\n      Crítico: num(r.margemcriticoataque) || 20, Multiplicador: num(r.multiplicadorcriticoataque) || 2,\r\n      'Tipo de Dano': cap(given(r.ataquetipodedano)), 'Perícia utilizada': SKILLS.find(([k]) => skill.includes(`@{${k}total}`))?.[1],\r\n      Alcance: choose('Alcance', r.ataquealcance), 'Atributo no dano': attr?.[1],\r\n    });\r\n    // with no dice, the attack is the hit alone\r\n    const steps = dice.length ? undefined : [{ do: 'atk', hit: '%{Perícia utilizada}+%{Bônus Ataque}' }, { do: 'effect', label: '%{Efeito}' }];\r\n    attacks.push(entryOf(name, withValues(r.ataquedescricao), cells, steps));\r\n  }\r\n  if (attacks.length) sections.push({ title: 'Ataques', columns: 1, addable: true, kind: 'Ataque', fields: ATAQUE, entries: attacks });\r\n\r\n  // Habilidades and Poderes: the Poder kind. Its type from the name (\"(Bardo 2)\" → Classe, \"Origem - …\" → Origem, a god's → Concedido);\r\n  // what it costs and takes from the text (\"você pode gastar uma ação de movimento e 2 PM\"), or Jogo do Ano's own boxes.\r\n  const PODER = columns([['Tipo', 'choice', 'Poder'], ['Execução', 'choice', 'Execução'], ['Custo', 'number'], ['Pré-requisito', 'text'],\r\n    ['Efeito', 'choice', '@effects'], ['Cura', 'number'], ['Dano', 'number']]);\r\n  const GODS = 'aharadak|allihanna|arsenal|azgher|hyninn|kallyadranoch|khalmyr|lena|lin-wu|marah|megalokk|nimb|oceano|sszzaas|tanna-toh|tenebra|thwor|thyatis|valkaria|wynna';\r\n  const CLASSES = 'arcanista|barbaro|bardo|bucaneiro|cacador|cavaleiro|clerigo|druida|frade|guerreiro|inventor|ladino|lutador|nobre|paladino|treino|epico';\r\n  const powerType = (label) => {\r\n    const w = plain(label);\r\n    if (/\\borigem\\b/.test(w)) return 'Origem';\r\n    if (/\\braca\\b|\\bracial\\b/.test(w)) return 'Raça';\r\n    if (new RegExp(`\\\\b(concedido|devocao|${GODS})\\\\b`).test(w)) return 'Concedido';\r\n    if (new RegExp(`\\\\b(${CLASSES})\\\\b`).test(w)) return 'Classe';\r\n    return '';\r\n  };\r\n  const powerUse = (body) => {\r\n    const w = plain(body), m = /(?:pode|deve) gastar ([^.+]{0,40}?)(?<!ate )\\b(\\d+) pm\\b/.exec(w);\r\n    if (!m) return {};\r\n    const sentence = w.slice(w.lastIndexOf('.', m.index) + 1, (w.indexOf('.', m.index + m[0].length) + 1 || w.length + 1) - 1);\r\n    const act = /\\breacao\\b/.test(sentence) ? 'Reação' : /acao padrao/.test(sentence) ? 'Padrão' : /acao de movimento/.test(sentence) ? 'Movimento'\r\n      : /acao completa/.test(sentence) ? 'Completa' : /acao livre/.test(sentence) ? 'Livre' : '';\r\n    return { Custo: Number(m[2]), Execução: act };\r\n  };\r\n  const powers = (title, list, nameKey, descKey) => {\r\n    const items = rows(list).filter((r) => /\\p{L}/u.test(text(r[nameKey])));\r\n    if (!items.length) return;\r\n    sections.push({\r\n      title, columns: 1, addable: true, kind: 'Poder', fields: PODER,\r\n      entries: items.map((r) => {\r\n        const name = text(r[nameKey]), body = withValues(r[descKey]), use = powerUse(body);\r\n        const own = { Execução: given(r.skillexecucao) ? choose('Execução', r.skillexecucao) : '', Custo: num(r.skillpm) || '' };\r\n        if (/^[\\s\\-=_*~#]{3,}|[\\-=_*~#]{3,}\\s*$/.test(name)) return entryOf(name, body, {}); // a divider: \"--- Humano ---\"\r\n        const Custo = own.Custo || use.Custo, { Dano, Cura } = Custo ? rolled(body) : {}; // dice only of what's used (a natural weapon's aren't)\r\n        return entryOf(name, body, filled({ Tipo: powerType(name), Execução: own.Execução || use.Execução, Custo, Cura, Dano }));\r\n      }),\r\n    });\r\n  };\r\n  powers('Habilidades', 'abilities', 'nameability', 'abilitydescription');\r\n  powers('Poderes', 'powers', 'namepower', 'powerdescription');\r\n\r\n  // Spells: the Magia kind; the circle sets the PM cost. The CD is left to the kind's (10 + half the level + Atributo-chave)\r\n  // when it's that; otherwise, as a formula of the sheet.\r\n  const attrOf = (k) => ATTRS.find(([a]) => a === k.toLowerCase().slice(0, 3));\r\n  const keyCode = ATTRS.find(([, l]) => l === keyAttr)?.[0];\r\n  const usualCd = keyCode !== undefined ? 10 + Math.floor(level / 2) + fixed[keyCode + '_mod'] : undefined;\r\n  // The older sheet's [[12+@{metade_do_nivel}+@{car_mod}]] → =12+floor(%Nível/2)+%Carisma, \"CAR\" → the usual 10 + half the\r\n  // level + Carisma; Jogo do Ano's is the sheet's CD de magia plus the spell's.\r\n  const spellCd = (raw) => {\r\n    const w = given(raw);\r\n    if (!oldSheet) {\r\n      const n = num(w), usual = value('cdtotal') === usualCd;\r\n      if (usual) return n ? `=10+floor(%Nível/2)+%{Atributo-chave}${sign(n)}` : undefined;\r\n      return n ? `=%{CD de magia}${sign(n)}` : '=%{CD de magia}';\r\n    }\r\n    if (!w) return undefined;\r\n    if (/^-?\\d+$/.test(w)) return Number(w);\r\n    const attr = /^[a-z]{3}$/i.test(w) && attrOf(w);\r\n    if (attr) return attr[1] === keyAttr ? undefined : `=10+floor(%Nível/2)+%${attr[1]}`;\r\n    const f = /^\\[\\[(.*)\\]\\]$/.exec(w)?.[1];\r\n    if (!f) return undefined;\r\n    let ok = true;\r\n    const out = f.replace(/@\\{([\\w-]+)\\}/g, (_, n) => {\r\n      const k = n.toLowerCase(), a = /^(\\w{3})_mod$/.exec(k);\r\n      if (k === 'metade_do_nivel') return 'floor(%Nível/2)';\r\n      if (a && attrOf(a[1])) return `%${attrOf(a[1])[1]}`;\r\n      ok = false; return '';\r\n    }).replace(/\\s+/g, '');\r\n    if (ok && out === `10+floor(%Nível/2)+%${keyAttr}`) return undefined;\r\n    return ok && /^[\\d+\\-*/().%\\wÀ-ú{}]*$/u.test(out) ? `=${out}` : evaluate(f, {}, 'spellcd') || undefined;\r\n  };\r\n  const MAGIA = columns([['Círculo', 'choice', 'Círculo'], ['Escola', 'choice', 'Escola'], ['CD', 'number'], ['Execução', 'choice', 'Execução'],\r\n    ['Alcance', 'choice', 'Alcance'], ['Alvo', 'text'], ['Área', 'text'], ['Duração', 'choice', 'Duração'],\r\n    ['Resistência', 'choice', 'Resistência'], ['Efeito', 'choice', '@effects'], ['Dano', 'number'], ['Cura', 'text']]);\r\n  for (let c = 1; c <= 5; c++) {\r\n    const items = rows(`spells${c}`).filter((r) => /\\p{L}/u.test(text(r.namespell)));\r\n    if (!items.length) continue;\r\n    sections.push({\r\n      title: `Magias de ${c}º círculo`, columns: 1, addable: true, kind: 'Magia', fields: MAGIA,\r\n      entries: items.map((r) => {\r\n        const where = given(r.spellalvoarea), area = /^(linha|cone|esfera|quadrado|cilindro|cubo|area)\\b/.test(plain(where));\r\n        const body = withValues(r.spelldescription);\r\n        return entryOf(text(r.namespell), body, filled({\r\n          Círculo: String(c), Escola: choose('Escola', r.spelltipo), CD: spellCd(r.spellcd), Execução: choose('Execução', r.spellexecucao),\r\n          Alcance: choose('Alcance', r.spellalcance), [area ? 'Área' : 'Alvo']: where, Duração: choose('Duração', r.spellduracao),\r\n          Resistência: resistance(r.spellresistencia), ...rolled(body),\r\n        }));\r\n      }),\r\n    });\r\n  }\r\n  const items = rows('equipment').filter((r) => text(r.equipname));\r\n  const money = [['T$', stored.ts], ['TO', stored.to], ['Joia', stored.joia]].filter(([, v]) => text(v));\r\n  if (items.length || money.length) {\r\n    sections.push({\r\n      title: 'Equipamento', addable: true,\r\n      fields: [{ name: 'Quantidade', type: 'number' }, { name: 'Espaços', type: 'number', total: true }],\r\n      entries: [\r\n        ...items.map((r) => {\r\n          const cells = {};\r\n          if (text(r.equipquantity)) cells.Quantidade = num(r.equipquantity);\r\n          if (num(r[weightKey])) cells.Espaços = num(r[weightKey]);\r\n          return { label: clip(text(r.equipname)), ...(Object.keys(cells).length ? { cells } : {}) };\r\n        }),\r\n        ...(load ? [{ label: 'Carga', value: Math.round(load * 10) / 10 }] : []),\r\n        ...money.map(([label, v]) => ({ label, value: /^\\s*-?\\d+([.,]\\d+)?\\s*$/.test(text(v)) ? num(v) : clip(text(v), 200) })),\r\n      ],\r\n    });\r\n  }\r\n  if (text(stored.proficiencias)) notes.unshift(`Proficiências: ${text(stored.proficiencias)}`);\r\n  if (text(stored.charnotes)) notes.push(`\\nAnotações\\n${text(stored.charnotes)}`);\r\n  const macros = (ch.abilities ?? []).filter((a) => text(a.action));\r\n  if (macros.length) notes.push(`\\nMacros do Roll20 (não importadas)\\n${macros.map((a) => `• ${a.name}: ${text(a.action)}`).join('\\n')}`);\r\n\r\n  // Limits (docs/character-sheet-json.md): 50 sections, 300 entries.\r\n  let room = 300;\r\n  for (const s of sections) {\r\n    if (s.entries.length > room) { warnings.push(`${s.title}: cut to ${room} entries (300 per sheet)`); s.entries = s.entries.slice(0, room); }\r\n    room -= s.entries.length;\r\n  }\r\n\r\n  const sheet = {\r\n    format: 'criticaltable-sheet',\r\n    name: text(ch.name) || fileName,\r\n    system: 'Tormenta20',\r\n    sections: sections.filter((s) => s.entries.length),\r\n    notes: notes.join('\\n').trim() || undefined,\r\n  };\r\n  return { sheet, warnings, skillTotals, defense, hp: [num(stored.vida), hpMax], mp: [num(stored.mana), mpMax] };\r\n}\r\n\r\n// Defesa's parts, as Roll20's row shows them: 10 + attribute (when ticked) + armor + shield + others.\r\nfunction defenseParts(value, stored, defaults, num, sign) {\r\n  const { useAttr, attr } = defenseAttr(stored, defaults);\r\n  const which = attr.replace(/_?mod$/, '');\r\n  return [\r\n    '10',\r\n    `${which.toUpperCase()} ${useAttr ? sign(value(which + '_mod')) : '(não)'}`,\r\n    `armadura ${sign(num(stored.armaduradefesa1))}`, `escudo ${sign(num(stored.armaduradefesa2))}`,\r\n    `outros ${sign(num(stored.defesaoutros))}`,\r\n  ].join(' · ');\r\n}\r\n\r\n// Defesa (sheet worker): 10 + armor + shield + others + the chosen attribute (Destreza by default, when ticked).\r\nfunction defenseTotal(value, stored, defaults, num) {\r\n  let total = 10 + num(stored.armaduradefesa1) + num(stored.armaduradefesa2) + num(stored.defesaoutros);\r\n  const { useAttr, attr } = defenseAttr(stored, defaults);\r\n  if (useAttr) total += value(attr);\r\n  return total;\r\n}\r\n\r\n// The old sheet adds Destreza when \"defesadestreza\" is Sim (1, the default; Não in heavy armor); Jogo do Ano has the\r\n// tick as \"defesaatributo\" and lets the attribute be chosen (\"modatributodefesa\").\r\nfunction defenseAttr(stored, defaults) {\r\n  if (oldSheet) return { useAttr: String(stored.defesadestreza ?? defaults.defesadestreza ?? '1') === '1', attr: 'des_mod' };\r\n  return {\r\n    useAttr: String(stored.defesaatributo ?? defaults.defesaatributo ?? '1') === '1',\r\n    attr: String(stored.modatributodefesa || defaults.modatributodefesa || 'des_mod').replace(/\\W/g, ''),\r\n  };\r\n}\r\n\r\n\r\n// Only exports of this script's Roll20 sheet: with the other sheet's script also on the table, each reads its own.\r\nfunction accepts(data) {\r\n  return sheetModel(data) === (oldSheet ? 'old' : 'jda');\r\n}\r\n\r\nfunction convert(data) {\r\n  const { sheet, warnings } = convertDoc(data, 'Personagem');\r\n  if (warnings.length) sheet.notes = ['Avisos da conversão', ...warnings.map((w) => '• ' + w)].join('\\n') + (sheet.notes ? '\\n\\n' + sheet.notes : '');\r\n  return sheet;\r\n}\r\n"
+  },
+  {
+   "name": "tormenta20-Roll20-converter20261216.js",
+   "code": "// Tormenta20 (Roll20, the older \"Tormenta20\" sheet) character export → CriticalTable sheet. A converter script for a table:\r\n// Game master panel → System → Sheets. Made by tools/roll20-tormenta20/convert.mjs --script; don't edit, make it again.\r\nconst oldSheet = true;\r\nconst formulas = {\"for_mod_fake\":\"@{for_mod}\",\"des_mod_fake\":\"@{des_mod}\",\"con_mod_fake\":\"@{con_mod}\",\"int_mod_fake\":\"@{int_mod}\",\"sab_mod_fake\":\"@{sab_mod}\",\"car_mod_fake\":\"@{car_mod}\",\"defesafake\":\"@{defesatotal}\",\"defesaarmadura\":\"@{armaduradefesa1}\",\"defesaescudo\":\"@{armaduradefesa2}\",\"acrobaciatotal\":\"@{metade_do_nivel} + @{acrobaciaatributo2} + @{acrobaciatreino} + @{acrobaciaoutros} -1 * @{penalidades_armadura} -1 * @{penalidades_armadura_carga}\",\"acrobacianivel\":\"@{metade_do_nivel}\",\"acrobaciatreino\":\"@{bonus_treino}*@{acrobacia_treinada}\",\"adestramentototal\":\"@{metade_do_nivel} + @{adestramentoatributo2} + @{adestramentotreino} + @{adestramentooutros}\",\"adestramentotreino\":\"@{bonus_treino}*@{adestramento_treinada}\",\"atletismototal\":\"@{metade_do_nivel} + @{atletismoatributo2} + @{atletismotreino} + @{atletismooutros}\",\"atletismotreino\":\"@{bonus_treino}*@{atletismo_treinada}\",\"atuacaototal\":\"@{metade_do_nivel} + @{atuacaoatributo2} + @{atuacaotreino} + @{atuacaooutros}\",\"atuacaotreino\":\"@{bonus_treino}*@{atuacao_treinada}\",\"cavalgartotal\":\"@{metade_do_nivel} + @{cavalgaratributo2} + @{cavalgartreino} + @{cavalgaroutros}\",\"cavalgartreino\":\"@{bonus_treino}*@{cavalgar_treinada}\",\"conhecimentototal\":\"@{metade_do_nivel} + @{conhecimentoatributo2} + @{conhecimentotreino} + @{conhecimentooutros}\",\"conhecimentotreino\":\"@{bonus_treino}*@{conhecimento_treinada}\",\"curatotal\":\"@{metade_do_nivel} + @{curaatributo2} + @{curatreino} + @{curaoutros}\",\"curatreino\":\"@{bonus_treino}*@{cura_treinada}\",\"diplomaciatotal\":\"@{metade_do_nivel} + @{diplomaciaatributo2} + @{diplomaciatreino} + @{diplomaciaoutros}\",\"diplomaciatreino\":\"@{bonus_treino}*@{diplomacia_treinada}\",\"enganacaototal\":\"@{metade_do_nivel} + @{enganacaoatributo2} + @{enganacaotreino} + @{enganacaooutros}\",\"enganacaotreino\":\"@{bonus_treino}*@{enganacao_treinada}\",\"fortitudetotal\":\"@{metade_do_nivel} + @{fortitudeatributo2} + @{fortitudetreino} + @{fortitudeoutros}\",\"fortitudetreino\":\"@{bonus_treino}*@{fortitude_treinada}\",\"furtividadetotal\":\"@{metade_do_nivel} + @{furtividadeatributo2} + @{furtividadetreino} + @{furtividadeoutros} -1 * @{penalidades_armadura} -1 * @{penalidades_armadura_carga}\",\"furtividadetreino\":\"@{bonus_treino}*@{furtividade_treinada}\",\"guerratotal\":\"@{metade_do_nivel} + @{guerraatributo2} + @{guerratreino} + @{guerraoutros}\",\"guerratreino\":\"@{bonus_treino}*@{guerra_treinada}\",\"iniciativatotal\":\"@{metade_do_nivel} + @{iniciativaatributo2} + @{iniciativatreino} + @{iniciativaoutros}\",\"iniciativatreino\":\"@{bonus_treino}*@{iniciativa_treinada}\",\"intimidacaototal\":\"@{metade_do_nivel} + @{intimidacaoatributo2} + @{intimidacaotreino} + @{intimidacaooutros}\",\"intimidacaotreino\":\"@{bonus_treino}*@{intimidacao_treinada}\",\"intuicaototal\":\"@{metade_do_nivel} + @{intuicaoatributo2} + @{intuicaotreino} + @{intuicaooutros}\",\"intuicaotreino\":\"@{bonus_treino}*@{intuicao_treinada}\",\"investigacaototal\":\"@{metade_do_nivel} + @{investigacaoatributo2} + @{investigacaotreino} + @{investigacaooutros}\",\"investigacaotreino\":\"@{bonus_treino}*@{investigacao_treinada}\",\"jogatinatotal\":\"@{metade_do_nivel} + @{jogatinaatributo2} + @{jogatinatreino} + @{jogatinaoutros}\",\"jogatinatreino\":\"@{bonus_treino}*@{jogatina_treinada}\",\"ladinagemtotal\":\"@{metade_do_nivel} + @{ladinagematributo2} + @{ladinagemtreino} + @{ladinagemoutros} -1 * @{penalidades_armadura} -1 * @{penalidades_armadura_carga}\",\"ladinagemtreino\":\"@{bonus_treino}*@{ladinagem_treinada}\",\"lutatotal\":\"@{metade_do_nivel} + @{lutaatributo2} + @{lutatreino} + @{lutaoutros}\",\"lutatreino\":\"@{bonus_treino}*@{luta_treinada}\",\"misticismototal\":\"@{metade_do_nivel} + @{misticismoatributo2} + @{misticismotreino} + @{misticismooutros}\",\"misticismotreino\":\"@{bonus_treino}*@{misticismo_treinada}\",\"nobrezatotal\":\"@{metade_do_nivel} + @{nobrezaatributo2} + @{nobrezatreino} + @{nobrezaoutros}\",\"nobrezatreino\":\"@{bonus_treino}*@{nobreza_treinada}\",\"oficiototal\":\"@{metade_do_nivel} + @{oficioatributo2} + @{oficiotreino} + @{oficiooutros}\",\"oficiotreino\":\"@{bonus_treino}*@{oficio_treinada}\",\"oficio2total\":\"@{metade_do_nivel} + @{oficio2atributo2} + @{oficio2treino} + @{oficio2outros}\",\"oficio2treino\":\"@{bonus_treino}*@{oficio2_treinada}\",\"percepcaototal\":\"@{metade_do_nivel} + @{percepcaoatributo2} + @{percepcaotreino} + @{percepcaooutros}\",\"percepcaotreino\":\"@{bonus_treino}*@{percepcao_treinada}\",\"pilotagemtotal\":\"@{metade_do_nivel} + @{pilotagematributo2} + @{pilotagemtreino} + @{pilotagemoutros}\",\"pilotagemtreino\":\"@{bonus_treino}*@{pilotagem_treinada}\",\"pontariatotal\":\"@{metade_do_nivel} + @{pontariaatributo2} + @{pontariatreino} + @{pontariaoutros}\",\"pontariatreino\":\"@{bonus_treino}*@{pontaria_treinada}\",\"reflexostotal\":\"@{metade_do_nivel} + @{reflexosatributo2} + @{reflexostreino} + @{reflexosoutros}\",\"reflexostreino\":\"@{bonus_treino}*@{reflexos_treinada}\",\"religiaototal\":\"@{metade_do_nivel} + @{religiaoatributo2} + @{religiaotreino} + @{religiaooutros}\",\"religiaotreino\":\"@{bonus_treino}*@{religiao_treinada}\",\"sobrevivenciatotal\":\"@{metade_do_nivel} + @{sobrevivenciaatributo2} + @{sobrevivenciatreino} + @{sobrevivenciaoutros}\",\"sobrevivenciatreino\":\"@{bonus_treino}*@{sobrevivencia_treinada}\",\"vontadetotal\":\"@{metade_do_nivel} + @{vontadeatributo2} + @{vontadetreino} + @{vontadeoutros}\",\"vontadetreino\":\"@{bonus_treino}*@{vontade_treinada}\",\"metade_do_nivel\":\"floor(@{charnivel}/2)\",\"vida_max\":\"@{vidatotal} + @{vidatemp}\",\"mana_max\":\"@{manatotal} + @{manatemp}\"};\r\nconst defaults = {\"ataquepericia\":\"@{lutatotal}\",\"modatributodano\":\"0\",\"defesadestreza\":\"1\",\"acrobaciaatributo2\":\"@{des_mod}\",\"adestramentoatributo2\":\"@{car_mod}\",\"atletismoatributo2\":\"@{for_mod}\",\"atuacaoatributo2\":\"@{car_mod}\",\"cavalgaratributo2\":\"@{des_mod}\",\"conhecimentoatributo2\":\"@{int_mod}\",\"curaatributo2\":\"@{sab_mod}\",\"diplomaciaatributo2\":\"@{car_mod}\",\"enganacaoatributo2\":\"@{car_mod}\",\"fortitudeatributo2\":\"@{con_mod}\",\"furtividadeatributo2\":\"@{des_mod}\",\"guerraatributo2\":\"@{int_mod}\",\"iniciativaatributo2\":\"@{des_mod}\",\"intimidacaoatributo2\":\"@{car_mod}\",\"intuicaoatributo2\":\"@{sab_mod}\",\"investigacaoatributo2\":\"@{int_mod}\",\"jogatinaatributo2\":\"@{car_mod}\",\"ladinagematributo2\":\"@{des_mod}\",\"lutaatributo2\":\"@{for_mod}\",\"misticismoatributo2\":\"@{int_mod}\",\"nobrezaatributo2\":\"@{int_mod}\",\"oficioatributo2\":\"@{int_mod}\",\"oficio2atributo2\":\"@{int_mod}\",\"percepcaoatributo2\":\"@{sab_mod}\",\"pilotagematributo2\":\"@{des_mod}\",\"pontariaatributo2\":\"@{des_mod}\",\"reflexosatributo2\":\"@{des_mod}\",\"religiaoatributo2\":\"@{sab_mod}\",\"sobrevivenciaatributo2\":\"@{sab_mod}\",\"vontadeatributo2\":\"@{sab_mod}\",\"character_name\":\"\",\"playername\":\"\",\"trace\":\"\",\"torigin\":\"\",\"tlevel\":\"\",\"for\":\"10\",\"des\":\"10\",\"con\":\"10\",\"int\":\"10\",\"sab\":\"10\",\"car\":\"10\",\"vidatotal\":\"0\",\"vida\":\"0\",\"vidatemp\":\"0\",\"manatotal\":\"0\",\"mana\":\"0\",\"manatemp\":\"0\",\"nomeataque\":\"\",\"bonusataque\":\"0\",\"danoataque\":\"0\",\"danoextraataque\":\"0\",\"margemcriticoataque\":\"20\",\"multiplicadorcriticoataque\":\"2\",\"danocriticoataque\":\"0\",\"ataquedescricao\":\"\",\"ataquetipodedano\":\"\",\"ataquealcance\":\"\",\"defesaoutros\":\"0\",\"armadura1\":\"Armadura\",\"armaduradefesa1\":\"0\",\"armadurapenalidade1\":\"0\",\"armadura2\":\"Escudo\",\"armaduradefesa2\":\"0\",\"armadurapenalidade2\":\"0\",\"nameability\":\"\",\"namepower\":\"\",\"namespell\":\"\",\"spelltipo\":\"\",\"spellcd\":\"\",\"spellexecucao\":\"\",\"spellalcance\":\"\",\"spellduracao\":\"\",\"spellalvoarea\":\"\",\"spellresistencia\":\"\",\"charnivel\":\"1\",\"acrobacia_treinada\":\"0\",\"acrobaciaoutros\":\"0\",\"adestramento_treinada\":\"0\",\"adestramentooutros\":\"0\",\"atletismo_treinada\":\"0\",\"atletismooutros\":\"0\",\"atuacao_treinada\":\"0\",\"atuacaooutros\":\"0\",\"cavalgar_treinada\":\"0\",\"cavalgaroutros\":\"0\",\"conhecimento_treinada\":\"0\",\"conhecimentooutros\":\"0\",\"cura_treinada\":\"0\",\"curaoutros\":\"0\",\"diplomacia_treinada\":\"0\",\"diplomaciaoutros\":\"0\",\"enganacao_treinada\":\"0\",\"enganacaooutros\":\"0\",\"fortitude_treinada\":\"0\",\"fortitudeoutros\":\"0\",\"furtividade_treinada\":\"0\",\"furtividadeoutros\":\"0\",\"guerra_treinada\":\"0\",\"guerraoutros\":\"0\",\"iniciativa_treinada\":\"0\",\"iniciativaoutros\":\"0\",\"intimidacao_treinada\":\"0\",\"intimidacaooutros\":\"0\",\"intuicao_treinada\":\"0\",\"intuicaooutros\":\"0\",\"investigacao_treinada\":\"0\",\"investigacaooutros\":\"0\",\"jogatina_treinada\":\"0\",\"jogatinaoutros\":\"0\",\"ladinagem_treinada\":\"0\",\"ladinagemoutros\":\"0\",\"luta_treinada\":\"0\",\"lutaoutros\":\"0\",\"misticismo_treinada\":\"0\",\"misticismooutros\":\"0\",\"nobreza_treinada\":\"0\",\"nobrezaoutros\":\"0\",\"oficio_treinada\":\"0\",\"oficiooutros\":\"0\",\"oficio2_treinada\":\"0\",\"oficio2outros\":\"0\",\"percepcao_treinada\":\"0\",\"percepcaooutros\":\"0\",\"pilotagem_treinada\":\"0\",\"pilotagemoutros\":\"0\",\"pontaria_treinada\":\"0\",\"pontariaoutros\":\"0\",\"reflexos_treinada\":\"0\",\"reflexosoutros\":\"0\",\"religiao_treinada\":\"0\",\"religiaooutros\":\"0\",\"sobrevivencia_treinada\":\"0\",\"sobrevivenciaoutros\":\"0\",\"vontade_treinada\":\"0\",\"vontadeoutros\":\"0\",\"equipquantity\":\"1\",\"equipname\":\"\",\"equipweight\":\"0\",\"ts\":\"0\",\"to\":\"0\",\"carga\":\"0\",\"created_by_linki\":\"\",\"bonus_treino\":\"0\",\"penalidades_armadura\":\"0\",\"penalidades_armadura_carga\":\"0\",\"charname\":\"\",\"defesatotal\":\"10\"};\r\n\r\n// ---- core: from here to \"core end\" also goes, as is, into the converter script ----\r\nconst ATTRS = [['for', 'Força'], ['des', 'Destreza'], ['con', 'Constituição'], ['int', 'Inteligência'], ['sab', 'Sabedoria'], ['car', 'Carisma']];\r\nconst SKILLS = [\r\n  ['acrobacia', 'Acrobacia'], ['adestramento', 'Adestramento'], ['atletismo', 'Atletismo'], ['atuacao', 'Atuação'],\r\n  ['cavalgar', 'Cavalgar'], ['conhecimento', 'Conhecimento'], ['cura', 'Cura'], ['diplomacia', 'Diplomacia'],\r\n  ['enganacao', 'Enganação'], ['fortitude', 'Fortitude'], ['furtividade', 'Furtividade'], ['guerra', 'Guerra'],\r\n  ['iniciativa', 'Iniciativa'], ['intimidacao', 'Intimidação'], ['intuicao', 'Intuição'], ['investigacao', 'Investigação'],\r\n  ['jogatina', 'Jogatina'], ['ladinagem', 'Ladinagem'], ['luta', 'Luta'], ['misticismo', 'Misticismo'],\r\n  ['nobreza', 'Nobreza'], ['oficio', 'Ofício'], ['oficio2', 'Ofício'], ['percepcao', 'Percepção'],\r\n  ['pilotagem', 'Pilotagem'], ['pontaria', 'Pontaria'], ['reflexos', 'Reflexos'], ['religiao', 'Religião'],\r\n  ['sobrevivencia', 'Sobrevivência'], ['vontade', 'Vontade'],\r\n];\r\n\r\n// ---------- which Roll20 sheet an export is from ----------\r\n// 'old' (the older \"Tormenta20\": attribute scores), 'jda' (Jogo do Ano: modifiers), or null when it isn't a Tormenta20 export.\r\n// A converter script's accepts(data) uses it, so a table with both scripts reads each export with the right one.\r\nfunction sheetModel(doc) {\r\n  const attribs = (doc?.character ?? doc)?.attribs;\r\n  if (!Array.isArray(attribs)) return null;\r\n  const names = new Set(attribs.map((a) => String(a?.name).toLowerCase()));\r\n  if (['charnivel', 'vida', 'mana', 'trace', 'tlevel', 'for', 'des'].filter((n) => names.has(n)).length < 3) return null;\r\n  // marks only one of them stores\r\n  if (['defesadestreza', 'for_mod_fake', 'equipweight'].some((n) => names.has(n))) return 'old';\r\n  if (['fakefor', 'cstype', 'modatributodefesa', 'equipslot'].some((n) => names.has(n)) || [...names].some((n) => n.startsWith('menace_'))) return 'jda';\r\n  // otherwise by the attributes: scores are around 10, modifiers around 2\r\n  const vals = ATTRS.map(([a]) => Number(attribs.find((x) => String(x?.name).toLowerCase() === a)?.current)).filter(Number.isFinite);\r\n  return vals.length && vals.reduce((n, v) => n + v, 0) / vals.length >= 6 ? 'old' : 'jda';\r\n}\r\n\r\n// ---------- one character ----------\r\nconst ROW =/^repeating_([a-z0-9]+)_(-[A-Za-z0-9_-]{19})_(.+)$/;\r\n\r\nfunction convertDoc(doc, fileName) {\r\n  const ch = doc.character ?? doc;\r\n  const stored = {}; // last one wins, as in Roll20\r\n  const lists = {}; // list → Map(rowId → {field: value})\r\n  for (const a of ch.attribs ?? []) {\r\n    const name = String(a.name);\r\n    const row = ROW.exec(name);\r\n    if (row) {\r\n      const [, list, id, field] = row;\r\n      lists[list] ??= new Map();\r\n      if (!lists[list].has(id)) lists[list].set(id, {});\r\n      lists[list].get(id)[field.toLowerCase()] = a.current;\r\n    } else {\r\n      stored[name.toLowerCase()] = a.current;\r\n      if (a.max !== '' && a.max !== undefined) stored[name.toLowerCase() + '_max_stored'] = a.max;\r\n    }\r\n  }\r\n  const warnings = [];\r\n  const num = (v) => { const n = parseFloat(String(v ?? '').replace(',', '.')); return Number.isFinite(n) ? n : 0; };\r\n  const sign = (n) => (n >= 0 ? `+${n}` : `${n}`);\r\n\r\n  // Worker values, redone here.\r\n  const level = num(stored.charnivel ?? 1) || 1;\r\n  const fixed = {\r\n    bonus_treino: level >= 22 ? 8 : level >= 15 ? 6 : level >= 7 ? 4 : 2,\r\n    penalidades_armadura: Math.abs(num(stored.armadurapenalidade1)) + Math.abs(num(stored.armadurapenalidade2)),\r\n  };\r\n  for (const [a] of ATTRS) {\r\n    // The old sheet keeps the score: modifier = floor(score / 2) − 5 (9 → −1, 26 → +8). Jogo do Ano keeps the modifier.\r\n    // Exports often carry stale or duplicated *_mod values (Roll20 then shows 0), so the stored ones aren't used.\r\n    const raw = num(stored[a]);\r\n    fixed[a + '_mod'] = oldSheet ? Math.floor(raw / 2) - 5 : raw;\r\n  }\r\n  // Carga: quantity × weight of each item (the old sheet's \"equipweight\", Jogo do Ano's \"equipslot\"); over 3 × the Força\r\n  // score, the old sheet takes 2 more from the skills with armor penalty.\r\n  const weightKey = oldSheet ? 'equipweight' : 'equipslot';\r\n  const gear = [];\r\n  for (const r of lists.equipment?.values() ?? []) gear.push(r);\r\n  const load = gear.reduce((n, r) => n + num(r.equipquantity) * num(r[weightKey]), 0);\r\n  fixed.penalidades_armadura_carga = oldSheet ? (load > 3 * num(stored.for) ? 2 : 0) : num(stored.penalidades_armadura_carga);\r\n\r\n  // Evaluate any attribute the way Roll20 would.\r\n  const seen = new Set();\r\n  const value = (name, ctx = {}) => {\r\n    name = name.toLowerCase();\r\n    if (name in ctx) return ctx[name];\r\n    if (name in fixed) return fixed[name];\r\n    if (/temp$|^condicao/.test(name)) return 0; // buffs and conditions off\r\n    if (name in formulas) return evaluate(formulas[name], ctx, name);\r\n    const v = name in stored ? stored[name] : defaults[name];\r\n    if (typeof v === 'string' && /@\\{/.test(v)) return evaluate(v, ctx, name);\r\n    return num(v);\r\n  };\r\n  const evaluate = (expr, ctx = {}, who = '?') => {\r\n    if (seen.has(who)) { warnings.push(`loop in ${who}`); return 0; }\r\n    seen.add(who);\r\n    try {\r\n      let s = String(expr).replace(/@\\{([\\w-]+)\\}/g, (_, n) => `(${value(n, ctx)})`);\r\n      s = s.replace(/\\bfloor\\(/g, 'Math.floor(');\r\n      if (!/^[\\d\\s+\\-*/().]*(Math\\.floor[\\d\\s+\\-*/().]*)*$/.test(s)) { warnings.push(`${who}: can't compute \"${expr}\"`); return 0; }\r\n      const r = Function(`return (${s || 0})`)();\r\n      return Number.isFinite(r) ? r : 0;\r\n    } finally { seen.delete(who); }\r\n  };\r\n  const text = (v) => String(v ?? '').trim();\r\n  const clip = (s, n = 80) => (s.length > n ? s.slice(0, n - 1) + '…' : s);\r\n  const rows = (list) => {\r\n    const m = lists[list];\r\n    if (!m) return [];\r\n    const order = text(stored[`_reporder_repeating_${list}`]).split(',').filter((id) => m.has(id));\r\n    return [...new Set([...order, ...m.keys()])].map((id) => m.get(id));\r\n  };\r\n  // What's written about something, with the sheet's values put in: \"Teste: [[1d20+@{atuacaototal}]]\" → \"[[1d20+22]]\",\r\n  // which CriticalTable rolls when it's sent to the chat; one without dice is worked out (\"CD [[10+8+5]]\" → \"CD 23\").\r\n  // \"@{selected|x}\" and \"@{This Character|x}\" are this sheet's; names it doesn't have, and other characters', stay as they are.\r\n  const me = text(ch.name).replace(/\\s/g, '').toLowerCase();\r\n  const sum = (f) => {\r\n    const s = f.replace(/\\s+/g, '').replace(/\\+-/g, '-').replace(/--/g, '+').replace(/\\+\\+/g, '+');\r\n    if (!/^[\\d+\\-*/().]*(floor\\([\\d+\\-*/().]*\\)[\\d+\\-*/().]*)*$/.test(s) || !/\\d/.test(s)) return null;\r\n    try { const r = Function(`return (${s.replace(/floor\\(/g, 'Math.floor(')})`)(); return Number.isFinite(r) ? r : null; } catch { return null; }\r\n  };\r\n  const withValues = (s) => {\r\n    let out = text(s).replace(/@\\{(?:([^|{}]+)\\|)?([\\w-]+)\\}/g, (all, who, n) => {\r\n      if (who && who.toLowerCase() !== 'selected' && who.replace(/\\s/g, '').toLowerCase() !== me) return all;\r\n      const k = n.toLowerCase(), raw = String((k in stored ? stored[k] : defaults[k]) ?? '');\r\n      if (k in fixed || k in formulas || /@\\{/.test(raw) || /^\\s*-?\\d+([.,]\\d+)?\\s*$/.test(raw)) return String(value(k));\r\n      return text(raw) || (k === 'character_name' && text(ch.name)) || all; // a name, a race…\r\n    });\r\n    // inside out: a roll in a roll (\"[[1d20+[[22+5]]]]\") is its number first\r\n    for (let i = 0; i < 5 && /\\[\\[[^\\]]*\\[\\[/.test(out); i++) out = out.replace(/\\[\\[([^[\\]]*)\\]\\](?=[^[]*\\]\\])/g, (all, f) => { const n = sum(f); return n === null ? `(${f})` : String(n); });\r\n    return out.replace(/\\[\\[([^[\\]]*)\\]\\]/g, (_, f) => {\r\n      const n = sum(f);\r\n      return n !== null ? String(n) : `[[${f.replace(/\\s+/g, '').replace(/\\+-/g, '-').replace(/--/g, '+').replace(/\\+\\+/g, '+')}]]`;\r\n    });\r\n  };\r\n\r\n  // ---------- sheet ----------\r\n  const sections = [];\r\n  const notes = [];\r\n  const defense = defenseTotal(value, stored, defaults, num);\r\n  if (stored.defesatotal !== undefined && num(stored.defesatotal) !== defense) {\r\n    warnings.push(`Defesa: computed ${defense}, Roll20 had ${stored.defesatotal} stored`);\r\n  }\r\n  // The spellcasting attribute (a new spell's CD is 10 + half the level + it): Jogo do Ano's cdatributo; on the older sheet, the\r\n  // one its spells' CDs name most.\r\n  const keyAttr = (() => {\r\n    const named = (w) => ATTRS.find(([a]) => new RegExp(`@\\\\{${a}_mod\\\\}|^${a}$`, 'i').test(text(w)))?.[1];\r\n    if (!oldSheet) return named(stored.cdatributo ?? defaults.cdatributo);\r\n    const count = {};\r\n    for (let c = 1; c <= 5; c++) for (const r of rows(`spells${c}`)) { const n = named(r.spellcd); if (n) count[n] = (count[n] ?? 0) + 1; }\r\n    if (Object.keys(count).length) return Object.keys(count).sort((a, b) => count[b] - count[a])[0];\r\n    // none named: with spells, the highest of the casters' attributes (Inteligência, Sabedoria, Carisma); the player may change it\r\n    if (![1, 2, 3, 4, 5].some((c) => rows(`spells${c}`).length)) return undefined;\r\n    return ATTRS.filter(([a]) => ['int', 'sab', 'car'].includes(a)).sort(([a], [b]) => fixed[b + '_mod'] - fixed[a + '_mod'])[0][1];\r\n  })();\r\n  const hpMax = value('vida_max');\r\n  const mpMax = value('mana_max');\r\n  sections.push({\r\n    title: 'Personagem',\r\n    entries: [\r\n      ['Jogador', stored.playername], ['Raça', stored.trace], ['Origem', stored.torigin],\r\n      ['Classe', stored.tlevel], ['Nível', stored.charnivel],\r\n    ].filter(([, v]) => text(v)).map(([label, v]) => ({ label, value: label === 'Nível' ? level : clip(text(v), 200) }))\r\n      .concat([\r\n        { label: 'PV', value: num(stored.vida), max: hpMax },\r\n        { label: 'PM', value: num(stored.mana), max: mpMax },\r\n        { label: 'Defesa', value: defense, text: defenseParts(value, stored, defaults, num, sign) },\r\n        ...(oldSheet ? [] : [{ label: 'CD de magia', value: value('cdtotal') }]),\r\n        ...(keyAttr ? [{ label: 'Atributo-chave', value: `=%${keyAttr}` }] : []),\r\n      ]),\r\n  });\r\n  sections.push({\r\n    title: 'Atributos', columns: 3,\r\n    entries: ATTRS.map(([a, label]) => ({ label, value: fixed[a + '_mod'], roll: sign(fixed[a + '_mod']) })),\r\n  });\r\n  // Armor and shield: each a box (worn or not) with its Defesa and penalty.\r\n  const worn = [[stored.armadura1, stored.armaduradefesa1, stored.armadurapenalidade1], [stored.armadura2, stored.armaduradefesa2, stored.armadurapenalidade2]]\r\n    .filter(([n]) => text(n));\r\n  if (worn.length) sections.push({\r\n    title: 'Armadura e Escudo', labels: { value: 'Defesa' }, fields: [{ name: 'Penalidade', type: 'number' }],\r\n    entries: worn.map(([n, d, p]) => ({ label: clip(text(n)), value: num(d), check: true, on: true, cells: { Penalidade: Math.abs(num(p)) } })),\r\n  });\r\n  const skillTotals = {};\r\n  sections.push({\r\n    title: 'Perícias',\r\n    entries: SKILLS.flatMap(([key, label]) => {\r\n      if (key.startsWith('oficio')) {\r\n        const what = text(stored[key + 'nome']);\r\n        if (!what) return [];\r\n        label = `${label} (${what})`;\r\n      }\r\n      const total = value(key + 'total');\r\n      skillTotals[key] = total;\r\n      const trained = num(stored[key + '_treinada']) === 1;\r\n      // As on Roll20's row: the attribute chosen, training, others; half the level is in the total but not shown.\r\n      const pick = text(stored[key + 'atributo2'] ?? defaults[key + 'atributo2']);\r\n      const attr = ATTRS.find(([a]) => pick.includes(`@{${a}_mod}`));\r\n      // The total as parts (docs/character-sheet-json.md): the attribute is the Atributos entry, so changing either changes\r\n      // the skill; training is a box. What's left (armor and load penalty…) is a part of its own.\r\n      const part = { attr: attr ? fixed[attr[0] + '_mod'] : 0, half: Math.floor(level / 2), train: trained ? fixed.bonus_treino : 0, other: num(stored[key + 'outros']) };\r\n      const rest = total - part.half - part.attr - part.train - part.other;\r\n      const e = {\r\n        label: clip(label), roll: sign(total),\r\n        parts: [\r\n          ...(attr ? [{ label: attr[0].toUpperCase(), of: attr[1] }] : []),\r\n          { label: '½ nível', value: part.half },\r\n          { label: 'treino', value: fixed.bonus_treino, check: true, on: trained },\r\n          { label: 'outros', value: part.other },\r\n          ...(rest ? [{ label: rest < 0 ? 'penalidade' : 'ajuste', value: rest }] : []),\r\n        ],\r\n      };\r\n      if (key === 'iniciativa') e.kind = 'initiative';\r\n      return [e];\r\n    }),\r\n  });\r\n\r\n  // Attacks, powers and spells are actions of the system's kinds (Ataque, Poder, Magia: the Tormenta20 system file): their\r\n  // columns are the kind's fields, and the kind rolls them (hit and damage, the PM cost, the CD and the save). Choices are\r\n  // written as the system's lists name them; what isn't one of them stays as written.\r\n  const given = (v) => (/^-*$/.test(text(v)) ? '' : text(v)); // \"-\": none\r\n  const cap = (v) => v.charAt(0).toUpperCase() + v.slice(1);\r\n  const plain = (s) => text(s).normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();\r\n  const LISTS = {\r\n    Execução: ['Livre', 'Reação', 'Movimento', 'Padrão', 'Completa'],\r\n    Alcance: ['Pessoal', 'Toque', 'Curto', 'Médio', 'Longo', 'Ilimitado'],\r\n    Escola: ['Abjuração', 'Adivinhação', 'Convocação', 'Encantamento', 'Evocação', 'Ilusão', 'Necromancia', 'Transmutação'],\r\n    Duração: ['Instantânea', '1 Rodada', '1d4 rodadas', 'Sustentada', 'Cena', '1 dia', 'Permanente'],\r\n    Resistência: ['Nenhuma', 'Reflexos Metade', 'Reflexos Parcial', 'Fortitude Metade', 'Fortitude Parcial', 'Vontade Anula', 'Vontade Parcial'],\r\n  };\r\n  const ALIAS = { voce: 'Pessoal', dia: '1 dia', rodada: '1 Rodada' };\r\n  // the list's own name: \"padrão\" → Padrão, \"Ação de Movimento\" → Movimento, \"(Necromancia)\" → Necromancia\r\n  const choose = (list, v) => {\r\n    const w = plain(given(v));\r\n    if (!w) return '';\r\n    return LISTS[list].find((o) => plain(o) === w) ?? (ALIAS[w] && LISTS[list].includes(ALIAS[w]) ? ALIAS[w] : undefined)\r\n      ?? LISTS[list].find((o) => new RegExp(`\\\\b${plain(o)}\\\\b`).test(w)) ?? cap(given(v));\r\n  };\r\n  // \"Fortitude reduz à metade\" → Fortitude Metade; \"Fortitude Parcial ou Reflexos anula\" → Fortitude Parcial\r\n  const resistance = (v) => {\r\n    const w = plain(given(v)).replace(/\\./g, '');\r\n    if (!w || /^nenhum/.test(w)) return '';\r\n    const first = w.split(/ ou |\\(/)[0], save = /fortitude|reflexos|vontade/.exec(first)?.[0];\r\n    const how = /metade|reduz/.test(first) ? 'Metade' : /parcial/.test(first) ? 'Parcial' : /anula|desacredita/.test(first) ? 'Anula' : '';\r\n    const name = save && how ? `${cap(save)} ${how}` : '';\r\n    return LISTS.Resistência.includes(name) ? name : cap(given(v));\r\n  };\r\n  // The dice of \"causa 2d8+2 pontos de dano\" (Dano) or \"recupera [[2d8+2]] pontos de vida\" (Cura), before the \"+N PM:\" improvements.\r\n  const rolled = (body) => {\r\n    const main = text(body).split(/\\n\\s*\\+\\d+ PM/)[0];\r\n    const m = /\\[?\\[?(\\d+d\\d+(?:\\s*[+-]\\s*\\d+)?)\\]?\\]?\\s+pontos de (dano|vida)/i.exec(main);\r\n    return m ? { [m[2].toLowerCase() === 'dano' ? 'Dano' : 'Cura']: m[1].replace(/\\s+/g, '') } : {};\r\n  };\r\n  const columns = (spec) => spec.map(([name, type, list]) => ({ name, type, ...(list ? { options: [], list } : {}) }));\r\n  const filled = (cells) => {\r\n    for (const k of Object.keys(cells)) if (cells[k] === '' || cells[k] === undefined) delete cells[k];\r\n    return cells;\r\n  };\r\n  const entryOf = (label, body, cells, steps) => ({\r\n    label: clip(label), ...(body ? { text: clip(body, 4000) } : {}),\r\n    ...(Object.keys(cells).length ? { cells } : {}), ...(steps ? { action: { steps } } : {}),\r\n  });\r\n\r\n  const ATAQUE = columns([['Bônus Ataque', 'number'], ['Dano', 'number'], ['Dano Extra', 'formula'], ['Crítico', 'number'],\r\n    ['Multiplicador', 'number'], ['Tipo de Dano', 'choice', '@damage'], ['Perícia utilizada', 'choice', '@attacks'],\r\n    ['Alcance', 'choice', 'Alcance'], ['Atributo no dano', 'choice', 'Atributo'], ['Efeito', 'choice', '@effects'], ['Custo', 'number']]);\r\n  const attacks = [];\r\n  for (const r of rows('attacks')) {\r\n    const name = text(r.nomeataque);\r\n    if (!/\\p{L}/u.test(name) || (r.danoataque === undefined && r.bonusataque === undefined)) continue; // dividers\r\n    const skill = text(r.ataquepericia || defaults.ataquepericia);\r\n    // Dano: the weapon's own damage (a critical multiplies its dice). Dano Extra: the rest, as written (a partner's 1d8, +4…),\r\n    // added once; a formula, so the player may edit it or add %Carisma. The attribute is its own choice, added by the kind.\r\n    const part = (v) => { const t = text(v).replace(/\\s+/g, ''); return /^[+-]?0*$/.test(t) ? '' : t; };\r\n    const dano = part(r.danoataque);\r\n    const extra = [part(r.dadoextraataque), part(r.danoextraataque)];\r\n    const how = text(r.modatributodano), attr = ATTRS.find(([a]) => how === `@{${a}_mod}`);\r\n    if (how && !attr) { const n = evaluate(how, {}, 'modatributodano'); if (n) extra.push(String(n)); }\r\n    const extraText = extra.filter(Boolean).join('+').replace(/\\+-/g, '-').replace(/^\\+/, '');\r\n    const dice = /\\d*d\\d+/i.test(dano) ? [dano] : [];\r\n    const cells = filled({\r\n      'Bônus Ataque': num(r.bonusataque), Dano: dano,\r\n      'Dano Extra': extraText,\r\n      Crítico: num(r.margemcriticoataque) || 20, Multiplicador: num(r.multiplicadorcriticoataque) || 2,\r\n      'Tipo de Dano': cap(given(r.ataquetipodedano)), 'Perícia utilizada': SKILLS.find(([k]) => skill.includes(`@{${k}total}`))?.[1],\r\n      Alcance: choose('Alcance', r.ataquealcance), 'Atributo no dano': attr?.[1],\r\n    });\r\n    // with no dice, the attack is the hit alone\r\n    const steps = dice.length ? undefined : [{ do: 'atk', hit: '%{Perícia utilizada}+%{Bônus Ataque}' }, { do: 'effect', label: '%{Efeito}' }];\r\n    attacks.push(entryOf(name, withValues(r.ataquedescricao), cells, steps));\r\n  }\r\n  if (attacks.length) sections.push({ title: 'Ataques', columns: 1, addable: true, kind: 'Ataque', fields: ATAQUE, entries: attacks });\r\n\r\n  // Habilidades and Poderes: the Poder kind. Its type from the name (\"(Bardo 2)\" → Classe, \"Origem - …\" → Origem, a god's → Concedido);\r\n  // what it costs and takes from the text (\"você pode gastar uma ação de movimento e 2 PM\"), or Jogo do Ano's own boxes.\r\n  const PODER = columns([['Tipo', 'choice', 'Poder'], ['Execução', 'choice', 'Execução'], ['Custo', 'number'], ['Pré-requisito', 'text'],\r\n    ['Efeito', 'choice', '@effects'], ['Cura', 'number'], ['Dano', 'number']]);\r\n  const GODS = 'aharadak|allihanna|arsenal|azgher|hyninn|kallyadranoch|khalmyr|lena|lin-wu|marah|megalokk|nimb|oceano|sszzaas|tanna-toh|tenebra|thwor|thyatis|valkaria|wynna';\r\n  const CLASSES = 'arcanista|barbaro|bardo|bucaneiro|cacador|cavaleiro|clerigo|druida|frade|guerreiro|inventor|ladino|lutador|nobre|paladino|treino|epico';\r\n  const powerType = (label) => {\r\n    const w = plain(label);\r\n    if (/\\borigem\\b/.test(w)) return 'Origem';\r\n    if (/\\braca\\b|\\bracial\\b/.test(w)) return 'Raça';\r\n    if (new RegExp(`\\\\b(concedido|devocao|${GODS})\\\\b`).test(w)) return 'Concedido';\r\n    if (new RegExp(`\\\\b(${CLASSES})\\\\b`).test(w)) return 'Classe';\r\n    return '';\r\n  };\r\n  const powerUse = (body) => {\r\n    const w = plain(body), m = /(?:pode|deve) gastar ([^.+]{0,40}?)(?<!ate )\\b(\\d+) pm\\b/.exec(w);\r\n    if (!m) return {};\r\n    const sentence = w.slice(w.lastIndexOf('.', m.index) + 1, (w.indexOf('.', m.index + m[0].length) + 1 || w.length + 1) - 1);\r\n    const act = /\\breacao\\b/.test(sentence) ? 'Reação' : /acao padrao/.test(sentence) ? 'Padrão' : /acao de movimento/.test(sentence) ? 'Movimento'\r\n      : /acao completa/.test(sentence) ? 'Completa' : /acao livre/.test(sentence) ? 'Livre' : '';\r\n    return { Custo: Number(m[2]), Execução: act };\r\n  };\r\n  const powers = (title, list, nameKey, descKey) => {\r\n    const items = rows(list).filter((r) => /\\p{L}/u.test(text(r[nameKey])));\r\n    if (!items.length) return;\r\n    sections.push({\r\n      title, columns: 1, addable: true, kind: 'Poder', fields: PODER,\r\n      entries: items.map((r) => {\r\n        const name = text(r[nameKey]), body = withValues(r[descKey]), use = powerUse(body);\r\n        const own = { Execução: given(r.skillexecucao) ? choose('Execução', r.skillexecucao) : '', Custo: num(r.skillpm) || '' };\r\n        if (/^[\\s\\-=_*~#]{3,}|[\\-=_*~#]{3,}\\s*$/.test(name)) return entryOf(name, body, {}); // a divider: \"--- Humano ---\"\r\n        const Custo = own.Custo || use.Custo, { Dano, Cura } = Custo ? rolled(body) : {}; // dice only of what's used (a natural weapon's aren't)\r\n        return entryOf(name, body, filled({ Tipo: powerType(name), Execução: own.Execução || use.Execução, Custo, Cura, Dano }));\r\n      }),\r\n    });\r\n  };\r\n  powers('Habilidades', 'abilities', 'nameability', 'abilitydescription');\r\n  powers('Poderes', 'powers', 'namepower', 'powerdescription');\r\n\r\n  // Spells: the Magia kind; the circle sets the PM cost. The CD is left to the kind's (10 + half the level + Atributo-chave)\r\n  // when it's that; otherwise, as a formula of the sheet.\r\n  const attrOf = (k) => ATTRS.find(([a]) => a === k.toLowerCase().slice(0, 3));\r\n  const keyCode = ATTRS.find(([, l]) => l === keyAttr)?.[0];\r\n  const usualCd = keyCode !== undefined ? 10 + Math.floor(level / 2) + fixed[keyCode + '_mod'] : undefined;\r\n  // The older sheet's [[12+@{metade_do_nivel}+@{car_mod}]] → =12+floor(%Nível/2)+%Carisma, \"CAR\" → the usual 10 + half the\r\n  // level + Carisma; Jogo do Ano's is the sheet's CD de magia plus the spell's.\r\n  const spellCd = (raw) => {\r\n    const w = given(raw);\r\n    if (!oldSheet) {\r\n      const n = num(w), usual = value('cdtotal') === usualCd;\r\n      if (usual) return n ? `=10+floor(%Nível/2)+%{Atributo-chave}${sign(n)}` : undefined;\r\n      return n ? `=%{CD de magia}${sign(n)}` : '=%{CD de magia}';\r\n    }\r\n    if (!w) return undefined;\r\n    if (/^-?\\d+$/.test(w)) return Number(w);\r\n    const attr = /^[a-z]{3}$/i.test(w) && attrOf(w);\r\n    if (attr) return attr[1] === keyAttr ? undefined : `=10+floor(%Nível/2)+%${attr[1]}`;\r\n    const f = /^\\[\\[(.*)\\]\\]$/.exec(w)?.[1];\r\n    if (!f) return undefined;\r\n    let ok = true;\r\n    const out = f.replace(/@\\{([\\w-]+)\\}/g, (_, n) => {\r\n      const k = n.toLowerCase(), a = /^(\\w{3})_mod$/.exec(k);\r\n      if (k === 'metade_do_nivel') return 'floor(%Nível/2)';\r\n      if (a && attrOf(a[1])) return `%${attrOf(a[1])[1]}`;\r\n      ok = false; return '';\r\n    }).replace(/\\s+/g, '');\r\n    if (ok && out === `10+floor(%Nível/2)+%${keyAttr}`) return undefined;\r\n    return ok && /^[\\d+\\-*/().%\\wÀ-ú{}]*$/u.test(out) ? `=${out}` : evaluate(f, {}, 'spellcd') || undefined;\r\n  };\r\n  const MAGIA = columns([['Círculo', 'choice', 'Círculo'], ['Escola', 'choice', 'Escola'], ['CD', 'number'], ['Execução', 'choice', 'Execução'],\r\n    ['Alcance', 'choice', 'Alcance'], ['Alvo', 'text'], ['Área', 'text'], ['Duração', 'choice', 'Duração'],\r\n    ['Resistência', 'choice', 'Resistência'], ['Efeito', 'choice', '@effects'], ['Dano', 'number'], ['Cura', 'text']]);\r\n  for (let c = 1; c <= 5; c++) {\r\n    const items = rows(`spells${c}`).filter((r) => /\\p{L}/u.test(text(r.namespell)));\r\n    if (!items.length) continue;\r\n    sections.push({\r\n      title: `Magias de ${c}º círculo`, columns: 1, addable: true, kind: 'Magia', fields: MAGIA,\r\n      entries: items.map((r) => {\r\n        const where = given(r.spellalvoarea), area = /^(linha|cone|esfera|quadrado|cilindro|cubo|area)\\b/.test(plain(where));\r\n        const body = withValues(r.spelldescription);\r\n        return entryOf(text(r.namespell), body, filled({\r\n          Círculo: String(c), Escola: choose('Escola', r.spelltipo), CD: spellCd(r.spellcd), Execução: choose('Execução', r.spellexecucao),\r\n          Alcance: choose('Alcance', r.spellalcance), [area ? 'Área' : 'Alvo']: where, Duração: choose('Duração', r.spellduracao),\r\n          Resistência: resistance(r.spellresistencia), ...rolled(body),\r\n        }));\r\n      }),\r\n    });\r\n  }\r\n  const items = rows('equipment').filter((r) => text(r.equipname));\r\n  const money = [['T$', stored.ts], ['TO', stored.to], ['Joia', stored.joia]].filter(([, v]) => text(v));\r\n  if (items.length || money.length) {\r\n    sections.push({\r\n      title: 'Equipamento', addable: true,\r\n      fields: [{ name: 'Quantidade', type: 'number' }, { name: 'Espaços', type: 'number', total: true }],\r\n      entries: [\r\n        ...items.map((r) => {\r\n          const cells = {};\r\n          if (text(r.equipquantity)) cells.Quantidade = num(r.equipquantity);\r\n          if (num(r[weightKey])) cells.Espaços = num(r[weightKey]);\r\n          return { label: clip(text(r.equipname)), ...(Object.keys(cells).length ? { cells } : {}) };\r\n        }),\r\n        ...(load ? [{ label: 'Carga', value: Math.round(load * 10) / 10 }] : []),\r\n        ...money.map(([label, v]) => ({ label, value: /^\\s*-?\\d+([.,]\\d+)?\\s*$/.test(text(v)) ? num(v) : clip(text(v), 200) })),\r\n      ],\r\n    });\r\n  }\r\n  if (text(stored.proficiencias)) notes.unshift(`Proficiências: ${text(stored.proficiencias)}`);\r\n  if (text(stored.charnotes)) notes.push(`\\nAnotações\\n${text(stored.charnotes)}`);\r\n  const macros = (ch.abilities ?? []).filter((a) => text(a.action));\r\n  if (macros.length) notes.push(`\\nMacros do Roll20 (não importadas)\\n${macros.map((a) => `• ${a.name}: ${text(a.action)}`).join('\\n')}`);\r\n\r\n  // Limits (docs/character-sheet-json.md): 50 sections, 300 entries.\r\n  let room = 300;\r\n  for (const s of sections) {\r\n    if (s.entries.length > room) { warnings.push(`${s.title}: cut to ${room} entries (300 per sheet)`); s.entries = s.entries.slice(0, room); }\r\n    room -= s.entries.length;\r\n  }\r\n\r\n  const sheet = {\r\n    format: 'criticaltable-sheet',\r\n    name: text(ch.name) || fileName,\r\n    system: 'Tormenta20',\r\n    sections: sections.filter((s) => s.entries.length),\r\n    notes: notes.join('\\n').trim() || undefined,\r\n  };\r\n  return { sheet, warnings, skillTotals, defense, hp: [num(stored.vida), hpMax], mp: [num(stored.mana), mpMax] };\r\n}\r\n\r\n// Defesa's parts, as Roll20's row shows them: 10 + attribute (when ticked) + armor + shield + others.\r\nfunction defenseParts(value, stored, defaults, num, sign) {\r\n  const { useAttr, attr } = defenseAttr(stored, defaults);\r\n  const which = attr.replace(/_?mod$/, '');\r\n  return [\r\n    '10',\r\n    `${which.toUpperCase()} ${useAttr ? sign(value(which + '_mod')) : '(não)'}`,\r\n    `armadura ${sign(num(stored.armaduradefesa1))}`, `escudo ${sign(num(stored.armaduradefesa2))}`,\r\n    `outros ${sign(num(stored.defesaoutros))}`,\r\n  ].join(' · ');\r\n}\r\n\r\n// Defesa (sheet worker): 10 + armor + shield + others + the chosen attribute (Destreza by default, when ticked).\r\nfunction defenseTotal(value, stored, defaults, num) {\r\n  let total = 10 + num(stored.armaduradefesa1) + num(stored.armaduradefesa2) + num(stored.defesaoutros);\r\n  const { useAttr, attr } = defenseAttr(stored, defaults);\r\n  if (useAttr) total += value(attr);\r\n  return total;\r\n}\r\n\r\n// The old sheet adds Destreza when \"defesadestreza\" is Sim (1, the default; Não in heavy armor); Jogo do Ano has the\r\n// tick as \"defesaatributo\" and lets the attribute be chosen (\"modatributodefesa\").\r\nfunction defenseAttr(stored, defaults) {\r\n  if (oldSheet) return { useAttr: String(stored.defesadestreza ?? defaults.defesadestreza ?? '1') === '1', attr: 'des_mod' };\r\n  return {\r\n    useAttr: String(stored.defesaatributo ?? defaults.defesaatributo ?? '1') === '1',\r\n    attr: String(stored.modatributodefesa || defaults.modatributodefesa || 'des_mod').replace(/\\W/g, ''),\r\n  };\r\n}\r\n\r\n\r\n// Only exports of this script's Roll20 sheet: with the other sheet's script also on the table, each reads its own.\r\nfunction accepts(data) {\r\n  return sheetModel(data) === (oldSheet ? 'old' : 'jda');\r\n}\r\n\r\nfunction convert(data) {\r\n  const { sheet, warnings } = convertDoc(data, 'Personagem');\r\n  if (warnings.length) sheet.notes = ['Avisos da conversão', ...warnings.map((w) => '• ' + w)].join('\\n') + (sheet.notes ? '\\n\\n' + sheet.notes : '');\r\n  return sheet;\r\n}\r\n"
+  }
+ ],
+ "models": [
+  {
+   "title": "Tormenta20 sheet 20261216",
+   "for": [
+    "pc"
+   ],
+   "sheet": {
+    "format": "criticaltable-sheet",
+    "name": "Tormenta20 sheet 20261216",
+    "system": "Tormenta20",
+    "sections": [
+     {
+      "title": "Personagem",
+      "entries": [
+       {
+        "label": "Nível",
+        "value": 0
+       },
+       {
+        "label": "PV",
+        "value": 0,
+        "max": 0
+       },
+       {
+        "label": "PM",
+        "value": 0,
+        "max": 0
+       },
+       {
+        "label": "Defesa",
+        "value": 0
+       },
+       {
+        "label": "CD de magia",
+        "value": 0
+       },
+       {
+        "label": "Atributo-chave",
+        "value": "=%Inteligência"
+       }
+      ]
+     },
+     {
+      "title": "Atributos",
+      "columns": 3,
+      "entries": [
+       {
+        "label": "Força",
+        "value": 0,
+        "roll": "+0"
+       },
+       {
+        "label": "Destreza",
+        "value": 0,
+        "roll": "+0"
+       },
+       {
+        "label": "Constituição",
+        "value": 0,
+        "roll": "+0"
+       },
+       {
+        "label": "Inteligência",
+        "value": 0,
+        "roll": "+0"
+       },
+       {
+        "label": "Sabedoria",
+        "value": 0,
+        "roll": "+0"
+       },
+       {
+        "label": "Carisma",
+        "value": 0,
+        "roll": "+0"
+       }
+      ]
+     },
+     {
+      "title": "Perícias",
+      "entries": [
+       {
+        "label": "Acrobacia",
+        "parts": [
+         {
+          "label": "DES",
+          "of": "Destreza"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Adestramento",
+        "parts": [
+         {
+          "label": "CAR",
+          "of": "Carisma"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Atletismo",
+        "parts": [
+         {
+          "label": "FOR",
+          "of": "Força"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Atuação",
+        "parts": [
+         {
+          "label": "CAR",
+          "of": "Carisma"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Cavalgar",
+        "parts": [
+         {
+          "label": "DES",
+          "of": "Destreza"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Conhecimento",
+        "parts": [
+         {
+          "label": "INT",
+          "of": "Inteligência"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Cura",
+        "parts": [
+         {
+          "label": "SAB",
+          "of": "Sabedoria"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Diplomacia",
+        "parts": [
+         {
+          "label": "CAR",
+          "of": "Carisma"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Enganação",
+        "parts": [
+         {
+          "label": "CAR",
+          "of": "Carisma"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Fortitude",
+        "parts": [
+         {
+          "label": "CON",
+          "of": "Constituição"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Furtividade",
+        "parts": [
+         {
+          "label": "DES",
+          "of": "Destreza"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Guerra",
+        "parts": [
+         {
+          "label": "INT",
+          "of": "Inteligência"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Iniciativa",
+        "kind": "initiative",
+        "parts": [
+         {
+          "label": "DES",
+          "of": "Destreza"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Intimidação",
+        "parts": [
+         {
+          "label": "CAR",
+          "of": "Carisma"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Intuição",
+        "parts": [
+         {
+          "label": "SAB",
+          "of": "Sabedoria"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Investigação",
+        "parts": [
+         {
+          "label": "INT",
+          "of": "Inteligência"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Jogatina",
+        "parts": [
+         {
+          "label": "CAR",
+          "of": "Carisma"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Ladinagem",
+        "parts": [
+         {
+          "label": "DES",
+          "of": "Destreza"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Luta",
+        "parts": [
+         {
+          "label": "FOR",
+          "of": "Força"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Misticismo",
+        "parts": [
+         {
+          "label": "INT",
+          "of": "Inteligência"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Nobreza",
+        "parts": [
+         {
+          "label": "INT",
+          "of": "Inteligência"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Percepção",
+        "parts": [
+         {
+          "label": "SAB",
+          "of": "Sabedoria"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Pilotagem",
+        "parts": [
+         {
+          "label": "DES",
+          "of": "Destreza"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Pontaria",
+        "parts": [
+         {
+          "label": "DES",
+          "of": "Destreza"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Reflexos",
+        "parts": [
+         {
+          "label": "DES",
+          "of": "Destreza"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Religião",
+        "parts": [
+         {
+          "label": "SAB",
+          "of": "Sabedoria"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Sobrevivência",
+        "parts": [
+         {
+          "label": "SAB",
+          "of": "Sabedoria"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       },
+       {
+        "label": "Vontade",
+        "parts": [
+         {
+          "label": "SAB",
+          "of": "Sabedoria"
+         },
+         {
+          "label": "½ nível",
+          "value": 0
+         },
+         {
+          "label": "treino",
+          "value": 0,
+          "check": true,
+          "on": false
+         },
+         {
+          "label": "outros",
+          "value": 0
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Ataques",
+      "columns": 1,
+      "entries": [
+       {
+        "label": "Ataque desarmado"
+       }
+      ]
+     },
+     {
+      "title": "Habilidades",
+      "columns": 1,
+      "entries": [
+       {
+        "label": "Habilidade"
+       }
+      ]
+     },
+     {
+      "title": "Poderes",
+      "columns": 1,
+      "entries": [
+       {
+        "label": "Poder"
+       }
+      ]
+     },
+     {
+      "title": "Magias de 1º círculo",
+      "columns": 1,
+      "entries": [
+       {
+        "label": "Magia"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "actions": {
+  "lists": [
+   {
+    "name": "Execução",
+    "options": [
+     {
+      "name": "Livre"
+     },
+     {
+      "name": "Reação"
+     },
+     {
+      "name": "Movimento",
+      "value": 1,
+      "turn": {
+       "or": "Padrão"
+      }
+     },
+     {
+      "name": "Padrão",
+      "value": 1
+     },
+     {
+      "name": "Completa",
+      "turn": {
+       "takes": [
+        {
+         "name": "Padrão",
+         "n": 1
+        },
+        {
+         "name": "Movimento",
+         "n": 1
+        }
+       ]
+      }
+     }
+    ],
+    "pin": true
+   },
+   {
+    "name": "Alcance",
+    "options": [
+     {
+      "name": "Pessoal",
+      "value": 0.5
+     },
+     {
+      "name": "Toque",
+      "value": 1.5
+     },
+     {
+      "name": "Curto",
+      "value": 9
+     },
+     {
+      "name": "Médio",
+      "value": 30
+     },
+     {
+      "name": "Longo",
+      "value": 90
+     },
+     {
+      "name": "Ilimitado"
+     }
+    ],
+    "pin": true
+   },
+   {
+    "name": "Escola",
+    "options": [
+     {
+      "name": "Abjuração"
+     },
+     {
+      "name": "Adivinhação"
+     },
+     {
+      "name": "Convocação"
+     },
+     {
+      "name": "Encantamento"
+     },
+     {
+      "name": "Evocação"
+     },
+     {
+      "name": "Ilusão"
+     },
+     {
+      "name": "Necromancia"
+     },
+     {
+      "name": "Transmutação"
+     }
+    ]
+   },
+   {
+    "name": "Duração",
+    "options": [
+     {
+      "name": "Instantânea"
+     },
+     {
+      "name": "1 Rodada"
+     },
+     {
+      "name": "1d4 rodadas"
+     },
+     {
+      "name": "Sustentada"
+     },
+     {
+      "name": "Cena"
+     },
+     {
+      "name": "1 dia"
+     },
+     {
+      "name": "Permanente"
+     }
+    ],
+    "pin": true
+   },
+   {
+    "name": "Resistência",
+    "options": [
+     {
+      "name": "Nenhuma"
+     },
+     {
+      "name": "Reflexos Metade"
+     },
+     {
+      "name": "Reflexos Parcial"
+     },
+     {
+      "name": "Fortitude Metade"
+     },
+     {
+      "name": "Fortitude Parcial"
+     },
+     {
+      "name": "Vontade Anula"
+     },
+     {
+      "name": "Vontade Parcial"
+     }
+    ],
+    "pin": true
+   },
+   {
+    "name": "Círculo",
+    "options": [
+     {
+      "name": "1"
+     },
+     {
+      "name": "2"
+     },
+     {
+      "name": "3"
+     },
+     {
+      "name": "4"
+     },
+     {
+      "name": "5"
+     }
+    ]
+   },
+   {
+    "name": "Classe",
+    "options": [
+     {
+      "name": "Arcanista"
+     },
+     {
+      "name": "Arcanista: Bruxo"
+     },
+     {
+      "name": "Arcanista: Mago"
+     },
+     {
+      "name": "Arcanista: Feitiçeiro"
+     },
+     {
+      "name": "Bárbaro"
+     },
+     {
+      "name": "Bardo"
+     },
+     {
+      "name": "Caçador"
+     },
+     {
+      "name": "Caçador Homebrew"
+     },
+     {
+      "name": "Cavaleiro"
+     },
+     {
+      "name": "Clérigo"
+     },
+     {
+      "name": "Druida"
+     },
+     {
+      "name": "Guerreiro"
+     },
+     {
+      "name": "Inventor"
+     },
+     {
+      "name": "Ladino"
+     },
+     {
+      "name": "Lutador"
+     },
+     {
+      "name": "Nobre"
+     },
+     {
+      "name": "Paladino"
+     },
+     {
+      "name": "Treinador"
+     },
+     {
+      "name": "Frade"
+     },
+     {
+      "name": "Todas"
+     }
+    ]
+   },
+   {
+    "name": "Poder",
+    "options": [
+     {
+      "name": "Classe"
+     },
+     {
+      "name": "Geral"
+     },
+     {
+      "name": "Origem"
+     },
+     {
+      "name": "Concedido"
+     },
+     {
+      "name": "Raça"
+     }
+    ]
+   },
+   {
+    "name": "Atributo",
+    "options": [
+     {
+      "name": "Força"
+     },
+     {
+      "name": "Destreza"
+     },
+     {
+      "name": "Constituição"
+     },
+     {
+      "name": "Inteligência"
+     },
+     {
+      "name": "Sabedoria"
+     },
+     {
+      "name": "Carisma"
+     }
+    ]
+   }
+  ],
+  "kinds": [
+   {
+    "name": "Magia",
+    "fields": [
+     {
+      "name": "Círculo",
+      "type": "choice",
+      "list": "Círculo"
+     },
+     {
+      "name": "Escola",
+      "type": "choice",
+      "list": "Escola"
+     },
+     {
+      "name": "CD",
+      "type": "formula",
+      "default": "10+floor(%Nível/2)+%{Atributo-chave}",
+      "role": "dc"
+     },
+     {
+      "name": "Execução",
+      "type": "choice",
+      "list": "Execução",
+      "default": "Padrão"
+     },
+     {
+      "name": "Alcance",
+      "type": "choice",
+      "list": "Alcance",
+      "role": "range"
+     },
+     {
+      "name": "Alvo",
+      "type": "text"
+     },
+     {
+      "name": "Área",
+      "type": "text"
+     },
+     {
+      "name": "Duração",
+      "type": "choice",
+      "list": "Duração"
+     },
+     {
+      "name": "Resistência",
+      "type": "choice",
+      "list": "Resistência",
+      "role": "save"
+     },
+     {
+      "name": "Efeito",
+      "type": "choice",
+      "list": "@effects"
+     },
+     {
+      "name": "Dano",
+      "type": "formula"
+     },
+     {
+      "name": "Cura",
+      "type": "text"
+     }
+    ],
+    "costs": [
+     {
+      "resource": "PM",
+      "formula": "pick(%Círculo, 1, 3, 6, 10, 15)",
+      "most": "%Nível"
+     }
+    ],
+    "steps": [
+     {
+      "do": "atk",
+      "dice": "%Dano"
+     },
+     {
+      "do": "heal",
+      "dice": "%Cura"
+     },
+     {
+      "do": "effect",
+      "label": "%{Efeito}"
+     }
+    ]
+   },
+   {
+    "name": "Poder",
+    "fields": [
+     {
+      "name": "Tipo",
+      "type": "choice",
+      "list": "Poder"
+     },
+     {
+      "name": "Execução",
+      "type": "choice",
+      "list": "Execução"
+     },
+     {
+      "name": "Custo",
+      "type": "number"
+     },
+     {
+      "name": "Pré-requisito",
+      "type": "text"
+     },
+     {
+      "name": "Efeito",
+      "type": "choice",
+      "list": "@effects"
+     },
+     {
+      "name": "Cura",
+      "type": "formula"
+     },
+     {
+      "name": "Dano",
+      "type": "formula"
+     },
+     {
+      "name": "Dano Extra",
+      "type": "formula"
+     },
+     {
+      "name": "Bônus Ataque",
+      "type": "number"
+     },
+     {
+      "name": "Perícia utilizada",
+      "type": "choice",
+      "list": "@attacks"
+     }
+    ],
+    "costs": [
+     {
+      "resource": "PM",
+      "formula": "%Custo",
+      "most": "%Nível"
+     }
+    ],
+    "steps": [
+     {
+      "do": "atk",
+      "dice": "%Dano",
+      "hit": "%{Perícia utilizada}+%{Bônus Ataque}",
+      "extra": "%{Atributo no dano}+%{Dano Extra}"
+     },
+     {
+      "do": "heal",
+      "dice": "%Cura"
+     },
+     {
+      "do": "effect",
+      "label": "%{Efeito}"
+     }
+    ]
+   },
+   {
+    "name": "Ataque",
+    "fields": [
+     {
+      "name": "Bônus Ataque",
+      "type": "number"
+     },
+     {
+      "name": "Dano",
+      "type": "formula"
+     },
+     {
+      "name": "Dano Extra",
+      "type": "formula",
+      "default": "=%{Atributo no dano}"
+     },
+     {
+      "name": "Crítico",
+      "type": "number",
+      "default": "20",
+      "role": "threat"
+     },
+     {
+      "name": "Multiplicador",
+      "type": "number",
+      "default": "2",
+      "role": "times"
+     },
+     {
+      "name": "Tipo de Dano",
+      "type": "choice",
+      "list": "@damage",
+      "role": "type"
+     },
+     {
+      "name": "Perícia utilizada",
+      "type": "choice",
+      "list": "@attacks",
+      "default": "Luta"
+     },
+     {
+      "name": "Alcance",
+      "type": "choice",
+      "list": "Alcance",
+      "role": "range"
+     },
+     {
+      "name": "Atributo no dano",
+      "type": "choice",
+      "list": "Atributo",
+      "default": "Força"
+     },
+     {
+      "name": "Efeito",
+      "type": "choice",
+      "list": "@effects"
+     },
+     {
+      "name": "Custo",
+      "type": "number"
+     }
+    ],
+    "costs": [
+     {
+      "resource": "PM",
+      "formula": "%Custo",
+      "most": "%Nível"
+     }
+    ],
+    "steps": [
+     {
+      "do": "atk",
+      "dice": "%{Dano}",
+      "hit": "%{Perícia utilizada}+%{Bônus Ataque}",
+      "extra": "%{Atributo no dano}+%{Dano Extra}"
+     },
+     {
+      "do": "effect",
+      "label": "%{Efeito}"
+     }
+    ]
+   }
+  ],
+  "library": [
+   {
+    "label": "Bola de Fogo",
+    "action": {
+     "steps": [
+      {
+       "do": "atk",
+       "dice": "6d6",
+       "label": "fogo"
+      }
+     ],
+     "kind": "Magia",
+     "fields": {
+      "Activation": "Livre",
+      "Range": "Toque",
+      "Duration": "Instantânea",
+      "Círculo": "2",
+      "Escola": "Evocação",
+      "Alcance": "Médio",
+      "Área": "esfera de 6m de raio"
+     },
+     "resist": {
+      "save": "Reflexos",
+      "onSuccess": "half"
+     }
+    }
+   }
+  ]
+ }
+}
