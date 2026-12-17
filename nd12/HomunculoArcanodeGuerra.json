@@ -52,33 +52,78 @@
     {
   		"title": "Magias de 1º Círculo",
   		"entries": [
-    		{ "label": "CD de Magias", "value": 32 },
-    		{ "label": "Armadura Arcana", "text": "Arcana 1 (Abjuração) | Padrão, Pessoal, Cena\nConcede +5 na Defesa (acumula com outras magias, mas não com armaduras).\n+1 PM: Reação; +5 na Defesa contra o próximo ataque (cumulativo).\n+2 PM: Aumenta bônus na Defesa em +1." },
-    		{ "label": "Criar Ilusão", "text": "Arcana 1 (Ilusão) | Padrão, Médio, Cena (Vontade desacredita)\nCria imagem ou som simples em até 4 cubos de 1,5m.\n+1 PM: Duração sustentada, +1 cubo, ou combina imagem e som." },
-    		{ "label": "Explosão de Chamas", "text": "Arcana 1 (Evocação) | Padrão, Pessoal, Cone 6m (Reflexos reduz à metade)\nCausa 2d6 de dano de fogo na área.\n+1 PM: +1d6 de dano ou deixa em chamas se falhar no teste." },
-    		{ "label": "Teia", "text": "Arcana 1 (Convocação) | Padrão, Curto, Cubo 6m, Cena (Reflexos anula)\nCria terreno difícil inflamável e deixa vítimas enredadas (escapa com Acrobacia ou Atletismo).\n+1 PM: Também deixa imóveis." },
-    		{ "label": "Primor Atlético", "text": "Arcana 1 (Transmutação) | Padrão, Toque, 1 criatura, Cena\nConcede deslocamento +9m e +10 em Atletismo.\n+1 PM: +20 para saltar, escalar sem testes ou salto como movimento com investida." },
-    		{ "label": "Queda Suave", "text": "Arcana 1 (Transmutação) | Reação, Curto, 1 alvo Grande ou menor\nReduz queda para 18m/rodada (evita dano) ou reduz dano de projétil à metade.\n+2 PM: Afeta até 10 alvos ou aumenta limite de tamanho." },
-    		{ "label": "Seta Infalível", "text": "Arcana 1 (Evocação) | Padrão, Médio, Instantânea\nDispara duas setas de 1d4+1 de dano de essência cada (sem teste).\n+2 PM: Lanças de 1d8+1 ou aumenta para três setas." },
-    		{ "label": "Vitalidade Fantasma", "text": "Arcana 1 (Necromancia) | Padrão, Pessoal, Instantânea\nConcede 2d10 PV temporários até o fim da cena.\n+2 PM: +1d10 PV temporários." }
+			{ "label": "CD de Magias", "value": 32 },
+    		{
+      			"label": "Armadura Arcana",
+      			"text": "Arcana 1 (Abjuração) | Padrão | Pessoal | Você | Cena\nPelícula invisível dá +5 na Defesa (acumula com magias, não com armaduras).\n+1 PM: Reação; escudo mágico dá +5 na Defesa contra o próximo ataque (cumulativo com esta magia e armaduras).\n+2 PM: Aumenta o bônus na Defesa em +1.\n+2 PM: Duração muda para um dia."
+    		},
+	    	{
+      			"label": "Criar Ilusão",
+      			"text": "Arcana 1 (Ilusão) | Padrão | Médio | Até 4 cubos de 1,5m | Cena | Vontade desacredita\nCria imagem ou som simples (volume de voz normal por cubo), sem cheiros, texturas, temperaturas ou sons complexos. Objetos e criaturas atravessam sem dano; dissipa se sair do alcance.\n+1 PM: Duração sustentada (ação livre por rodada para mover imagem ou alterar som; persiste 1 rodada após parar).\n+1 PM: Aumenta o efeito em +1 cubo de 1,5m.\n+1 PM: Combina imagem e som.\n+1 PM: Cria sons complexos (volume de até 5 pessoas por cubo).\n+2 PM: Cria odores e sensações térmicas percebidos a até o dobro do tamanho máximo do efeito.\n+2 PM: Alcance longo, área esfera de 30m de raio; som de multidão impõe condição ruim para lançar magias e +10 na CD de Percepção para ouvir (Req. 2º círculo).\n+2 PM: Cria sensações táteis; quem não souber que é ilusão não atravessa sem passar em Vontade, mas não causa nem sofre dano (Req. 2º círculo).\n+5 PM: Duração sustentada; permite gastar ação livre para modificar livremente a ilusão, sem adicionar novos aprimoramentos (Req. 3º círculo)."
+    		},
+    		{
+      			"label": "Explosão de Chamas",
+      			"text": "Arcana 1 (Evocação) | Padrão | Pessoal | Cone 6m | Instantânea | Reflexos (CD %CD de Magias) reduz à metade\nLeque de chamas causa 2d6 de dano de fogo na área.\nTruque: Alcance curto, alvo 1 objeto, Reflexos anula. Sem dano; acende vela/tocha ou incendeia objeto inflamável com RD 0.\n+1 PM: Aumenta dano em +1d6.\n+1 PM: Reflexos parcial; quem falhar também fica em chamas."
+    		},
+    		{
+      			"label": "Teia",
+      			"text": "Arcana 1 (Convocação) | Padrão | Curto | Cubo 6m | Cena | Reflexos anula\nFibras pegajosas deixam vítimas enredadas (solta com ação padrão e Acrobacia ou Atletismo). Área vira terreno difícil inflamável; dano de fogo destrói as teias e deixa enredados em chamas.\n+1 PM: Quem falhar também fica imóvel.\n+2 PM: Reaplica o teste no início de cada turno na área (Req. 2º círculo).\n+2 PM: Aumenta área em +1 cubo de 1,5m."
+    		},
+			{
+      			"label": "Primor Atlético",
+      			"text": "Arcana 1 (Transmutação) | Padrão | Toque | 1 criatura | Cena\nConcede deslocamento +9m e +10 em Atletismo.\n+1 PM: Bônus adicional de +20 em Atletismo para saltar (total +30).\n+1 PM: Escala paredes e tetos sem testes de Atletismo (precisa estar com as mãos livres, mas pode usar uma única mão parado; não fica desprevenido).\n+1 PM: Execução ação de movimento, alcance pessoal, alvo você, duração instantânea; salta alto e pousa em alcance corpo a corpo de uma criatura em alcance curto (se atacar corpo a corpo neste turno, recebe benefícios e penalidades de investida e +1 dado de dano do mesmo tipo).\n+3 PM: Rola dois dados e escolhe o melhor em perícias baseadas em Força, Destreza ou Constituição, exceto testes de ataque ou resistência (Req. 2º círculo)."
+    		},
+    		{
+      			"label": "Queda Suave",
+      			"text": "Arcana 1 (Transmutação) | Reação | Curto | 1 criatura ou objeto Grande ou menor | Até chegar ao solo ou cena\nReduz a velocidade de queda para 18m por rodada (sem dano). Em projéteis, reduz o dano à metade (não freia golpes corpo a corpo nem mergulhos rasantes).\nTruque: Alvo objeto Minúsculo; gasta ação de movimento para levitar o alvo até 4,5m em qualquer direção.\n+2 PM: Alvo até 10 criaturas ou objetos adequados.\n+2 PM: Aumenta a categoria de tamanho do alvo em uma."
+    		},
+			{
+      			"label": "Seta Infalível",
+      			"text": "Arcana 1 (Evocação) | Padrão | Médio | Alvos escolhidos | Instantânea\nDispara duas setas de energia que causam 1d4+1 de dano de essência cada, divididas entre alvos ou no mesmo alvo (bônus de dano soma em apenas uma seta).\n+2 PM: Vira lanças de energia de 1d8+1 cada (Req. 2º círculo).\n+2 PM: Sobe para três projéteis.\n+4 PM: Sobe para cinco projéteis (Req. 2º círculo).\n+9 PM: Sobe para dez projéteis (Req. 4º círculo)."
+    		},
+    		{
+      			"label": "Vitalidade Fantasma",
+      			"text": "Arcana 1 (Necromancia) | Padrão | Pessoal | Você | Instantânea\nGanha 2d10 PV temporários até o fim da cena.\n+2 PM: Soma +1d10 PV temporários.\n+5 PM: Muda para esfera de 6m centrada em você (Fortitude reduz à metade); drena 1d10 de dano de trevas das criaturas vivas na área e converte o total causado em PV temporários até o fim da cena (Req. 2º círculo)."
+    		}
   		]
 	},
 	{
   		"title": "Magias de 2º Círculo",
   		"entries": [
-    		{ "label": "Campo de Força", "text": "Arcana 2 (Abjuração) | Padrão, Pessoal, Cena\nConcede 30 PV temporários.\n+1 PM: Execução reação; concede RD 30 contra o próximo dano que sofrer.\n+1 PM: Aumenta os PV temporários em +10 (ou a RD em +10, se usado como reação)." },
-    		{ "label": "Relâmpago", "text": "Arcana 2 (Evocação) | Padrão, Médio, Linha de 30m, Instantânea (Reflexos reduz à metade)\nCausa 6d6 pontos de dano de eletricidade nas criaturas na linha.\n+1 PM: Aumenta o dano em +2d6.\n+3 PM: Muda a área para alvos escolhidos (atinge até 5 alvos em alcance médio)." },
-   		 	{ "label": "Bola de Fogo", "text": "Arcana 2 (Evocação) | Padrão, Médio, Esfera com 6m de raio, Instantânea (Reflexos reduz à metade)\nCausa 6d6 pontos de dano de fogo na área.\n+2 PM: Aumenta o dano em +2d6.\n+2 PM: Muda a duração para cena; cria uma esfera flamejante que pode ser movida com ação de movimento (3d6 de dano ao tocar)." },
-    		{ "label": "Salto Dimensional", "text": "Arcana 2 (Convocação) | Padrão, Curto, Pessoal, Instantânea\nTeleporta você para um espaço desocupado dentro do alcance (não precisa de linha de visão, mas não pode entrar em objetos sólidos).\n+1 PM: Muda o alcance para médio.\n+1 PM: Muda o alvo para você e até duas criaturas voluntárias tocadas.\n+2 PM: Muda a execução para reação; concede +5 na Defesa e Reflexos contra um ataque/efeito e teleporta 1,5m para longe." },
-    		{ "label": "Dissipar Magia", "text": "Universal 2 (Abjuração) | Padrão, Médio, 1 criatura/objeto/esfera de 3m, Instantânea\nFaz um teste de Misticismo contra a CD da magia para encerrar efeitos mágicos no alvo (ou suprimir itens mágicos por 1d4 rodadas).\n+12 PM: Muda a área para esfera com 9m de raio; dissipa automaticamente todas as magias de até 3º círculo na área (requer 4º círculo)." }
+    		{
+      			"label": "Campo de Força",
+      			"text": "Arcana 2 (Abjuração) | Padrão | Pessoal | Você | Cena\nCria uma película protetora que fornece 30 pontos de vida temporários.\n+1 PM: Muda a execução para reação e a duração para instantânea; em vez do normal, cria uma esfera imóvel e tremeluzente com 1,5m de raio centrada em você que fornece RD 30 contra o próximo dano que sofrer (apenas uma vez).\n+1 PM: Aumenta os PV temporários em +10 (ou a RD em +10, se usado como reação).\n+7 PM: Muda o alcance para curto, o alvo para 1 criatura ou objeto Enorme ou menor e a duração para sustentada; em vez do normal, cria uma esfera imóvel e tremeluzente ao redor do alvo que bloqueia qualquer ataque, magia ou movimento de dentro para fora e de fora para dentro (pode ser destruída por Desintegrar ou Dissipar Magia) (Req. 4º círculo).\n+9 PM: Como acima, mas também muda a área para esfera com 6m de raio (Req. 4º círculo)."
+    		},
+    		{
+      			"label": "Relâmpago",
+      			"text": "Arcana 2 (Evocação) | Padrão | Médio | Linha de 30m | Instantânea | Reflexos (CD %CD de Magias) reduz à metade\nDispara um relâmpago poderoso que causa 6d6 pontos de dano de eletricidade em todas as criaturas e objetos livres na linha.\n+1 PM: Aumenta o dano em +2d6.\n+2 PM: Muda a área para alvo: 1 criatura; em vez do normal, o relâmpago ricocheteia em até outros dois alvos em alcance curto do primeiro, causando o mesmo dano (cada alvo pode ser atingido apenas uma vez).\n+3 PM: Muda a área para alvos escolhidos; dispara vários relâmpagos que atingem até 5 alvos em alcance médio, causando 6d6 de dano de eletricidade em cada."
+    		},
+			{
+      			"label": "Bola de Fogo",
+      			"text": "Arcana 2 (Evocação) | Padrão | Médio | Esfera com 6m de raio | Instantânea | Reflexos (CD %CD de Magias) reduz à metade\nCria uma poderosa explosão que causa 6d6 pontos de dano de fogo em todas as criaturas e objetos livres na área.\n+2 PM: Aumenta o dano em +2d6.\n+2 PM: Muda a área para alvo: 1 objeto e a duração para cena; em vez do normal, cria uma pequena esfera flamejante (tamanho Minúsculo) que flutua sobre sua mão. Você pode gastar uma ação de movimento para fazer a esfera voar até 9m em qualquer direção (ela atravessa barreiras se houver espaço). Se a esfera entrar no espaço de uma criatura, ela para e a criatura sofre 3d6 pontos de dano de fogo (Reflexos reduz à metade). Se você gastar uma ação padrão, pode arremessar a esfera em alcance médio, fazendo-a detonar como o efeito básico da magia."
+  			},
+			{
+      			"label": "Salto Dimensional",
+      			"text": "Arcana 2 (Convocação) | Padrão | Curto | Você | Instantânea\nEsta magia transporta você para outro lugar dentro do alcance. Você não precisa perceber nem ter linha de visão para o seu destino, podendo apenas imaginá-lo, desde que já tenha estado lá ou que seja um lugar visível. Entretanto, você não pode se teleportar para um lugar que não possa suportá-lo (como o ar, se não puder voar) ou para dentro de um objeto sólido; se tentar fazer isso, a magia falha e você fica atordoado por uma rodada.\n+1 PM: Muda o alcance para médio.\n+1 PM: Muda o alvo para você e até duas criaturas voluntárias que você esteja tocando.\n+2 PM: Muda a execução para reação; em vez do normal, você recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo e, após o ataque ou efeito ser resolvido, você se teleporta para um espaço desocupado a até 1,5m de distância.\n+3 PM: Muda o alcance para longo."
+    		},
+			    {
+      			"label": "Dissipar Magia",
+      			"text": "Universal 2 (Abjuração) | Padrão | Médio | 1 criatura ou 1 objeto mágico ou esfera com 3m de raio | Instantânea\nVocê dissipa outras magias que estejam ativas, como se sua duração tivesse acabado. Note que efeitos de magias instantâneas não podem ser dissipados (não se pode dissipar uma Bola de Fogo ou Relâmpago depois que já causaram dano...). Faça um teste de Misticismo; se você passar na CD da magia, ela é dissipada. Se lançar essa magia contra uma criatura ou área, faça apenas um teste de Misticismo e compare o resultado com a CD de cada magia ativa no alvo ou na área. Se usada contra um item mágico, o transforma em um item mundano por 1d4 rodadas (Vontade do portador anula).\n+12 PM: Muda a área para esfera com 9m de raio. Em vez do normal, cria um efeito de disjunção. Todas as magias na área são automaticamente dissipadas e todos os itens mágicos na área viram itens mundanos por 1d4 rodadas (sem teste de resistência) (Req. 4º círculo)."
+    		}
   		]
 	},
 	{
   		"title": "Magias de 3º Círculo",
   		"entries": [
-    		{ "label": "Erupção Glacial", "text": "Arcana 3 (Evocação) | Padrão, Médio, Quadrado de 6m de lado, Instantânea (Reflexos parcial)\nCausa 4d6 de dano de corte + 4d6 de dano de frio e deixa caído (passar evita o dano de corte e a queda). Estacas viram terreno difícil e dão cobertura leve.\n+3 PM: Aumenta o dano de frio em +2d6 e o de corte em +2d6.\n+4 PM: Muda para tempestade sustentada (cilindro 6m raio/altura) causando 3d6 impacto + 3d6 frio sem teste, camuflagem leve e piso escorregadio (requer 4º círculo)." },
-    		{ "label": "Voo", "text": "Arcana 3 (Transmutação) | Padrão, Pessoal, Cena\nConcede deslocamento de voo 12m (pode atacar e lançar magias normalmente; ao terminar, desce como Queda Suave).\n+1 PM: Muda o alcance para toque e o alvo para 1 criatura.\n+4 PM: Muda a duração para um dia (requer 4º círculo).\n+4 PM: Muda o alcance para curto e o alvo para até 10 criaturas (requer 4º círculo)." }
-  		]
+    		{
+      			"label": "Erupção Glacial",
+      			"text": "Arcana 3 (Evocação) | Padrão | Médio | Quadrado de 6m | Instantânea | Reflexos (CD %CD de Magias) parcial\nEstacas de gelo surgem do solo causando 4d6 de corte e 4d6 de frio e derrubando as vítimas; passar anula o corte e a queda. O gelo dura pela cena como terreno difícil com cobertura leve e derrete com qualquer dano mágico de fogo.\n+3 PM: Soma +2d6 de frio e +2d6 de corte.\n+4 PM: Vira tempestade sustentada (cilindro de 6m de raio e altura) que causa 3d6 de impacto e 3d6 de frio sem teste, dá camuflagem leve e deixa o chão escorregadio, exigindo Acrobacia para equilíbrio (Req. 4º círculo)."
+    		},
+			{
+      			"label": "Voo",
+      			"text": "Arcana 3 (Transmutação) | Padrão | Pessoal | Você | Cena\nConcede deslocamento de voo 12m, permitindo atacar e lançar magias normalmente; ao término da duração, desce lentamente até o solo sob efeito de Queda Suave.\n+1 PM: Muda o alcance para toque e o alvo para 1 criatura.\n+4 PM: Muda a duração para um dia (Req. 4º círculo).\n+4 PM: Muda o alcance para curto e o alvo para até 10 criaturas (Req. 4º círculo)."
+    		}
+		]
 	}
 
 ]
