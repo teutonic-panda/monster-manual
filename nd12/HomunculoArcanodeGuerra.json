@@ -63,7 +63,7 @@
     		},
     		{
       			"label": "Explosão de Chamas",
-      			"text": "Arcana 1 (Evocação) | Padrão | Pessoal | Cone 6m | Instantânea | Reflexos (CD %CD de Magias) reduz à metade\nLeque de chamas causa 2d6 de dano de fogo na área.\nTruque: Alcance curto, alvo 1 objeto, Reflexos anula. Sem dano; acende vela/tocha ou incendeia objeto inflamável com RD 0.\n+1 PM: Aumenta dano em +1d6.\n+1 PM: Reflexos parcial; quem falhar também fica em chamas."
+      			"text": "Arcana 1 (Evocação) | Padrão | Pessoal | Cone 6m | Instantânea | Reflexos (CD %{CD de Magias}) reduz à metade\nLeque de chamas causa 2d6 de dano de fogo na área.\nTruque: Alcance curto, alvo 1 objeto, Reflexos anula. Sem dano; acende vela/tocha ou incendeia objeto inflamável com RD 0.\n+1 PM: Aumenta dano em +1d6.\n+1 PM: Reflexos parcial; quem falhar também fica em chamas."
     		},
     		{
       			"label": "Teia",
@@ -96,11 +96,11 @@
     		},
     		{
       			"label": "Relâmpago",
-      			"text": "Arcana 2 (Evocação) | Padrão | Médio | Linha de 30m | Instantânea | Reflexos (CD %CD de Magias) reduz à metade\nDispara um relâmpago poderoso que causa 6d6 pontos de dano de eletricidade em todas as criaturas e objetos livres na linha.\n+1 PM: Aumenta o dano em +2d6.\n+2 PM: Muda a área para alvo: 1 criatura; em vez do normal, o relâmpago ricocheteia em até outros dois alvos em alcance curto do primeiro, causando o mesmo dano (cada alvo pode ser atingido apenas uma vez).\n+3 PM: Muda a área para alvos escolhidos; dispara vários relâmpagos que atingem até 5 alvos em alcance médio, causando 6d6 de dano de eletricidade em cada."
+      			"text": "Arcana 2 (Evocação) | Padrão | Médio | Linha de 30m | Instantânea | Reflexos (CD %{CD de Magias}) reduz à metade\nDispara um relâmpago poderoso que causa 6d6 pontos de dano de eletricidade em todas as criaturas e objetos livres na linha.\n+1 PM: Aumenta o dano em +2d6.\n+2 PM: Muda a área para alvo: 1 criatura; em vez do normal, o relâmpago ricocheteia em até outros dois alvos em alcance curto do primeiro, causando o mesmo dano (cada alvo pode ser atingido apenas uma vez).\n+3 PM: Muda a área para alvos escolhidos; dispara vários relâmpagos que atingem até 5 alvos em alcance médio, causando 6d6 de dano de eletricidade em cada."
     		},
 			{
       			"label": "Bola de Fogo",
-      			"text": "Arcana 2 (Evocação) | Padrão | Médio | Esfera com 6m de raio | Instantânea | Reflexos (CD %CD de Magias) reduz à metade\nCria uma poderosa explosão que causa 6d6 pontos de dano de fogo em todas as criaturas e objetos livres na área.\n+2 PM: Aumenta o dano em +2d6.\n+2 PM: Muda a área para alvo: 1 objeto e a duração para cena; em vez do normal, cria uma pequena esfera flamejante (tamanho Minúsculo) que flutua sobre sua mão. Você pode gastar uma ação de movimento para fazer a esfera voar até 9m em qualquer direção (ela atravessa barreiras se houver espaço). Se a esfera entrar no espaço de uma criatura, ela para e a criatura sofre 3d6 pontos de dano de fogo (Reflexos reduz à metade). Se você gastar uma ação padrão, pode arremessar a esfera em alcance médio, fazendo-a detonar como o efeito básico da magia."
+      			"text": "Arcana 2 (Evocação) | Padrão | Médio | Esfera com 6m de raio | Instantânea | Reflexos (CD %{CD de Magias}) reduz à metade\nCria uma poderosa explosão que causa 6d6 pontos de dano de fogo em todas as criaturas e objetos livres na área.\n+2 PM: Aumenta o dano em +2d6.\n+2 PM: Muda a área para alvo: 1 objeto e a duração para cena; em vez do normal, cria uma pequena esfera flamejante (tamanho Minúsculo) que flutua sobre sua mão. Você pode gastar uma ação de movimento para fazer a esfera voar até 9m em qualquer direção (ela atravessa barreiras se houver espaço). Se a esfera entrar no espaço de uma criatura, ela para e a criatura sofre 3d6 pontos de dano de fogo (Reflexos reduz à metade). Se você gastar uma ação padrão, pode arremessar a esfera em alcance médio, fazendo-a detonar como o efeito básico da magia."
   			},
 			{
       			"label": "Salto Dimensional",
@@ -117,7 +117,7 @@
   		"entries": [
     		{
       			"label": "Erupção Glacial",
-      			"text": "Arcana 3 (Evocação) | Padrão | Médio | Quadrado de 6m | Instantânea | Reflexos (CD %CD de Magias) parcial\nEstacas de gelo surgem do solo causando 4d6 de corte e 4d6 de frio e derrubando as vítimas; passar anula o corte e a queda. O gelo dura pela cena como terreno difícil com cobertura leve e derrete com qualquer dano mágico de fogo.\n+3 PM: Soma +2d6 de frio e +2d6 de corte.\n+4 PM: Vira tempestade sustentada (cilindro de 6m de raio e altura) que causa 3d6 de impacto e 3d6 de frio sem teste, dá camuflagem leve e deixa o chão escorregadio, exigindo Acrobacia para equilíbrio (Req. 4º círculo)."
+      			"text": "Arcana 3 (Evocação) | Padrão | Médio | Quadrado de 6m | Instantânea | Reflexos (CD %{CD de Magias}) parcial\nEstacas de gelo surgem do solo causando 4d6 de corte e 4d6 de frio e derrubando as vítimas; passar anula o corte e a queda. O gelo dura pela cena como terreno difícil com cobertura leve e derrete com qualquer dano mágico de fogo.\n+3 PM: Soma +2d6 de frio e +2d6 de corte.\n+4 PM: Vira tempestade sustentada (cilindro de 6m de raio e altura) que causa 3d6 de impacto e 3d6 de frio sem teste, dá camuflagem leve e deixa o chão escorregadio, exigindo Acrobacia para equilíbrio (Req. 4º círculo)."
     		},
 			{
       			"label": "Voo",
