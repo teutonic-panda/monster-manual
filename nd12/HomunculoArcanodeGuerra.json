@@ -50,86 +50,36 @@
       ]
     },
     {
-      "title": "Magias de Primeiro Círculo",
-      "entries": [
-        { "label": "CD de Magias", "value": 32 },
-        {
-			"label": "Armadura Arcana",
-			"text": "&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 1 (Abjuração)* **Execução:** padrão; **Alcance:** pessoal; **Alvo:** você; **Duração:** cena;}} &{template:t20-info}{{infoname=Descrição}}{{description=Esta magia cria uma película protetora invisível, mas tangível, fornecendo +5 na Defesa. Esse bônus é cumulativo com outras magias, mas não com bônus fornecido por armaduras. **+1 PM:** muda a execução para reação. Em vez do normal, você cria um escudo mágico que fornece +5 na Defesa contra o próximo ataque que sofrer (cumulativo com o bônus fornecido pelo efeito básico desta magia e armaduras). **+2 PM:** aumenta o bônus na Defesa em +1. **+2 PM:** muda a duração para um dia.}}"
-		},
-		{
-			"label": "Criar Ilusão",
-			"text": "&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 1 (Ilusão)* **Execução:** padrão; **Alcance:** médio; **Efeito:** ilusão que se estende a até 4;}} &{template:t20-info}{{infoname=Descrição}}{{description=cubos de 1,5m; Duração: cena; Resistência: Vontade desacredita. Esta magia cria uma ilusão visual (uma criatura, uma parede...) ou sonora (um grito de socorro, um uivo assustador...). A magia cria apenas imagens ou sons simples, com volume equivalente ao tom de voz normal para cada cubo de 1,5m no efeito. Não é possível criar cheiros, texturas ou temperaturas, nem sons complexos, como uma música ou diálogo. Criaturas e objetos atravessam uma ilusão sem sofrer dano, mas a magia pode, por exemplo, esconder uma armadilha ou inimigo. A magia é dissipada se você sair do alcance. **+1 PM:** muda a duração para sustentada. A cada rodada você pode gastar uma ação livre para mover a imagem ou alterar levemente o som, como aumentar o volume ou fazer com que pareça se afastar ou se aproximar, ainda dentro dos limites do efeito. Você pode, por exemplo, criar a ilusão de um fantasma que anda pela sala, controlando seus movimentos. Quando você para de sustentar a magia, a imagem ou som persistem por mais uma rodada antes de a magia se dissipar. **+1 PM:** aumenta o efeito da ilusão em +1 cubo de 1,5m. **+1 PM:** também pode criar ilusões de imagem e sons combinados. **+1 PM:** também pode criar sons complexos com volume máximo equivalente ao que cinco pessoas podem produzir para cada cubo de 1,5m no efeito. Com uma ação livre, você pode alterar o volume do som ou fazê-lo se aproximar ou se afastar dentro do alcance. **+2 PM:** também pode criar odores e sensações térmicas, que são percebidos a uma distância igual ao dobro do tamanho máximo do efeito. Por exemplo, uma miragem de uma fogueira com 4 cubos de 1,5m poderia emanar calor e cheiro de queimado a até 12m. **+2 PM:** muda o alcance para longo e o efeito para esfera com 30m de raio. Em vez do normal, você cria um som muito alto, equivalente a uma multidão. Criaturas na área lançam magias como se estivessem em uma condição ruim e a CD de testes de Percepção para ouvir aumenta em +10. Requer 2º círculo. **+2 PM:** também criar sensações táteis, como texturas; criaturas que não saibam que é uma ilusão não conseguem atravessá-la sem passar em um teste de Vontade (objetos ainda a atravessam). A ilusão ainda é incapaz de causar ou sofrer dano. Requer 2º círculo. **+5 PM:** muda a duração para sustentada. Além do normal, você pode gastar uma ação livre para modificar livremente a ilusão (mas não pode acrescentar novos aprimoramentos após lançá-la). Requer 3º círculo.}}"
-		},
-		{
-			"label": "Explosão de Chamas",
-			"text": "&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 1 (Evocação)* **Execução:** padrão; **Alcance:** pessoal; **Área:** cone de 6m; **Duração:** instantânea; **Resistência:** : CD [[ @{cdtotal} ]] Reflexos reduz à;}} &{template:t20-info}{{infoname=Descrição}}{{description=metade. Um leque de chamas irrompe de suas mãos, causando 2d6 pontos de dano de fogo às criaturas na área. **Truque:** muda o alcance para curto, a área para alvo de 1 objeto e a resistência para Reflexos anula. Você gera uma pequena explosão que não causa dano mas pode acender uma vela, tocha ou fogueira. Também pode fazer um objeto inflamável com RD 0 (como uma corda ou pergaminho) ficar em chamas. Uma criatura em posse de um objeto pode evitar esse efeito se passar no teste de resistência. **+1 PM:** aumenta o dano em +1d6. **+1 PM:** muda a resistência para Reflexos parcial. Se passar, a criatura reduz o dano à metade; se falhar, fica em chamas (veja Condições, na página 394).}}"
-		},
-		{
-			"label": "Teia",
-			"text": "&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 1 (Convocação)* **Execução:** padrão; **Alcance:** curto; **Área:** cubo com 6m de lado; **Duração:** ;}} &{template:t20-info}{{infoname=Descrição}}{{description=cena; Resistência: Reflexos anula. Teia cria várias camadas de fibras entrelaçadas e pegajosas na área. Qualquer criatura na área que falhar na resistência fica enredada. Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo. A área ocupada por Teia é terreno difícil. A Teia é inflamável. Qualquer ataque que cause dano de fogo destrói as teias por onde passar, libertando as criaturas enredadas mas deixando-as em chamas. **+1 PM:** além do normal, criaturas que falhem na resistência também ficam imóveis. **+2 PM:** além do normal, no início de seus turnos a magia afeta novamente qualquer criatura na área, exigindo um novo teste de Reflexos. Requer 2º círculo. **+2 PM:** aumenta a área em +1 cubo de 1,5m.}}"
-		},
-		{
-			"label": "Primor Atlético",
-			"text": "&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 1 (Transmutação)* **Execução:** padrão; **Alcance:** toque; **Alvo:** 1 criatura; **Duração:** cena;}} &{template:t20-info}{{infoname=Descrição}}{{description=Você modifica os limites físicos do alvo, que recebe deslocamento +9m e +10 em testes de Atletismo. **+1 PM:** além do normal, o alvo recebe um bônus adicional de +20 em testes de Atletismo para saltar (para um bônus total de +30). **+1 PM:** além do normal, o alvo pode escalar paredes e tetos sem precisar fazer testes de Atletismo. Para isso, precisa estar com as mãos livres, mas pode usar uma única mão se ficar parado no lugar. O alvo não fica desprevenido enquanto escala. **+1 PM:** muda a execução para ação de movimento, o alcance para pessoal, o alvo para você e a duração para instantânea. Você salta muito alto e pousa em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua arma causa um dado extra de dano do mesmo tipo durante este ataque. **+3 PM:** além do normal, ao fazer testes de perícias baseadas em Força, Destreza ou Constituição, o alvo pode rolar dois dados e escolher o melhor. Não afeta testes de ataque ou resistência. Requer 2º círculo.}}"
-		},
-		{
-			"label": "Queda Suave",
-			"text": "&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 1 (Transmutação)* **Execução:** reação; **Alcance:** curto; **Alvos:** 1 criatura ou objeto Grande ou;}} &{template:t20-info}{{infoname=Descrição}}{{description=menor; Duração: até chegar ao solo ou cena, o que vier primeiro. O alvo cai lentamente. A velocidade da queda é reduzida para 18m por rodada — o suficiente para não causar dano. Como lançar esta magia é uma reação, você pode lançá-la rápido o bastante para salvar a si ou um aliado de quedas inesperadas. Lançada sobre um projétil — como uma flecha ou uma rocha largada do alto de um penhasco —, a magia faz com que ele cause metade do dano normal, devido à lentidão. Queda Suave só funciona em criaturas e objetos em queda livre; a magia não vai frear um golpe de espada ou o mergulho rasante de um atacante voador. **Truque:** muda o alvo para objeto Minúsculo. Em vez do normal, você pode gastar uma ação de movimento para levitar o alvo até 4,5m em qualquer direção. **+2 PM:** muda o alvo para até 10 criaturas ou objetos adequados. **+2 PM:** aumenta a categoria de tamanho do alvo em uma.}}"
-		},
-		{
-			"label": "Seta Infalível de Talude",
-			"text": "&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 1 (Evocação)* **Execução:** padrão; **Alcance:** médio; **Alvos:** criaturas escolhidas; **Duração:** ;}} &{template:t20-info}{{infoname=Descrição}}{{description=instantânea. Favorita entre arcanistas iniciantes, esta magia lança duas setas de energia que causam 1d4+1 pontos de dano de essência cada. Você pode lançar as setas em alvos diferentes ou concentrá-las num mesmo alvo. Caso você possua um bônus no dano de magias, como pelo poder Arcano de Batalha, ele é aplicado em apenas uma seta (o bônus vale para a magia, não cada alvo). **+2 PM:** muda as setas para lanças de energia que surgem e caem do céu. Cada lança causa 1d8+1 pontos de dano de essência. Requer 2º círculo. **+2 PM:** muda o número de setas/lanças para três. **+4 PM:** muda o número de setas/lanças para cinco. Requer 2º círculo. **+9 PM:** muda o número de setas/lanças para dez. Requer 4º círculo.}}"
-		},
-		{
-			"label": "Vitalidade Fantasma",
-			"text": "&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 1 (Necromancia)* **Execução:** padrão; **Alcance:** pessoal; **Alvo:** você; **Duração:** instantânea;}} &{template:t20-info}{{infoname=Descrição}}{{description=Você suga energia vital da terra, recebendo 2d10 pontos de vida temporários. Os PV temporários desaparecem ao final da cena. **+2 PM:** aumenta os PV temporários recebidos em +1d10. Caso a magia cause dano, em vez disso **+5 PM:** muda o alvo para área: esfera com 6m de raio centrada em você e a resistência para Fortitude reduz à metade. Em vez do normal, você suga energia das criaturas vivas na área, causando 1d10 pontos de dano de trevas e recebendo PV temporários iguais ao dano total causado. Os PV temporários desaparecem ao final da cena. Requer 2º círculo.}}"
-		}
-
-
-      ]
-    },
-	{
-      "title": "Magias de Segundo Círculo",
-      "entries": [
-        { "label": "CD de Magias", "value": 32 },
-		{
-			"label": "Campo de Força",
-			"text": "As descrições completas, regras de aprimoramento e estatísticas das magias Campo de Força, Relâmpago, Bola de Fogo, Salto Dimensional e Dissipar Magia podem ser consultadas diretamente no texto original de Tormenta20."
-		},
-		{
-			"label": "Relâmpago",
-			"text": "As descrições completas, regras de aprimoramento e estatísticas das magias Campo de Força, Relâmpago, Bola de Fogo, Salto Dimensional e Dissipar Magia podem ser consultadas diretamente no texto original de Tormenta20."
-		},
-		{
-			"label": "Bola de Fogo",
-			"text": "As descrições completas, regras de aprimoramento e estatísticas das magias Campo de Força, Relâmpago, Bola de Fogo, Salto Dimensional e Dissipar Magia podem ser consultadas diretamente no texto original de Tormenta20."
-		},
-		{
-			"label": "Salto Dimensional",
-			"text": "As descrições completas, regras de aprimoramento e estatísticas das magias Campo de Força, Relâmpago, Bola de Fogo, Salto Dimensional e Dissipar Magia podem ser consultadas diretamente no texto original de Tormenta20."
-		},
-		{
-			"label": "Dissipar Magia",
-			"text": "As descrições completas, regras de aprimoramento e estatísticas das magias Campo de Força, Relâmpago, Bola de Fogo, Salto Dimensional e Dissipar Magia podem ser consultadas diretamente no texto original de Tormenta20."
-		}
-		]
+  		"title": "Magias de 1º Círculo",
+  		"entries": [
+    		{ "label": "CD de Magias", "value": "=10 + floor(%Nível/2) + %INT" },
+    		{ "label": "Armadura Arcana", "text": "Arcana 1 (Abjuração) | Padrão, Pessoal, Cena\nConcede +5 na Defesa (acumula com outras magias, mas não com armaduras).\n+1 PM: Reação; +5 na Defesa contra o próximo ataque (cumulativo).\n+2 PM: Aumenta bônus na Defesa em +1." },
+    		{ "label": "Criar Ilusão", "text": "Arcana 1 (Ilusão) | Padrão, Médio, Cena (Vontade desacredita)\nCria imagem ou som simples em até 4 cubos de 1,5m.\n+1 PM: Duração sustentada, +1 cubo, ou combina imagem e som." },
+    		{ "label": "Explosão de Chamas", "text": "Arcana 1 (Evocação) | Padrão, Pessoal, Cone 6m (Reflexos reduz à metade)\nCausa 2d6 de dano de fogo na área.\n+1 PM: +1d6 de dano ou deixa em chamas se falhar no teste." },
+    		{ "label": "Teia", "text": "Arcana 1 (Convocação) | Padrão, Curto, Cubo 6m, Cena (Reflexos anula)\nCria terreno difícil inflamável e deixa vítimas enredadas (escapa com Acrobacia ou Atletismo).\n+1 PM: Também deixa imóveis." },
+    		{ "label": "Primor Atlético", "text": "Arcana 1 (Transmutação) | Padrão, Toque, 1 criatura, Cena\nConcede deslocamento +9m e +10 em Atletismo.\n+1 PM: +20 para saltar, escalar sem testes ou salto como movimento com investida." },
+    		{ "label": "Queda Suave", "text": "Arcana 1 (Transmutação) | Reação, Curto, 1 alvo Grande ou menor\nReduz queda para 18m/rodada (evita dano) ou reduz dano de projétil à metade.\n+2 PM: Afeta até 10 alvos ou aumenta limite de tamanho." },
+    		{ "label": "Seta Infalível", "text": "Arcana 1 (Evocação) | Padrão, Médio, Instantânea\nDispara duas setas de 1d4+1 de dano de essência cada (sem teste).\n+2 PM: Lanças de 1d8+1 ou aumenta para três setas." },
+    		{ "label": "Vitalidade Fantasma", "text": "Arcana 1 (Necromancia) | Padrão, Pessoal, Instantânea\nConcede 2d10 PV temporários até o fim da cena.\n+2 PM: +1d10 PV temporários." }
+  		]
 	},
 	{
-      "title": "Magias de Terceiro Círculo",
-      "entries": [
-        { "label": "CD de Magias", "value": 32 },
-		{
-			"label": "Erupção Glacial",
-			"text": "&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 3 (Evocação)* **Execução:** padrão; **Alcance:** médio; **Área:** quadrado de 6m de lado; **Duração:** instantânea; **Resistência:** : CD [[ @{cdtotal} ]] Reflexos parcial;}} &{template:t20-info}{{infoname=Descrição}}{{description=Estacas de gelo irrompem do chão. Criaturas na área sofrem 4d6 de dano de corte, 4d6 de dano de frio e ficam caídas. Passar no teste de Reflexos evita o dano de corte e a queda. As estacas duram pela cena, o que torna a área afetada terreno difícil, e concedem cobertura leve para criaturas dentro da área ou atrás dela. As estacas são destruídas caso sofram qualquer quantidade de dano por fogo mágico. **+3 PM:** aumenta o dano de frio em +2d6 e o dano de corte em +2d6. **+4 PM:** muda a área para cilindro com 6m de raio e 6m de altura e a duração para sustentada. Em vez do normal, a magia cria uma tempestade de granizo que causa 3d6 pontos de dano de impacto e 3d6 pontos de dano de frio em todas as criaturas na área (sem teste de resistência). A tempestade fornece camuflagem leve às criaturas dentro dela e deixa o piso escorregadio. Piso escorregadio conta como terreno difícil e obriga criaturas na área a fazer testes de Acrobacia para equilíbrio (veja o Capítulo 2). Requer 4º círculo.}}"
-		},
-		{
-			"label": "Voo",
-			"text": "&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 3 (Transmutação)* **Execução:** padrão; **Alcance:** pessoal; **Alvo:** você; **Duração:** cena;}} &{template:t20-info}{{infoname=Descrição}}{{description=Você recebe deslocamento de voo 12m. Voar por meio desta magia é simples como andar — você pode atacar e lançar magias normalmente enquanto voa. Quando a magia termina, você desce lentamente até o chão, como se estivesse sob efeito de Queda Suave. **+1 PM:** muda o alcance para toque e o alvo para 1 criatura. **+4 PM:** muda a duração para um dia. Requer 4º círculo. **+4 PM:** muda o alcance para curto e o alvo para até 10 criaturas. Requer 4° círculo.}}"
-		}
-
-		]
+  		"title": "Magias de 2º Círculo",
+  		"entries": [
+    		{ "label": "Campo de Força", "text": "Arcana 2 (Abjuração) | Padrão, Pessoal, Cena\nConcede 30 PV temporários.\n+1 PM: Execução reação; concede RD 30 contra o próximo dano que sofrer.\n+1 PM: Aumenta os PV temporários em +10 (ou a RD em +10, se usado como reação)." },
+    		{ "label": "Relâmpago", "text": "Arcana 2 (Evocação) | Padrão, Médio, Linha de 30m, Instantânea (Reflexos reduz à metade)\nCausa 6d6 pontos de dano de eletricidade nas criaturas na linha.\n+1 PM: Aumenta o dano em +2d6.\n+3 PM: Muda a área para alvos escolhidos (atinge até 5 alvos em alcance médio)." },
+   		 	{ "label": "Bola de Fogo", "text": "Arcana 2 (Evocação) | Padrão, Médio, Esfera com 6m de raio, Instantânea (Reflexos reduz à metade)\nCausa 6d6 pontos de dano de fogo na área.\n+2 PM: Aumenta o dano em +2d6.\n+2 PM: Muda a duração para cena; cria uma esfera flamejante que pode ser movida com ação de movimento (3d6 de dano ao tocar)." },
+    		{ "label": "Salto Dimensional", "text": "Arcana 2 (Convocação) | Padrão, Curto, Pessoal, Instantânea\nTeleporta você para um espaço desocupado dentro do alcance (não precisa de linha de visão, mas não pode entrar em objetos sólidos).\n+1 PM: Muda o alcance para médio.\n+1 PM: Muda o alvo para você e até duas criaturas voluntárias tocadas.\n+2 PM: Muda a execução para reação; concede +5 na Defesa e Reflexos contra um ataque/efeito e teleporta 1,5m para longe." },
+    		{ "label": "Dissipar Magia", "text": "Universal 2 (Abjuração) | Padrão, Médio, 1 criatura/objeto/esfera de 3m, Instantânea\nFaz um teste de Misticismo contra a CD da magia para encerrar efeitos mágicos no alvo (ou suprimir itens mágicos por 1d4 rodadas).\n+12 PM: Muda a área para esfera com 9m de raio; dissipa automaticamente todas as magias de até 3º círculo na área (requer 4º círculo)." }
+  		]
+	},
+	{
+  		"title": "Magias de 3º Círculo",
+  		"entries": [
+    		{ "label": "Erupção Glacial", "text": "Arcana 3 (Evocação) | Padrão, Médio, Quadrado de 6m de lado, Instantânea (Reflexos parcial)\nCausa 4d6 de dano de corte + 4d6 de dano de frio e deixa caído (passar evita o dano de corte e a queda). Estacas viram terreno difícil e dão cobertura leve.\n+3 PM: Aumenta o dano de frio em +2d6 e o de corte em +2d6.\n+4 PM: Muda para tempestade sustentada (cilindro 6m raio/altura) causando 3d6 impacto + 3d6 frio sem teste, camuflagem leve e piso escorregadio (requer 4º círculo)." },
+    		{ "label": "Voo", "text": "Arcana 3 (Transmutação) | Padrão, Pessoal, Cena\nConcede deslocamento de voo 12m (pode atacar e lançar magias normalmente; ao terminar, desce como Queda Suave).\n+1 PM: Muda o alcance para toque e o alvo para 1 criatura.\n+4 PM: Muda a duração para um dia (requer 4º círculo).\n+4 PM: Muda o alcance para curto e o alvo para até 10 criaturas (requer 4º círculo)." }
+  		]
 	}
-  ],
-  "notes": "Perícias Treinadas: ... | Raça, Classe, Nível, Origem, Divindade, Poderes e Equipamentos."
+
+]
 }
