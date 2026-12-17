@@ -52,7 +52,7 @@
     {
   		"title": "Magias de 1º Círculo",
   		"entries": [
-    		{ "label": "CD de Magias", "value": "=10 + floor(%Nível/2) + %INT" },
+    		{ "label": "CD de Magias", "value": 32 },
     		{ "label": "Armadura Arcana", "text": "Arcana 1 (Abjuração) | Padrão, Pessoal, Cena\nConcede +5 na Defesa (acumula com outras magias, mas não com armaduras).\n+1 PM: Reação; +5 na Defesa contra o próximo ataque (cumulativo).\n+2 PM: Aumenta bônus na Defesa em +1." },
     		{ "label": "Criar Ilusão", "text": "Arcana 1 (Ilusão) | Padrão, Médio, Cena (Vontade desacredita)\nCria imagem ou som simples em até 4 cubos de 1,5m.\n+1 PM: Duração sustentada, +1 cubo, ou combina imagem e som." },
     		{ "label": "Explosão de Chamas", "text": "Arcana 1 (Evocação) | Padrão, Pessoal, Cone 6m (Reflexos reduz à metade)\nCausa 2d6 de dano de fogo na área.\n+1 PM: +1d6 de dano ou deixa em chamas se falhar no teste." },
