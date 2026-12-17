@@ -44,8 +44,8 @@
     {
       "title": "Ataques",
       "entries": [
-        { "label": "Porrada", "kind": "attack", "roll": "+23+%OfensivaT", "damage": "1d6+11", "threat": "18", "times": "x3" },
-		{ "label": "Manobra (ofensiva)", "kind": "attack", "roll": "+20", "damage": "0", "times": "x1" },
+        { "label": "Porrada", "kind": "attack", "roll": "+23+%OfensivaT", "damage": "1d6+11", "threat": "18", "times": 3 },
+		{ "label": "Manobra (ofensiva)", "kind": "attack", "roll": "+20+%OfensivaT", "damage": "0", "times": 1 },
 		{ "label": "OfensivaT", "text": "+2 em testes de ataque -2 em Defesa", "value": 2, "check": true  }
       ]
     },
