@@ -45,96 +45,92 @@
       "title": "Ataques",
       "entries": [
         { "label": "Porrada", "kind": "attack", "roll": "+17+%OfensivaT", "damage": "1d6+11", "threat": "18", "times": "x3" },
-		    { "label": "Manobra (ofensiva)", "kind": "attack", "roll": "+12+%OfensivaT", "damage": "0", "times": "x1" },
-		    { "label": "OfensivaT", "text": "+2 em testes de ataque -2 em Defesa", "value": 2, "check": true  },
-		    { "label": "CD de Magias", "value": 28 }
+        { "label": "Manobra (ofensiva)", "kind": "attack", "roll": "+12+%OfensivaT", "damage": "0", "times": "x1" },
+        { "label": "OfensivaT", "text": "+2 em testes de ataque -2 em Defesa", "value": 2, "check": true },
+        { "label": "CD de Magias", "value": 28 }
       ]
     },
     {
       "title": "Magias de Primeiro Círculo",
-	  "kind": "Magia",
+      "kind": "Magia",
       "entries": [
-
         {
-			"label": "Armadura Arcana",
-			"text": "Abjuração \n Arcana - 1º círculo \n Execução: padrão \n Alcance: pessoal \n Duração: cena \n Alvo/Área/Efeito: você \n Resistência: nenhuma \n \n Esta magia cria uma película protetora invisível, mas tangível, fornecendo +5 na Defesa. Esse bônus é cumulativo com outras magias, mas não com bônus fornecido por armaduras. \n \n **+1 PM:** muda a execução para reação. Em vez do normal, quando sofre um ataque, você cria um escudo mágico que fornece +5 na Defesa contra esse ataque (cumulativo com o bônus do efeito básico desta magia e de armaduras). \n \n **+2 PM:** aumenta o bônus na Defesa em +1. \n \n **+2 PM:** muda a duração para um dia."
-		},
-		{
-			"label": "Criar Ilusão",
-			"text": "..."
-		},
-		{
-			"label": "Arm Mágica",
-			"text": "Universal - 1º círculo \n Execução: padrão \n Alcance: toque \n Duração: cena \n Alvo/Área/Efeito: 1 arma empunhada \nResistência: nenhuma \n \n A arma é considerada mágica e fornece +1 nos testes de ataque e rolagens de dano (isso conta como um bônus de encanto). Caso você esteja empunhando a arma, pode usar seu atributo-chave de magias em vez do atributo original nos testes de ataque (não cumulativo com efeitos que somam este atributo). \n \n **+2 PM:** aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar). \n \n **+2 PM:** a arma causa +1d6 de dano de ácido, eletricidade, fogo ou frio, escolhido quando a magia é lançada. Este aprimoramento só pode ser usado uma vez. \n \n **+3 PM:** muda o bônus de dano do aprimoramento acima para +2d6."
-		},
-		{
-			"label": "Explosão de Chamas",
-			"text": "..."
-		},
-		{
-			"label": "Teia",
-			"text": "..."
-		},
-		{
-			"label": "Primor Atlético",
-			"text": "..."
-		},
-		{
-			"label": "Queda Suave",
-			"text": "..."
-		},
-		{
-			"label": "Seta Infalível de Talude",
-			"text": "..."
-		},
-		{
-			"label": "Vitalidade Fantasma",
-			"text": "..."
-		}
-
-
+          "label": "Armadura Arcana",
+          "text": "Abjuração \n Arcana - 1º círculo \n Execução: padrão \n Alcance: pessoal \n Duração: cena \n Alvo/Área/Efeito: você \n Resistência: nenhuma \n \n Esta magia cria uma película protetora invisível, mas tangível, fornecendo +5 na Defesa. Esse bônus é cumulativo com outras magias, mas não com bônus fornecido por armaduras. \n \n **+1 PM:** muda a execução para reação. Em vez do normal, quando sofre um ataque, você cria um escudo mágico que fornece +5 na Defesa contra esse ataque (cumulativo com o bônus do efeito básico desta magia e de armaduras). \n \n **+2 PM:** aumenta o bônus na Defesa em +1. \n \n **+2 PM:** muda a duração para um dia."
+        },
+        {
+          "label": "Criar Ilusão",
+          "text": "..."
+        },
+        {
+          "label": "Arma Mágica",
+          "text": "Transmutação \n Universal - 1º círculo \n Execução: padrão \n Alcance: toque \n Duração: cena \n Alvo/Área/Efeito: 1 arma empunhada \n Resistência: nenhuma \n \n A arma é considerada mágica e fornece +1 nos testes de ataque e rolagens de dano (isso conta como um bônus de encanto). Caso você esteja empunhando a arma, pode usar seu atributo-chave de magias em vez do atributo original nos testes de ataque (não cumulativo com efeitos que somam este atributo). \n \n **+2 PM:** aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar). \n \n **+2 PM:** a arma causa +1d6 de dano de ácido, eletricidade, fogo ou frio, escolhido quando a magia é lançada. Este aprimoramento só pode ser usado uma vez. \n \n **+3 PM:** muda o bônus de dano do aprimoramento acima para +2d6."
+        },
+        {
+          "label": "Explosão de Chamas",
+          "text": "..."
+        },
+        {
+          "label": "Teia",
+          "text": "..."
+        },
+        {
+          "label": "Primor Atlético",
+          "text": "..."
+        },
+        {
+          "label": "Queda Suave",
+          "text": "..."
+        },
+        {
+          "label": "Seta Infalível de Talude",
+          "text": "..."
+        },
+        {
+          "label": "Vitalidade Fantasma",
+          "text": "..."
+        }
       ]
     },
-	{
+    {
       "title": "Magias de Segundo Círculo",
-	  "kind": "Magia",
+      "kind": "Magia",
       "entries": [
-		{
-			"label": "Campo de Força",
-			"text": "..."
-		},
-		{
-			"label": "Relâmpago",
-			"text": "..."
-		},
-		{
-			"label": "Bola de Fogo",
-			"text": "..."
-		},
-		{
-			"label": "Salto Dimensional",
-			"text": "..."
-		},
-		{
-			"label": "Dissipar Magia",
-			"text": "..."
-		}
-		]
-	},
-	{
+        {
+          "label": "Campo de Força",
+          "text": "..."
+        },
+        {
+          "label": "Relâmpago",
+          "text": "..."
+        },
+        {
+          "label": "Bola de Fogo",
+          "text": "..."
+        },
+        {
+          "label": "Salto Dimensional",
+          "text": "..."
+        },
+        {
+          "label": "Dissipar Magia",
+          "text": "..."
+        }
+      ]
+    },
+    {
       "title": "Magias de Terceiro Círculo",
-	  "kind": "Magia",
+      "kind": "Magia",
       "entries": [
-		{
-			"label": "Erupção Glacial",
-			"text": "..."
-		},
-		{
-			"label": "Voo",
-			"text": "..."
-		}
-
-		]
-	}
-  ],
+        {
+          "label": "Erupção Glacial",
+          "text": "..."
+        },
+        {
+          "label": "Voo",
+          "text": "..."
+        }
+      ]
+    }
+  ]
 }
