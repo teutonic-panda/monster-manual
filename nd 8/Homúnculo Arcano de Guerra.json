@@ -8,7 +8,7 @@
       "entries": [
         { "label": "PV", "value": 224, "max": 224 },
         { "label": "PM", "value": 9999999, "max": 9999999 },
-        { "label": "Defesa", "value": "=28-%OfensivaT", "text": "Armadura Arcana já lhe dá +7 de CA" }, 
+        { "label": "Defesa", "value": "=28-%OfensivaT", "text": "Armadura Arcana já lhe dá +7 de CA" },
         { "label": "RD", "value": 0 },
         { "label": "Iniciativa", "roll": "+13", "kind": "initiative" }
       ]
@@ -56,39 +56,39 @@
       "entries": [
         {
           "label": "Armadura Arcana",
-          "text": "Abjuração \n Arcana - 1º círculo \n Execução: padrão \n Alcance: pessoal \n Duração: cena \n Alvo/Área/Efeito: você \n Resistência: nenhuma \n \n Esta magia cria uma película protetora invisível, mas tangível, fornecendo +5 na Defesa. Esse bônus é cumulativo com outras magias, mas não com bônus fornecido por armaduras. \n \n **+1 PM:** muda a execução para reação. Em vez do normal, quando sofre um ataque, você cria um escudo mágico que fornece +5 na Defesa contra esse ataque (cumulativo com o bônus do efeito básico desta magia e de armaduras). \n \n **+2 PM:** aumenta o bônus na Defesa em +1. \n \n **+2 PM:** muda a duração para um dia."
+          "from": "Armadura Arcana"
         },
         {
           "label": "Criar Ilusão",
-          "text": "..."
+          "from": "Criar Ilusão"
         },
         {
           "label": "Arma Mágica",
-          "text": "Transmutação \n Universal - 1º círculo \n Execução: padrão \n Alcance: toque \n Duração: cena \n Alvo/Área/Efeito: 1 arma empunhada \n Resistência: nenhuma \n \n A arma é considerada mágica e fornece +1 nos testes de ataque e rolagens de dano (isso conta como um bônus de encanto). Caso você esteja empunhando a arma, pode usar seu atributo-chave de magias em vez do atributo original nos testes de ataque (não cumulativo com efeitos que somam este atributo). \n \n **+2 PM:** aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar). \n \n **+2 PM:** a arma causa +1d6 de dano de ácido, eletricidade, fogo ou frio, escolhido quando a magia é lançada. Este aprimoramento só pode ser usado uma vez. \n \n **+3 PM:** muda o bônus de dano do aprimoramento acima para +2d6."
+          "from": "Arma Mágica"
         },
         {
           "label": "Explosão de Chamas",
-          "text": "..."
+          "from": "Explosão de Chamas"
         },
         {
           "label": "Teia",
-          "text": "..."
+          "from": "Teia"
         },
         {
           "label": "Primor Atlético",
-          "text": "..."
+          "from": "Primor Atlético"
         },
         {
           "label": "Queda Suave",
-          "text": "..."
+          "from": "Queda Suave"
         },
         {
           "label": "Seta Infalível de Talude",
-          "text": "..."
+          "from": "Seta Infalível de Talude"
         },
         {
           "label": "Vitalidade Fantasma",
-          "text": "..."
+          "from": "Vitalidade Fantasma"
         }
       ]
     },
@@ -98,23 +98,23 @@
       "entries": [
         {
           "label": "Campo de Força",
-          "text": "..."
+          "from": "Campo de Força"
         },
         {
           "label": "Relâmpago",
-          "text": "..."
+          "from": "Relâmpago"
         },
         {
           "label": "Bola de Fogo",
-          "text": "..."
+          "from": "Bola de Fogo"
         },
         {
           "label": "Salto Dimensional",
-          "text": "..."
+          "from": "Salto Dimensional"
         },
         {
           "label": "Dissipar Magia",
-          "text": "..."
+          "from": "Dissipar Magia"
         }
       ]
     },
@@ -124,11 +124,11 @@
       "entries": [
         {
           "label": "Erupção Glacial",
-          "text": "..."
+          "from": "Erupção Glacial"
         },
         {
           "label": "Voo",
-          "text": "..."
+          "from": "Voo"
         }
       ]
     }
