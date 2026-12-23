@@ -46,7 +46,7 @@
 			"value": "+12"
 		},
         { "label": "For (T)", "roll": "%Força+floor(%Nível/2)+%(T)", "text": "Luta" },
-			{ "label": "Manobra Ofensiva", "roll": "%{Força (T)}-5"},
+			{ "label": "Manobra Ofensiva", "roll": "%{For (T)}-5"},
 			{ "label": "Manobra contra Desarmar Pistola", "roll": "%{For (T)}+5"},
 			{ "label": "Manobra contra Derrubar/Empurrar", "roll": "%{For (T)}+5"},
         { "label": "For (N)", "roll": "%Força+floor(%Nível/2)" },
@@ -77,7 +77,7 @@
 				"text": "A Holy Avenger é uma **espada bastarda que fornece +10 em testes de ataque e causa +4d12 pontos de dano de essência. Seu usuário recebe +5 em testes de resistência e pode gastar uma ação padrão para lançar Dissipar Magia (apenas o efeito básico; use um teste de Luta no lugar de Misticismo). Por fim, quando ataca com a espada, seu usuário pode gastar 20 PM. Se fizer isso e atingir seu alvo, ele é completamente destruído, sem direito a teste de resistência. Esse efeito pode destruir até mesmo um deus maior, mesmo se for atingido em seu próprio reino divino.**"
 			},
 			{ "label": "HA Resistência",
-				"value": "+5"
+				"value": "+5",
 				"check": true,
 				"on": true
 			},
@@ -95,7 +95,7 @@
 		{
 			"label": "Pistola do General Supremo Von Krauser: Disparo Único",
 			"kind": "attack",
-			"roll": "1d20 + %Pontaria + (4 * %Mirar) + %Cargas_Frenética",
+			"roll": "1d20 + %{Des (T)} + (4 * %Mirar) + %Cargas_Frenética",
 			"damage": "2d6 + 1d8 + (1d8 * %Sobrecarga_Tumular) + %Cargas_Frenética + %Destreza + %Sabedoria",
 			"treat": "18 - (4 * %Mirar)",
 			"times": 5,
@@ -108,7 +108,7 @@
 		{
 			"label": "Pistola do General Supremo Von Krauser: Cano Duplo (Disparo Duplo)",
 			"kind": "attack",
-			"roll": "1d20 + %Pontaria - 2 + (4 * %Mirar) + %Cargas_Frenética",
+			"roll": "1d20 + %{Des (T)} - 2 + (4 * %Mirar) + %Cargas_Frenética",
 			"damage": "2d6 + 1d8 + (1d8 * %Sobrecarga_Tumular) + %Cargas_Frenética + %Destreza + %Sabedoria + 2d6 + 1d8 + (1d8 * %Sobrecarga_Tumular) + %Cargas_Frenética + %Destreza + %Sabedoria",
 			"treat": "18 - (4 * %Mirar)",
 			"times": 5
@@ -133,9 +133,8 @@
 			"on": false
 		},
 		{
-			"label": "Cargas Frenética (+1 Atq/Dano, máx +5)",
-			"value": 0,
-			"max": 5
+			"label": "Cargas_Frenética",
+			"value": 0, "notes": " (+1 Atq/Dano, máx +5) temos que resolver essa parada aí mano"
 		},
 		{
 			"label": "Aprimoramento: Mira Telescópica",
