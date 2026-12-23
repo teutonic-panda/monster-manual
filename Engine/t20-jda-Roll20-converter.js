@@ -153,16 +153,23 @@ function convertDoc(doc, fileName) {
   })();
   const hpMax = value('vida_max');
   const mpMax = value('mana_max');
+  // As the Tormenta20 model sheet: each line there even when Roll20 left it empty. Defesa is worked out on the sheet (10, the
+  // attribute, the armor and shield below, which count only while worn, and the rest as Roll20 had it).
+  const { useAttr, attr: defenseOf } = defenseAttr(stored, defaults);
+  const defenseAttrName = useAttr ? ATTRS.find(([a]) => defenseOf.startsWith(a))?.[1] : undefined;
+  const defenseRest = defense - 10 - num(stored.armaduradefesa1) - num(stored.armaduradefesa2) - (defenseAttrName ? value(defenseOf) : 0);
   sections.push({
     title: 'Personagem',
     entries: [
-      ['Jogador', stored.playername], ['Raça', stored.trace], ['Origem', stored.torigin],
-      ['Classe', stored.tlevel], ['Nível', stored.charnivel],
-    ].filter(([, v]) => text(v)).map(([label, v]) => ({ label, value: label === 'Nível' ? level : clip(text(v), 200) }))
+      ['Jogador', stored.playername], ['Raça', stored.trace], ['Origem', stored.torigin], ['Classe', stored.tlevel],
+    ].map(([label, v]) => ({ label, ...(text(v) ? { value: clip(text(v), 200) } : {}) }))
       .concat([
+        { label: 'Nível', value: level, say: true },
+        { label: 'Experiência', ...(text(stored.xp) ? { value: num(stored.xp) } : {}), say: true },
         { label: 'PV', value: num(stored.vida), max: hpMax },
         { label: 'PM', value: num(stored.mana), max: mpMax },
-        { label: 'Defesa', value: defense, text: defenseParts(value, stored, defaults, num, sign) },
+        { label: 'Defesa', value: `=10${defenseAttrName ? `+%${defenseAttrName}` : ''}+%Armadura+%Escudo${defenseRest ? sign(defenseRest) : ''}`, say: true,
+          text: defenseParts(value, stored, defaults, num, sign) },
         ...(oldSheet ? [] : [{ label: 'CD de magia', value: value('cdtotal') }]),
         ...(keyAttr ? [{ label: 'Atributo-chave', value: `=%${keyAttr}` }] : []),
       ]),
@@ -171,12 +178,12 @@ function convertDoc(doc, fileName) {
     title: 'Atributos', columns: 3,
     entries: ATTRS.map(([a, label]) => ({ label, value: fixed[a + '_mod'], roll: sign(fixed[a + '_mod']) })),
   });
-  // Armor and shield: each a box (worn or not) with its Defesa and penalty.
-  const worn = [[stored.armadura1, stored.armaduradefesa1, stored.armadurapenalidade1], [stored.armadura2, stored.armaduradefesa2, stored.armadurapenalidade2]]
-    .filter(([n]) => text(n));
-  if (worn.length) sections.push({
-    title: 'Armadura e Escudo', labels: { value: 'Defesa' }, fields: [{ name: 'Penalidade', type: 'number' }],
-    entries: worn.map(([n, d, p]) => ({ label: clip(text(n)), value: num(d), check: true, on: true, cells: { Penalidade: Math.abs(num(p)) } })),
+  // Armor and shield: each a box (worn or not) with its Defesa and penalty, named as Defesa's formula names them; what it is
+  // goes in its text.
+  sections.push({
+    title: 'Armadura e Escudo', labels: { value: 'Defesa' }, fields: [{ name: 'Penalidade', type: 'number', total: true }],
+    entries: [['Armadura', stored.armadura1, stored.armaduradefesa1, stored.armadurapenalidade1], ['Escudo', stored.armadura2, stored.armaduradefesa2, stored.armadurapenalidade2]]
+      .map(([label, n, d, p]) => ({ label, value: num(d), check: true, on: true, ...(text(n) ? { text: clip(text(n), 2000) } : {}), cells: { Penalidade: Math.abs(num(p)) } })),
   });
   const skillTotals = {};
   sections.push({
@@ -253,10 +260,31 @@ function convertDoc(doc, fileName) {
     for (const k of Object.keys(cells)) if (cells[k] === '' || cells[k] === undefined) delete cells[k];
     return cells;
   };
-  const entryOf = (label, body, cells, steps) => ({
-    label: clip(label), ...(body ? { text: clip(body, 4000) } : {}),
+  const entryOf = (label, body, cells, steps, from) => ({
+    label: clip(label), ...(from ? { from } : {}), ...(body ? { text: clip(body, 4000) } : {}),
     ...(Object.keys(cells).length ? { cells } : {}), ...(steps ? { action: { steps } } : {}),
   });
+  // The name of the power or spell as the system's saved actions have it (System → Actions): a table that has it takes its
+  // fields and text from there, and the cells written here are what a table without it shows. "Nv2: Autoridade 1PM" →
+  // Autoridade, "Médico de Campo - Origem" → Médico de Campo, "Bola de fogo (Mago 5)" → "Bola de fogo (Arcanista)": a class in
+  // parentheses tells apart the classes' powers of one name ("Conhecimento Mágico (Arcanista)"); other notes go.
+  const CLASS_NAMES = { arcanista: 'Arcanista', mago: 'Arcanista', maga: 'Arcanista', bruxo: 'Arcanista', bruxa: 'Arcanista', feiticeiro: 'Arcanista',
+    feiticeira: 'Arcanista', barbaro: 'Bárbaro', bardo: 'Bardo', bucaneiro: 'Bucaneiro', cacador: 'Caçador', cavaleiro: 'Cavaleiro', clerigo: 'Clérigo',
+    druida: 'Druida', frade: 'Frade', guerreiro: 'Guerreiro', inventor: 'Inventor', ladino: 'Ladino', lutador: 'Lutador', nobre: 'Nobre', paladino: 'Paladino' };
+  const classIn = (note) => {
+    const w = /^\s*(?:epico\s+)?([a-z]+)/.exec(plain(note))?.[1] ?? '';
+    return CLASS_NAMES[w] ?? CLASS_NAMES[w.replace(/a$/, 'o')] ?? CLASS_NAMES[w.replace(/a$/, '')];
+  };
+  const fromName = (label) => {
+    let w = text(label).replace(/[*✔✓]+/g, ' ').replace(/\s+/g, ' ').trim();
+    if (!/\p{L}/u.test(w) || /^[\s\-=_~#^]{2,}|[\-=_~#]{3,}\s*$/u.test(w)) return '';
+    w = w.replace(/^(?:(?:nv|n|cav)\.?\s*\d+\s*(?:\([^)]*\))?\s*:?|dist\s*:|treinamento\s*[:\-–]|poder concedido\s*[:\-–]|(?:origem|ra[cç]a)\s*[:\-–])\s*/i, '');
+    w = w.split(/\s+[-–]\s+/)[0];
+    let note = '';
+    w = w.replace(/\s*\(([^()]*)\)?/g, (_, inner) => { note ||= classIn(inner) ?? ''; return ' '; }).replace(/\s+/g, ' ').trim();
+    w = w.replace(/\s+(?:\d+\s*pms?\b.*|\d*d\d+\b.*|[+-]\d+)$/i, '').replace(/[\s.:;,]+$/, '').trim();
+    return /\p{L}/u.test(w) ? (note ? `${w} (${note})` : w) : '';
+  };
 
   const ATAQUE = columns([['Bônus Ataque', 'number'], ['Dano', 'number'], ['Dano Extra', 'formula'], ['Crítico', 'number'],
     ['Multiplicador', 'number'], ['Tipo de Dano', 'choice', '@damage'], ['Perícia utilizada', 'choice', '@attacks'],
@@ -268,7 +296,11 @@ function convertDoc(doc, fileName) {
     const skill = text(r.ataquepericia || defaults.ataquepericia);
     // Dano: the weapon's own damage (a critical multiplies its dice). Dano Extra: the rest, as written (a partner's 1d8, +4…),
     // added once; a formula, so the player may edit it or add %Carisma. The attribute is its own choice, added by the kind.
-    const part = (v) => { const t = text(v).replace(/\s+/g, ''); return /^[+-]?0*$/.test(t) ? '' : t; };
+    // a Roll20 note ("2 + [Arma Mágica] 1") is kept, words and all: the sheet skips it in the math and shows it with the roll
+    const part = (v) => {
+      const t = text(v).split(/(\[[^\]]*\])/).map(x => (x.startsWith('[') ? x : x.replace(/\s+/g, ''))).join('');
+      return /^[+-]?0*$/.test(t.replace(/\[[^\]]*\]/g, '')) ? '' : t.replace(/^0\+(?=\[)/, '');
+    };
     const dano = part(r.danoataque);
     const extra = [part(r.dadoextraataque), part(r.danoextraataque)];
     const how = text(r.modatributodano), attr = ATTRS.find(([a]) => how === `@{${a}_mod}`);
@@ -276,7 +308,7 @@ function convertDoc(doc, fileName) {
     const extraText = extra.filter(Boolean).join('+').replace(/\+-/g, '-').replace(/^\+/, '');
     const dice = /\d*d\d+/i.test(dano) ? [dano] : [];
     const cells = filled({
-      'Bônus Ataque': num(r.bonusataque), Dano: dano,
+      'Bônus Ataque': /\[/.test(text(r.bonusataque)) ? part(r.bonusataque) : num(r.bonusataque), Dano: dano,
       'Dano Extra': extraText,
       Crítico: num(r.margemcriticoataque) || 20, Multiplicador: num(r.multiplicadorcriticoataque) || 2,
       'Tipo de Dano': cap(given(r.ataquetipodedano)), 'Perícia utilizada': SKILLS.find(([k]) => skill.includes(`@{${k}total}`))?.[1],
@@ -286,12 +318,15 @@ function convertDoc(doc, fileName) {
     const steps = dice.length ? undefined : [{ do: 'atk', hit: '%{Perícia utilizada}+%{Bônus Ataque}' }, { do: 'effect', label: '%{Efeito}' }];
     attacks.push(entryOf(name, withValues(r.ataquedescricao), cells, steps));
   }
-  if (attacks.length) sections.push({ title: 'Ataques', columns: 1, addable: true, kind: 'Ataque', fields: ATAQUE, entries: attacks });
+  sections.push({ title: 'Ataques', columns: 1, addable: true, kind: 'Ataque', fields: ATAQUE, entries: attacks });
 
   // Habilidades and Poderes: the Poder kind. Its type from the name ("(Bardo 2)" → Classe, "Origem - …" → Origem, a god's → Concedido);
   // what it costs and takes from the text ("você pode gastar uma ação de movimento e 2 PM"), or Jogo do Ano's own boxes.
-  const PODER = columns([['Tipo', 'choice', 'Poder'], ['Execução', 'choice', 'Execução'], ['Custo', 'number'], ['Pré-requisito', 'text'],
-    ['Efeito', 'choice', '@effects'], ['Cura', 'number'], ['Dano', 'number']]);
+  // the columns of the Poder kind as the Tormenta20 system file has them; a table's kind adds any it has more of
+  const PODER = columns([['Tipo', 'choice', 'Poder'], ['Execução', 'choice', 'Execução'], ['Custo PM', 'number'], ['Custo PV', 'number'],
+    ['Pré-requisito', 'text'], ['Efeito', 'choice', '@effects'], ['Cura', 'number'], ['Dano', 'number'], ['Dano Extra', 'number'],
+    ['Bônus Ataque', 'number'], ['Perícia utilizada', 'choice', '@attacks'], ['Resistência', 'choice', '@saves'],
+    ['Atributo no Dano', 'choice', 'Atributo'], ['Bônus', 'number'], ['Redução', 'number']]);
   const GODS = 'aharadak|allihanna|arsenal|azgher|hyninn|kallyadranoch|khalmyr|lena|lin-wu|marah|megalokk|nimb|oceano|sszzaas|tanna-toh|tenebra|thwor|thyatis|valkaria|wynna';
   const CLASSES = 'arcanista|barbaro|bardo|bucaneiro|cacador|cavaleiro|clerigo|druida|frade|guerreiro|inventor|ladino|lutador|nobre|paladino|treino|epico';
   const powerType = (label) => {
@@ -312,7 +347,6 @@ function convertDoc(doc, fileName) {
   };
   const powers = (title, list, nameKey, descKey) => {
     const items = rows(list).filter((r) => /\p{L}/u.test(text(r[nameKey])));
-    if (!items.length) return;
     sections.push({
       title, columns: 1, addable: true, kind: 'Poder', fields: PODER,
       entries: items.map((r) => {
@@ -320,7 +354,9 @@ function convertDoc(doc, fileName) {
         const own = { Execução: given(r.skillexecucao) ? choose('Execução', r.skillexecucao) : '', Custo: num(r.skillpm) || '' };
         if (/^[\s\-=_*~#]{3,}|[\-=_*~#]{3,}\s*$/.test(name)) return entryOf(name, body, {}); // a divider: "--- Humano ---"
         const Custo = own.Custo || use.Custo, { Dano, Cura } = Custo ? rolled(body) : {}; // dice only of what's used (a natural weapon's aren't)
-        return entryOf(name, body, filled({ Tipo: powerType(name), Execução: own.Execução || use.Execução, Custo, Cura, Dano }));
+        const needs = /pr[ée]-requisitos?:\s*([^.\n]+)/i.exec(body ?? '')?.[1]?.trim(); // "Pré-requisito: 4º nível de druida."
+        return entryOf(name, body, filled({ Tipo: powerType(name), Execução: own.Execução || use.Execução, 'Custo PM': Custo, 'Pré-requisito': needs, Cura, Dano }),
+          undefined, fromName(name));
       }),
     });
   };
@@ -362,7 +398,6 @@ function convertDoc(doc, fileName) {
     ['Resistência', 'choice', 'Resistência'], ['Efeito', 'choice', '@effects'], ['Dano', 'number'], ['Cura', 'text']]);
   for (let c = 1; c <= 5; c++) {
     const items = rows(`spells${c}`).filter((r) => /\p{L}/u.test(text(r.namespell)));
-    if (!items.length) continue;
     sections.push({
       title: `Magias de ${c}º círculo`, columns: 1, addable: true, kind: 'Magia', fields: MAGIA,
       entries: items.map((r) => {
@@ -372,28 +407,27 @@ function convertDoc(doc, fileName) {
           Círculo: String(c), Escola: choose('Escola', r.spelltipo), CD: spellCd(r.spellcd), Execução: choose('Execução', r.spellexecucao),
           Alcance: choose('Alcance', r.spellalcance), [area ? 'Área' : 'Alvo']: where, Duração: choose('Duração', r.spellduracao),
           Resistência: resistance(r.spellresistencia), ...rolled(body),
-        }));
+        }), undefined, fromName(r.namespell));
       }),
     });
   }
+  // Equipment, its spaces added up; money apart, as the Tormenta20 model sheet has them (T$ and TO$ always, jewels when there are)
   const items = rows('equipment').filter((r) => text(r.equipname));
-  const money = [['T$', stored.ts], ['TO', stored.to], ['Joia', stored.joia]].filter(([, v]) => text(v));
-  if (items.length || money.length) {
-    sections.push({
-      title: 'Equipamento', addable: true,
-      fields: [{ name: 'Quantidade', type: 'number' }, { name: 'Espaços', type: 'number', total: true }],
-      entries: [
-        ...items.map((r) => {
-          const cells = {};
-          if (text(r.equipquantity)) cells.Quantidade = num(r.equipquantity);
-          if (num(r[weightKey])) cells.Espaços = num(r[weightKey]);
-          return { label: clip(text(r.equipname)), ...(Object.keys(cells).length ? { cells } : {}) };
-        }),
-        ...(load ? [{ label: 'Carga', value: Math.round(load * 10) / 10 }] : []),
-        ...money.map(([label, v]) => ({ label, value: /^\s*-?\d+([.,]\d+)?\s*$/.test(text(v)) ? num(v) : clip(text(v), 200) })),
-      ],
-    });
-  }
+  sections.push({
+    title: 'Equipamento', labels: { value: 'Equipamento' }, addable: true,
+    fields: [{ name: 'Quantidade', type: 'number' }, { name: 'Espaços', type: 'number', total: true }],
+    entries: items.map((r) => {
+      const cells = {};
+      if (text(r.equipquantity)) cells.Quantidade = num(r.equipquantity);
+      if (num(r[weightKey])) cells.Espaços = num(r[weightKey]);
+      return { label: clip(text(r.equipname)), ...(Object.keys(cells).length ? { cells } : {}) };
+    }),
+  });
+  const coins = (v) => (!text(v) ? {} : /^\s*-?\d+([.,]\d+)?\s*$/.test(text(v)) ? { value: num(v) } : { cells: { Moeda: clip(text(v), 200) } });
+  sections.push({
+    title: 'Dinheiro', fields: [{ name: 'Moeda', type: 'text' }],
+    entries: [{ label: 'T$', ...coins(stored.ts) }, { label: 'TO$', ...coins(stored.to) }, ...(text(stored.joia) ? [{ label: 'Joias', ...coins(stored.joia) }] : [])],
+  });
   if (text(stored.proficiencias)) notes.unshift(`Proficiências: ${text(stored.proficiencias)}`);
   if (text(stored.charnotes)) notes.push(`\nAnotações\n${text(stored.charnotes)}`);
   const macros = (ch.abilities ?? []).filter((a) => text(a.action));
@@ -410,7 +444,7 @@ function convertDoc(doc, fileName) {
     format: 'criticaltable-sheet',
     name: text(ch.name) || fileName,
     system: 'Tormenta20',
-    sections: sections.filter((s) => s.entries.length),
+    sections: sections.filter((s) => s.entries.length || s.addable),
     notes: notes.join('\n').trim() || undefined,
   };
   return { sheet, warnings, skillTotals, defense, hp: [num(stored.vida), hpMax], mp: [num(stored.mana), mpMax] };
