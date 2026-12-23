@@ -96,7 +96,7 @@
 			"label": "Pistola do General Supremo Von Krauser: Disparo Único",
 			"kind": "attack",
 			"roll": "1d20 + %{Des (T)} + %Mirar + %Cargas_Frenética",
-			"damage": "2d6 + 1d8 + (%{Sobrecarga_Tumular}d8) + %{Cargas_Frenética} + %Destreza + %Sabedoria",
+			"damage": "2d6 + 1d8 + (%{Sobrecarga_Tumular}*1d8) + %{Cargas_Frenética} + %Destreza + %Sabedoria",
 			"treat": "18 - %Mirar",
 			"times": 5,
 			"text": "Pistola Maciça Prateada Banhada a Ouro com Mira Telescópica Ressonante Frenética Tumular e Defensora com Tambor, Cano Duplo, Mira Calibrável e Empunhadura de Segurança"
@@ -109,7 +109,7 @@
 			"label": "Pistola do General Supremo Von Krauser: Cano Duplo (Disparo Duplo)",
 			"kind": "attack",
 			"roll": "1d20 + %{Des (T)} - 2 + %Mirar + %Cargas_Frenética",
-			"damage": "2d6 + 1d8 + (%{Sobrecarga_Tumular}d8) + %Cargas_Frenética + %Destreza + %Sabedoria + 2d6 + 1d8 + (%{Sobrecarga_Tumular}d8) + %Cargas_Frenética + %Destreza + %Sabedoria",
+			"damage": "2d6 + 1d8 + (%{Sobrecarga_Tumular}*1d8) + %Cargas_Frenética + %Destreza + %Sabedoria + 2d6 + 1d8 + (%{Sobrecarga_Tumular}*1d8) + %Cargas_Frenética + %Destreza + %Sabedoria",
 			"treat": "18 - %Mirar",
 			"times": 5
 		},
