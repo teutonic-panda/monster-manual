@@ -1,0 +1,287 @@
+{
+  "format": "criticaltable-sheet",
+  "name": "Golem Patrulha",
+  "system": "Tormenta 20",
+  "sections": [
+	{
+		"title": "Cabeçalho",
+		"entries": [
+			{ "label": "Nome", 
+				"text": "General Supremo Herman Von Krauser"
+			},
+			{ "label": "Nível",
+				"value": "40"
+			},
+			{ "label": "Referência",
+				"text": "p. 20 do Guia de NPCs"
+			}
+		]
+	},
+	{
+      "title": "Status e Defesas",
+      "entries": [
+        { "label": "PV", "value": 880, "max": 880 },
+			{"label": "PV Temporário", "value": 0},
+        { "label": "PM", "value": 160, "max": 160 },
+        { "label": "Defesa", "value": "66" }, 
+        { "label": "RD", "value": 0 }
+      ]
+    },
+	{
+		"title": "Atributos",
+		"entries": [
+			{ "label": "Força", "roll": "+6" },
+			{ "label": "Destreza", "roll": "+6" },
+			{ "label": "Constituição", "roll": "+6" },
+			{ "label": "Inteligência", "roll": "+6" },
+			{ "label": "Sabedoria", "roll": "+6" },
+			{ "label": "Carisma", "roll": "+6" }
+		]
+	},
+    {
+      "title": "Testes de Perícia",
+      "entries": [
+		{ "label": "(T)",
+			"from": "Bônus de Treinamento",
+			"value": "+12"
+		},
+        { "label": "For (T)", "roll": "%Força+floor(%Nível/2)+%(T)", "text": "Luta" },
+			{ "label": "Manobra Ofensiva", "roll": "%{Força (T)}-5"},
+			{ "label": "Manobra contra Desarmar Pistola", "roll": "%{For (T)}+5"},
+			{ "label": "Manobra contra Derrubar/Empurrar", "roll": "%{For (T)}+5"},
+        { "label": "For (N)", "roll": "%Força+floor(%Nível/2)" },
+        { "label": "Des (T)", "roll": "%Destreza+floor(%Nível/2)+%(T)", "text": "Iniciativa, Pontaria, Pilotagem" },
+			{ "label": "Iniciativa", "roll": "%{Des (T)}+2", "kind": "initiative" },
+        { "label": "Des (N)", "roll": "%Destreza+floor(%Nível/2)" },
+			{ "label": "Reflexos", "roll": "%{Des (N)}+%{HA Resistência}"},
+        { "label": "Con (T)", "roll": "%Constituição+floor(%Nível/2)+%(T)" },
+        { "label": "Con (N)", "roll": "%Constituição+floor(%Nível/2)" },
+			{ "label": "Fortitude", "roll": "%{Con (N)}+2+%{HA Resistência}"},
+        { "label": "Int (T)", "roll": "%Inteligência+floor(%Nível/2)+%(T)", "text": "Conhecimento, Guerra" },
+        { "label": "Int (N)", "roll": "%Inteligência+floor(%Nível/2)" },
+        { "label": "Sab (T)", "roll": "%Sabedoria+floor(%Nível/2)+%(T)", "text": "Percepção, Vontade" },
+			{ "label": "Vontade", "roll": "%{Sab (T)}+10+%{HA Resistência}"},
+        { "label": "Sab (N)", "roll": "%Sabedoria+floor(%Nível/2)" },
+        { "label": "Car (T)", "roll": "%Carisma+floor(%Nível/2)+%(T)",  "text": "Enganação, Intimidação"},
+        { "label": "Car (N)", "roll": "%Carisma+floor(%Nível/2)" },
+			{"label": "Diplomacia", "roll": "%{Car (N)}+2"}
+      ]
+    },
+	{
+		"title": "A Espada Holy Avenger",
+		"entries": [
+			{ "label": "Descrição: Holy Avenger",
+				"text": "A espada mágica mais poderosa em toda a Criação.\n\n Antes do surgimento da vida mortal, conflitos entre os deuses não eram incomuns. Muitos milênios mais tarde, com os povos artonianos já estabelecidos, as possíveis consequências de uma guerra entre deuses seriam catastróficas.\n\n Para evitar devastação em Arton e destruição mútua, os deuses fizeram um pacto: cada um depositou sua essência em uma gema chamada Rubi da Virtude.\n\n Cada Rubi seria confiado a outro deus, assim impedindo qualquer agressão. Essa paz durou por séculos. Mas o traiçoeiro Sszzaas não compartilhou dessa harmonia. Com astúcia, o Senhor dos Segredos manipulou os deuses e apoderou-se de todos os Rubis.\n\n Descoberto por Khalmyr, o Deus da Justiça, Sszzaas foi punido, condenado a viver como mortal. Antes disso, porém, ele escondeu os Rubis em Arton, longe do alcance divino (veja mais sobre os Rubis da Virtude em Tormenta20, p. 349).\n\n Séculos depois, um paladino caído foi encontrado em um tesouro de dragão, junto aos Rubis.\n\n Um necromante tentou restaurá-lo, fundindo as gemas em seu corpo. Assim surgiu o Paladino de Arton, um ser poderoso e justo como nenhum outro antes — até acabar corrompido por tanto poder.\n\n Enlouquecido, voltou-se contra os próprios deuses. Para detê-lo, o Panteão teve que reerguer Sszzaas. Era o plano do Deus Serpente desde o início: manipular eventos para criar o Paladino e forçar sua reinstauração.\n\n Mestre Arsenal, então sumo-sacerdote de Keenn, teria participado desse esquema. Ajudou a fortalecer o Paladino para que os deuses forjassem a Holy Avenger, a espada mágica suprema.\n\n Após a derrota final do Paladino de Arton, Arsenal tomou a espada para si. Incrustada com um vigésimo primeiro Rubi, criado pelo próprio Paladino, a Holy Avenger é capaz de matar até mesmo deuses.\n\n Por seu poder incomparável, Arsenal confiou o artefato a Valkaria, a única deusa em quem acreditava. Unida a ele por um passado e um objetivo comum — provar que um humano pode superar um deus —, ela manteve a espada segura.\n\n Até a chegada do Torneio do Deus Guerreiro, quando Arsenal usou a Holy Avenger para abater Keenn e tornar-se o novo Deus da Guerra.\n\n Hoje, a Holy Avenger pode ser vista no símbolo sagrado de Arsenal, cruzada com seu Martelo dos Trovões. Tornou-se sua arma mais preciosa, empunhada quando o Deus da Guerra tem assuntos pessoais a resolver. Retomá-la seria façanha digna dos maiores aventureiros de Arton. Por outro lado, Arsenal é um deus pragmático — capaz de ofertar o artefato a devotos envolvidos em alguma missão sagrada de grande importância."
+			},
+			{ "label": "Descrição Mecânica: Holy Avenger",
+				"text": "A Holy Avenger é uma **espada bastarda que fornece +10 em testes de ataque e causa +4d12 pontos de dano de essência. Seu usuário recebe +5 em testes de resistência e pode gastar uma ação padrão para lançar Dissipar Magia (apenas o efeito básico; use um teste de Luta no lugar de Misticismo). Por fim, quando ataca com a espada, seu usuário pode gastar 20 PM. Se fizer isso e atingir seu alvo, ele é completamente destruído, sem direito a teste de resistência. Esse efeito pode destruir até mesmo um deus maior, mesmo se for atingido em seu próprio reino divino.**"
+			},
+			{ "label": "HA Resistência",
+				"value": "+5"
+				"check": true,
+				"on": true
+			},
+			{ "label": "Holy Fucking Avenger",
+				"kind": "attack",
+				"roll": "%{For (T)}+10",
+				"treat": 18, "times": 3,
+				"damage": "d10+%Força+4d12"
+			}
+		]
+	},
+	{
+		"title": "Pistola do General Supremo Herman Von Krauser",
+		"entries": [
+		{
+			"label": "Pistola do General Supremo Von Krauser: Disparo Único",
+			"kind": "attack",
+			"roll": "1d20 + %Pontaria + (4 * %Mirar) + %Cargas_Frenética",
+			"damage": "2d6 + 1d8 + (1d8 * %Sobrecarga_Tumular) + %Cargas_Frenética + %Destreza + %Sabedoria",
+			"treat": "18 - (4 * %Mirar)",
+			"times": 5,
+			"text": "Pistola Maciça Prateada Banhada a Ouro com Mira Telescópica Ressonante Frenética Tumular e Defensora com Tambor, Cano Duplo, Mira Calibrável e Empunhadura de Segurança"
+		},
+		{
+			"label": "Arma de Prata: Disparo Único",
+			"damage": 2
+		},
+		{
+			"label": "Pistola do General Supremo Von Krauser: Cano Duplo (Disparo Duplo)",
+			"kind": "attack",
+			"roll": "1d20 + %Pontaria - 2 + (4 * %Mirar) + %Cargas_Frenética",
+			"damage": "2d6 + 1d8 + (1d8 * %Sobrecarga_Tumular) + %Cargas_Frenética + %Destreza + %Sabedoria + 2d6 + 1d8 + (1d8 * %Sobrecarga_Tumular) + %Cargas_Frenética + %Destreza + %Sabedoria",
+			"treat": "18 - (4 * %Mirar)",
+			"times": 5
+		},
+		{
+			"label": "Arma de Prata: Disparo Duplo",
+			"damage": 4
+		},
+		{
+			"label": "Tambor",
+			"value": 4,
+			"max": 4
+		},
+		{
+			"label": "Mirar",
+			"check": true,
+			"on": false
+		},
+		{
+			"label": "Sobrecarga Tumular (2 PM / -1d8 PV)",
+			"check": true,
+			"on": false
+		},
+		{
+			"label": "Cargas Frenética (+1 Atq/Dano, máx +5)",
+			"value": 0,
+			"max": 5
+		},
+		{
+			"label": "Aprimoramento: Mira Telescópica",
+			"text": "Aumenta o alcance da arma em uma categoria (de curto para médio, de médio para longo) e o alcance da habilidade Ataque Furtivo para médio. Esta melhoria só pode ser aplicada em armas de disparo (exceto fundas)."
+		},
+		{
+			"label": "Aprimoramento: Banhado a Ouro",
+			"text": "Uma melhoria favorita de nobres pomposos ou de aventureiros que acabaram de enriquecer. Fornece +2 em Diplomacia. O mestre pode mudar o bônus para uma penalidade de –2 contra pessoas que desprezam ostentação. Além disso, pode atrair a cobiça de ladrões."
+		},
+		{
+			"label": "Aprimoramento: Prata",
+			"text": "Causa +2 pontos de dano em espíritos e mortos-vivos e é considerada mágica para atacar essas criaturas."
+		},
+		{
+			"label": "Aprimoramento: Maciça",
+			"text": "A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa. "
+		},
+		{
+			"label": "Inovação: Tambor",
+			"text": "A arma possui um tambor giratório que armazena 4 munições. Recarregar uma arma com tambor é uma ação completa. Pré-requisito: outra inovação qualquer."
+		},
+		{
+			"label": "Inovação: Empunhadura de Segurança",
+			"text": "A arma possui um mecanismo na empunhadura que torna mais difícil removê-la de sua mão. Você recebe +5 nos testes para resistir às manobras desarmar e quebrar contra a arma (cumulativo com outros bônus da arma)"
+		},
+		{
+			"label": "Inovação: Cano Duplo",
+			"text": "A arma possui dois canos, cada um com seu carregador. Cada cano pode ser disparado e recarregado individualmente. Além disso, você pode disparar ambos os canos como se tivesse o poder Disparo Rápido. Caso tenha esse poder, em vez disso você não sofre a penalidade em testes de ataque ao usá-lo com a arma"
+		},
+		{
+			"label": "Inovação: Mira Calibrável",
+			"text": "A arma possui um sistema de mira regulável que permite maior precisão. Quando usa a ação mirar, você recebe +2 em testes de ataque e na margem de ameaça com a arma até o fim do turno. Pré-requisito: Mira Telescópica"
+		},
+		{
+			"label": "Encanto: Ressonante (2 PM)",
+			"text": "A arma vibra com uma frequência harmônica. Quando você acerta um ataque, pode gastar 2 PM para emitir uma onda de choque em outra criatura em alcance curto. Compare o resultado desse ataque com a Defesa da criatura. Se for suficiente para acertar a criatura, ela sofre uma quantidade de dano psíquico igual à metade do dano causado pelo ataque."
+		},
+		{
+			"label": "Encanto: Tumular",
+			"text": "A arma causa +1d8 de dano de trevas. Uma vez por rodada, quando ataca, você pode gastar 2 PM. Se fizer isso, o bônus de dano aumenta para +2d8, mas você perde 1d8 pontos de vida. Uma arma tumular drena o calor ao redor."
+		},
+		{
+			"label": "Encanto: Frenética (1 PM)",
+			"text": "A arma se alimenta de seu espírito de luta. Sempre que acerta um ataque em um inimigo, você pode gastar 1 PM para receber +1 em testes de ataque e dano com ela até o fim da cena. Esse efeito é cumulativo até um máximo de +5."
+		},
+		{
+			"label": "Encanto: Defensora",
+			"text": "A arma se movimenta para aparar ataques contra você. Você recebe +2 na Defesa."
+		}
+		]
+	},
+	{
+		"title": "Armadura",
+		"entries": [
+			{ "label": "Armadura: Nome",
+				"text": "Armadura Completa Discreta Espinhosa Ajustada de Aço-Rubi Opaca Ligeira Enraizada"
+			},
+			{  "label": "Armadura Base",
+				"text": "Armadura Completa\n *Armadura Pesada*\n Defesa 10\nPenalidade de Armadura 5\nCarga 5"
+			},
+			{
+				"label": "Aprimoramento: Discreta", 
+				"text": "O item é disfarçado como outro item inócuo (como um florete escondido em uma bengala) ou modificado para ser telescópico (podendo se dobrar em si mesmo para ocupar menos espaço).\n\n O item ocupa –1 espaço (mínimo 1) e fornece +5 em testes de Ladinagem para ser ocultado."
+			},
+			{
+				"label": "Aprimoramento: Espinhosa", 
+				"text": "Uma armadura coberta de espinhos é uma visão impressionante — principalmente se os espinhos estiverem banhados com o sangue dos inimigos! Se o usuário agarrar ou for agarrado por uma criatura, causa dano de perfuração nesta criatura igual a sua Força. O dano é causado quando a manobra é feita e no início de cada turno do personagem, enquanto ela for mantida."
+			},
+			{
+				"label": "Aprimoramento: Ajustada", 
+				"text": "Feito com peças medidas com precisão, o item tem a sua penalidade de armadura diminuída em 1."
+			},
+			{
+				"label": "Aprimoramento: Aço-Rubi", 
+				"text": "Fornece uma chance de ignorar o dano extra de acertos críticos e ataques furtivos: armaduras pesadas, 50% (qualquer valor par em qualquer dado)"
+			},
+			{
+				"label": "Encantamento: Opaca", 
+				"text": "Você recebe redução de ácido, eletricidade, fogo e frio 10.\n\n Um item opaco parece sem cor, totalmente comum e desinteressante."
+			},
+			{
+				"label": "Encantamento: Ligeira", 
+				"text": "A armadura pode ser vestida ou removida com uma ação livre (acompanhada ou não de coreografia e música tema)."
+			},
+			{
+				"label": "Encantamento: Enraizada (Passiva)", 
+				"text": "A armadura estende filamentos nododos que o mantêm firme no chão. Você recebe +5 em testes para resistir às manobras derrubar e empurrar."
+			},
+			{
+				"label": "Encantamento: Enraizada (Ativa)",
+				"text": " Quando faz um teste de resistência contra outro tipo de efeito de movimento, você pode gastar 2 PM para receber +5 no teste."
+			}
+		]	
+	},
+	{
+		"title": "Habilidades — General Supremo Von Krauser",
+		"entries": [
+			{
+			"label": "Arsenal do Mecanotrono (Movimento)",
+			"text": "Criaturas adjacentes a Von Krauser sofrem 4d12+50 pontos de dano de corte (Ref CD 50 reduz à metade)."
+			},
+			{
+			"label": "Guarda Suprema (Início do Turno)",
+			"text": "No início de cada turno de Von Krauser, 5 guarda-costas de elite surgem em espaços desocupados em alcance médio dele. Os guarda-costas agem assim que surgem (veja a ficha deles na página ao lado). A forma como isso ocorre fica a critério do mestre: chegam correndo ao ver o General Supremo em perigo; aparecem por teletransporte ou mesmo já estavam por perto, mas invisíveis, e apenas se revelam. Os guarda-costas não contam para o cálculo de XP e tesouro do encontro. "
+			},
+			{
+			"label": "Campo de Força (Mecanotrono)",
+			"value": 200,
+			"max": 200
+			},
+			{
+			"label": "Mecanotrono",
+			"text": "Em seu mecanotrono, Von Krauser tem tamanho Grande, deslocamento 12m e não é afetado por terreno difícil (já contabilizado). No início de cada rodada, o engenho gera um campo de força que absorve os 200 primeiros pontos de dano sofridos pelo General Supremo na rodada. É possível tirar Von Krauser do mecanotrono, mas fazer isso exige causar pelo menos 200 pontos de dano nele na rodada (para eliminar o campo de força), agarrá-lo e então vencer outro teste de manobra para tirá-lo do engenho. Fora do mecanotrono, Von Krauser volta a ser uma criatura Média, fica pernentemente caído, tem seu deslocamento reduzido a 1,5m e perde a habilidade Arsenal do Mecanotrono."
+			},
+			{
+			"label": "Ordem Inquestionável: Ataque (Livre)",
+			"info": "Alcance Médio | Von CD 51",
+			"text": "Uma vez por rodada, Von Krauser profere uma ordem da lista a seguir a uma criatura inteligente em alcance médio. Se o alvo falhar no teste de resistência (Von CD 51), deve obedecer à ordem em seu próximo turno da melhor maneira possível. \n\n O alvo ataca outra criatura à escolha de Von Krauser, usando suas melhores habilidades para isso."
+			},
+			{
+			"label": "Ordem Inquestionável: Fuja (Livre)",
+			"info": "Alcance Médio | Von CD 51",
+			"text": "Uma vez por rodada, Von Krauser profere uma ordem da lista a seguir a uma criatura inteligente em alcance médio. Se o alvo falhar no teste de resistência (Von CD 51), deve obedecer à ordem em seu próximo turno da melhor maneira possível. \n\n o alvo gasta seu turno se afastando de Von Krauser (usando todas as suas ações)."
+			},
+			{
+			"label": "Ordem Inquestionável: Submeta-se (Livre)",
+			"info": "Alcance Médio | Von CD 51",
+			"text": "Uma vez por rodada, Von Krauser profere uma ordem da lista a seguir a uma criatura inteligente em alcance médio. Se o alvo falhar no teste de resistência (Von CD 51), deve obedecer à ordem em seu próximo turno da melhor maneira possível. \n\n  o alvo solta quaisquer itens que esteja empunhando e fica pasmo."
+			},
+			{
+			"label": "Ordem Inquestionável: Venha (Livre)",
+			"info": "Alcance Médio | Von CD 51",
+			"text": "Uma vez por rodada, Von Krauser profere uma ordem da lista a seguir a uma criatura inteligente em alcance médio. Se o alvo falhar no teste de resistência (Von CD 51), deve obedecer à ordem em seu próximo turno da melhor maneira possível. \n\n o alvo gasta o turno se aproximando de Von Krauser (usando todas as ações dele para isso)."
+			},
+			{
+			"label": "Plano de Contingência (Reação — Recarga Padrão)",
+			"check": true,
+			"on": true,
+			"text": "Se Von Krauser for afetado por um efeito mental, de movimento, de metamorfose ou de “morte instantânea”, ele anula esse efeito. Efeitos de morte instantânea incluem aqueles que reduzem seus PV a 0 ou menos instantaneamente (como Assassino Fantasmagórico), que aprisionam ou destroem seu corpo ou alma (como Buraco Negro e Roubar a Alma) e similares. O mestre tem a palavra final se um efeito é ou não de morte instantânea. Recarga (padrão)."
+			},
+			{
+			"label": "Táticas Supremas (Movimento)",
+			"info": "Aliados em alcance médio recebem +5 perícias, +1d8+5 dano e +2 Defesa até o fim da cena.",
+			"text": "Von Krauser grita ordens para seus aliados em alcance médio.\n Eles recebem +5 em testes de perícia, +1d8+5 em rolagens de dano e +2 em Defesa até o fim da cena."
+			}
+		]
+	}
+  ]
+}
