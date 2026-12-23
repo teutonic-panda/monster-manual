@@ -124,12 +124,14 @@
 		},
 		{
 			"label": "Mirar",
+			"value": 1,
 			"check": true,
 			"on": false
 		},
 		{
 			"label": "Sobrecarga_Tumular",
 			"text": " (2 PM / -1d8 PV)",
+			"value": 1,
 			"check": true,
 			"on": false
 		},
