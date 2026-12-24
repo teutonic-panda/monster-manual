@@ -1,0 +1,446 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-P4a-GI9goIAF89YjNY2",
+        "name": "Super Soldado",
+        "avatar": "",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "",
+        "tags": "",
+        "controlledby": "",
+        "inplayerjournals": "",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-P4a-XC7Lc1Jwz0OPNCo"
+            },
+            {
+                "name": "for_mod",
+                "current": 7,
+                "max": "",
+                "id": "-P4a-XC8tU-srczgk8Qu"
+            },
+            {
+                "name": "des_mod",
+                "current": 7,
+                "max": "",
+                "id": "-P4a-XC90kxPKZT9dqNP"
+            },
+            {
+                "name": "con_mod",
+                "current": 7,
+                "max": "",
+                "id": "-P4a-XCB7ASfxiWdtnC4"
+            },
+            {
+                "name": "int_mod",
+                "current": 3,
+                "max": "",
+                "id": "-P4a-XCCJEWgwmTrOIyH"
+            },
+            {
+                "name": "sab_mod",
+                "current": 2,
+                "max": "",
+                "id": "-P4a-XCDfPnP14P89In8"
+            },
+            {
+                "name": "car_mod",
+                "current": -1,
+                "max": "",
+                "id": "-P4a-XCFSD6TDrM1DyDb"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 6,
+                "max": "",
+                "id": "-P4a-XCGZqoO1v-H6pHM"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 0,
+                "max": "",
+                "id": "-P4a-XCIwfc_mNpw7_WZ"
+            },
+            {
+                "name": "defesatotal",
+                "current": 55,
+                "max": "",
+                "id": "-P4a-XCJlOQiMK4NhhGU"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-P4a-XCMaPt95csf93tw"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-P4a-XCOCBswwtQ1HEfw"
+            },
+            {
+                "name": "charnivel",
+                "current": "34",
+                "max": "",
+                "id": "-P4kFbu-3Nwkx6Bg5gzr"
+            },
+            {
+                "name": "proficiencias",
+                "current": "bônus treino = +10\nimunidade a doenças,\nefeitos mentais, medo e veneno, redução dano 30\n\nA cada 2 críticos consecutivos, o Super Soldado ganha 1 ataque adicional.",
+                "max": "",
+                "id": "-P4kFe1n7dq4f9zUrtYs"
+            },
+            {
+                "name": "for",
+                "current": "24",
+                "max": "",
+                "id": "-P4kFoZUrgSLRT3Ga9zl"
+            },
+            {
+                "name": "des",
+                "current": "24",
+                "max": "",
+                "id": "-P4kFphwHOBcxP6B3K-Z"
+            },
+            {
+                "name": "con",
+                "current": "24",
+                "max": "",
+                "id": "-P4kFs0m8JX5qYnPDT0Y"
+            },
+            {
+                "name": "int",
+                "current": "16",
+                "max": "",
+                "id": "-P4kFuh9Corny_TPPPXJ"
+            },
+            {
+                "name": "sab",
+                "current": "14",
+                "max": "",
+                "id": "-P4kFvJluXfrz7ehMUVa"
+            },
+            {
+                "name": "car",
+                "current": "8",
+                "max": "",
+                "id": "-P4kFvu0zRPKrR63RGF6"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P4kFwZaw9fxz9LxyST1"
+            },
+            {
+                "name": "vidatotal",
+                "current": "544",
+                "max": "",
+                "id": "-P4kMp7H6THdDR8ExdqO"
+            },
+            {
+                "name": "vida",
+                "current": "544",
+                "max": 544,
+                "id": "-P4kMp9ItnAHOrQD2bhq"
+            },
+            {
+                "name": "manatotal",
+                "current": "68",
+                "max": "",
+                "id": "-P4kMt3zKHboUuoeyWiq"
+            },
+            {
+                "name": "mana",
+                "current": "68",
+                "max": 68,
+                "id": "-P4kMt5bKT9yv1kPvq9S"
+            },
+            {
+                "name": "iniciativaoutros",
+                "current": "2",
+                "max": "",
+                "id": "-P4kNFfkO8IYAPK635fi"
+            },
+            {
+                "name": "fortitudeoutros",
+                "current": "4",
+                "max": "",
+                "id": "-P4kNN1evfj5cPgJW-iP"
+            },
+            {
+                "name": "acrobaciaoutros",
+                "current": "2",
+                "max": "",
+                "id": "-P4kNVZGMM8rPgutiODX"
+            },
+            {
+                "name": "adestramentooutros",
+                "current": "0",
+                "max": "",
+                "id": "-P4kNVmM7tHGiBB2GXIh"
+            },
+            {
+                "name": "atletismooutros",
+                "current": "2",
+                "max": "",
+                "id": "-P4kNW91BTXffhRvDC3p"
+            },
+            {
+                "name": "repeating_equipment_-P4kNdI9NpcBvlIZeDtf_equipname",
+                "current": "Cinto do Campeão",
+                "max": "",
+                "id": "-P4kNfvV4o7GE3FAq334"
+            },
+            {
+                "name": "repeating_equipment_-P4kNg8Fk3C6yTvjk0PQ_equipname",
+                "current": "Faixas do Pugilista",
+                "max": "",
+                "id": "-P4kNkMztLqMySZSHBzt"
+            },
+            {
+                "name": "repeating_equipment_-P4kNkWFEwcbP7LwxRRE_equipname",
+                "current": "Manoplas de Adamante Energética Cruel e Penetrante",
+                "max": "",
+                "id": "-P4kNmzkvmOZe0wNPG5j"
+            },
+            {
+                "name": "repeating_powers_-P4kOx4mpf1sq8rLjOVt_namepower",
+                "current": "Cinto do Campeão",
+                "max": "",
+                "id": "-P4kOzJe4XhI5XMyFgnj"
+            },
+            {
+                "name": "repeating_powers_-P4kOx4mpf1sq8rLjOVt_powerdescription",
+                "current": "Este cinturão de ouro é cravejado de joias e possui gravuras de gladiadores e pugilistas minotauros. Você recebe +1 em Força e a habilidade Briga (veja a página 76; somente após um dia de uso). Caso já a possua, seu dano desarmado será calculado como se você possuísse quatro níveis de lutador a mais (máximo 2d12).\n\n Por fim, caso possua o poder Torcida, o bônus que você recebe por ele aumenta para +3. Estes cintos eram dados aos vencedores dos jogos gladiatoriais do Império de Tauron. A cada ano, diversos combatentes de Arton viajavam a Tiberus para competir e ter uma chance de ganhar um destes itens.",
+                "max": "",
+                "id": "-P4kP-623lUCqOxy0AUd"
+            },
+            {
+                "name": "repeating_powers_-P4kPBP2CYDeDDMFMf7s_powerdescription",
+                "current": "Estas faixas surradas são amarradas nos punhos, nos braços ou na testa. Você recebe +2 em testes de ataque e rolagens de dano com ataques desarmados (cumulativo com outros itens)",
+                "max": "",
+                "id": "-P4kPCd27cG60pst5rGe"
+            },
+            {
+                "name": "repeating_powers_-P4kPBP2CYDeDDMFMf7s_namepower",
+                "current": "Faixas do Pugilista",
+                "max": "",
+                "id": "-P4kPFOHcpXDcB4otVPs"
+            },
+            {
+                "name": "lutaoutros",
+                "current": "0",
+                "max": "",
+                "id": "-P4kPHRclUAY2g0njNqf"
+            },
+            {
+                "name": "repeating_attacks_-P4kPPZurRWCKYbrCTVT_nomeataque",
+                "current": "Socão",
+                "max": "",
+                "id": "-P4kPR3h0A06T7sNFIrd"
+            },
+            {
+                "name": "repeating_attacks_-P4kPPZurRWCKYbrCTVT_danoataque",
+                "current": "2d12",
+                "max": "",
+                "id": "-P4kPRpxsm4xEidZ4Mlo"
+            },
+            {
+                "name": "repeating_attacks_-P4kPPZurRWCKYbrCTVT_danocriticoataque",
+                "current": "2d12 + 2d12 + 2d12",
+                "max": "",
+                "id": "-P4kPRrr5oFmZ9wQPvoL"
+            },
+            {
+                "name": "repeating_attacks_-P4kPPZurRWCKYbrCTVT_bonusataque",
+                "current": "0+ [Faixa do Pugilista] 2+ [Energético] 4",
+                "max": "",
+                "id": "-P4kPamuy1nXRBmzmrf2"
+            },
+            {
+                "name": "repeating_attacks_-P4kPPZurRWCKYbrCTVT_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P4kPfagT5zcyOJj9b0q"
+            },
+            {
+                "name": "repeating_attacks_-P4kPPZurRWCKYbrCTVT_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P4kPgSp4cFONptDoeZ7"
+            },
+            {
+                "name": "repeating_attacks_-P4kPPZurRWCKYbrCTVT_margemcriticoataque",
+                "current": "17",
+                "max": "",
+                "id": "-P4kPhOQ-xvQshRj-OJZ"
+            },
+            {
+                "name": "repeating_attacks_-P4kPjsfnxr-N3EAqXZ-_nomeataque",
+                "current": "4 ATAQUES",
+                "max": "",
+                "id": "-P4kPlo1X5gqorGfmRWi"
+            },
+            {
+                "name": "_reporder_repeating_attacks",
+                "current": "-P4kPjsfnxr-N3EAqXZ-,-P4kPPZurRWCKYbrCTVT",
+                "max": "",
+                "id": "-P4kPmLyrOlH_7PykV72"
+            },
+            {
+                "name": "repeating_attacks_-P4kPPZurRWCKYbrCTVT_danoextraataque",
+                "current": "0+ [Formidável] 2 + [Fixa do Pugilista] 2 + [Cruel] 1",
+                "max": "",
+                "id": "-P4kR0G42E5PMSTcbANf"
+            },
+            {
+                "name": "repeating_attacks_-P4kPPZurRWCKYbrCTVT_ataquedescricao",
+                "current": "Ignora 35 de RD",
+                "max": "",
+                "id": "-P4kR4h_bFFI-Px7w5yb"
+            },
+            {
+                "name": "repeating_powers_-P4kSppWRUMtWE8-0q6K_namepower",
+                "current": "Mestre de manobras [[d20+ @{lutatotal}+ [Faixa do Pugilista] 2+ [Energético] 4+10]]",
+                "max": "",
+                "id": "-P4kSsoXP2_BYBAysDpc"
+            },
+            {
+                "name": "repeating_powers_-P4kSppWRUMtWE8-0q6K_powerdescription",
+                "current": "O soldado recebe +10 em testes de manobras. Além disso, uma vez por rodada, quando acerta um ataque desarmado, o soldado pode fazer uma manobra de combate contra a criatura atingida como uma ação livre.",
+                "max": "",
+                "id": "-P4kStbEKwMzPZFrOzVU"
+            },
+            {
+                "name": "repeating_abilities_-P4kTXJcRSYROQpSAGZU_nameability",
+                "current": "Almejar o Impossível",
+                "max": "",
+                "id": "-P4kTyBFfiP4V0KSPJnA"
+            },
+            {
+                "name": "repeating_abilities_-P4kTXJcRSYROQpSAGZU_abilitydescription",
+                "current": "19 é sucesso",
+                "max": "",
+                "id": "-P4kU-86n3EZYo3e4T0q"
+            },
+            {
+                "name": "charnotes",
+                "current": "",
+                "max": "",
+                "id": "-P4kXwyBFb4N6mtOhPMc"
+            },
+            {
+                "name": "repeating_powers_-P4kYgQzyOl5JWSB87LN_namepower",
+                "current": "Super Soldado",
+                "max": "",
+                "id": "-P4kYkojKe6fzb76lPRh"
+            },
+            {
+                "name": "repeating_powers_-P4kYgQzyOl5JWSB87LN_powerdescription",
+                "current": "Quando o soldado é reduzido a 272 PV ou menos, entra em um frenesi de combate.\n\nEle recebe +10 em testes de ataque e Defesa, seu ataque passa a dar um dado de dano adicional e ele fica sob o efeito de Velocidade até o fim da cena. No entanto, ele fica vulnerável a todo tipo de dano e sofre -5 em testes de vontade.",
+                "max": "",
+                "id": "-P4kYlJqIlGhXmnfgt8G"
+            },
+            {
+                "name": "repeating_attacks_-P4kYmkTIQQWG1B3wgOI_nomeataque",
+                "current": "SUPER SOLDADO: 4 ou 8 Ataques",
+                "max": "",
+                "id": "-P4kYqwtypAQD4Cy8tRO"
+            },
+            {
+                "name": "repeating_attacks_-P4kYr4q5eDaq5SGZugh_nomeataque",
+                "current": "Super Socão",
+                "max": "",
+                "id": "-P4kYtLTebm72Wx5piv6"
+            },
+            {
+                "name": "repeating_attacks_-P4kYr4q5eDaq5SGZugh_bonusataque",
+                "current": "10+ [Faixa do Pugilista] 2+ [Energético] 4",
+                "max": "",
+                "id": "-P4kYzRTMHprAxlLJO4z"
+            },
+            {
+                "name": "repeating_attacks_-P4kYr4q5eDaq5SGZugh_danoataque",
+                "current": "3d12",
+                "max": "",
+                "id": "-P4kZ-WqJdJ6U236esiR"
+            },
+            {
+                "name": "repeating_attacks_-P4kYr4q5eDaq5SGZugh_danocriticoataque",
+                "current": "3d12 + 3d12 + 3d12",
+                "max": "",
+                "id": "-P4kZ-Yk2Rq1TWmcdL6Q"
+            },
+            {
+                "name": "repeating_attacks_-P4kYr4q5eDaq5SGZugh_danoextraataque",
+                "current": "0+ [Formidável] 2 + [Fixa do Pugilista] 2 + [Cruel] 1",
+                "max": "",
+                "id": "-P4kZ2tqV3j_-3BlmYKy"
+            },
+            {
+                "name": "repeating_attacks_-P4kYr4q5eDaq5SGZugh_margemcriticoataque",
+                "current": "17",
+                "max": "",
+                "id": "-P4kZ4v-Z-IzFj-r5taE"
+            },
+            {
+                "name": "repeating_attacks_-P4kYr4q5eDaq5SGZugh_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P4kZ6CMQ3Ap-v7qhPtD"
+            },
+            {
+                "name": "repeating_attacks_-P4kYr4q5eDaq5SGZugh_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P4kZ6e7MORBOAQzMScD"
+            },
+            {
+                "name": "repeating_attacks_-P4kYr4q5eDaq5SGZugh_ataquedescricao",
+                "current": "Ignora 35 de RD",
+                "max": "",
+                "id": "-P4kZ9DtCqpoQgEuXDGu"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "27",
+                "max": "",
+                "id": "-P4kZOP8vTeBSCvunctm"
+            },
+            {
+                "name": "armadura1",
+                "current": "Con+4",
+                "max": "",
+                "id": "-P4kZScbux0okwCf4rYK"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "11",
+                "max": "",
+                "id": "-P4kZT7dUYIAKA8Fxv_h"
+            },
+            {
+                "name": "armadura2",
+                "current": "Super soldado +10",
+                "max": "",
+                "id": "-P4kZbZc_BxXX8UWat6A"
+            }
+        ],
+        "abilities": [
+            {
+                "name": "Trigger-272-PVs-ou-menos",
+                "description": "",
+                "istokenaction": true,
+                "action": "",
+                "order": -1
+            }
+        ]
+    }
+}

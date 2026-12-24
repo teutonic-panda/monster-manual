@@ -1,0 +1,308 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-NZcGUZLLqLq3gN09tKm",
+        "name": "Soldado Purista Fuzileiro",
+        "avatar": "https://s3.amazonaws.com/files.d20.io/images/277427196/yG_U3cdX9_Gfh77HyfuuXQ/max.png?1648272183",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "{\"imgsrc\":\"https://s3.amazonaws.com/files.d20.io/images/277427196/yG_U3cdX9_Gfh77HyfuuXQ/max.png?1648272183\",\"width\":70,\"height\":70}",
+        "tags": "[]",
+        "controlledby": "",
+        "inplayerjournals": "",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-NZcGU_wCZmOeBAYqwPC"
+            },
+            {
+                "name": "for_mod",
+                "current": 1,
+                "max": "",
+                "id": "-NZcGU_x-2zNlUbHfZY7"
+            },
+            {
+                "name": "des_mod",
+                "current": 4,
+                "max": "",
+                "id": "-NZcGU_x-2zNlUbHfZY8"
+            },
+            {
+                "name": "con_mod",
+                "current": 3,
+                "max": "",
+                "id": "-NZcGU_x-2zNlUbHfZY9"
+            },
+            {
+                "name": "int_mod",
+                "current": 0,
+                "max": "",
+                "id": "-NZcGU_x-2zNlUbHfZYA"
+            },
+            {
+                "name": "sab_mod",
+                "current": -1,
+                "max": "",
+                "id": "-NZcGU_x-2zNlUbHfZYB"
+            },
+            {
+                "name": "car_mod",
+                "current": 0,
+                "max": "",
+                "id": "-NZcGU_x-2zNlUbHfZYC"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 2,
+                "max": "",
+                "id": "-NZcGU_ygwORIK7rM9LY"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 5,
+                "max": "",
+                "id": "-NZcGU_ygwORIK7rM9LZ"
+            },
+            {
+                "name": "defesatotal",
+                "current": 20,
+                "max": "",
+                "id": "-NZcGU_ygwORIK7rM9L_"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-NZcGU_ygwORIK7rM9La"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-NZcGU_ygwORIK7rM9Lb"
+            },
+            {
+                "name": "charnivel",
+                "current": "5",
+                "max": "",
+                "id": "-NZcGU_ygwORIK7rM9Lc"
+            },
+            {
+                "name": "sab",
+                "current": "8",
+                "max": "",
+                "id": "-NZcGU_zhnAxRgleBI-k"
+            },
+            {
+                "name": "for",
+                "current": "12",
+                "max": "",
+                "id": "-NZcGU_zhnAxRgleBI-l"
+            },
+            {
+                "name": "des",
+                "current": "18",
+                "max": "",
+                "id": "-NZcGU_zhnAxRgleBI-m"
+            },
+            {
+                "name": "con",
+                "current": "16",
+                "max": "",
+                "id": "-NZcGU_zhnAxRgleBI-n"
+            },
+            {
+                "name": "vidatotal",
+                "current": "35",
+                "max": "",
+                "id": "-NZcGU_zhnAxRgleBI-o"
+            },
+            {
+                "name": "vida",
+                "current": "35",
+                "max": 35,
+                "id": "-NZcGU_zhnAxRgleBI-p"
+            },
+            {
+                "name": "manatotal",
+                "current": "10",
+                "max": "",
+                "id": "-NZcGU_zhnAxRgleBI-q"
+            },
+            {
+                "name": "mana",
+                "current": "10",
+                "max": 10,
+                "id": "-NZcGUa-W5XFk2jQer2D"
+            },
+            {
+                "name": "defesadestreza",
+                "current": "0",
+                "max": "",
+                "id": "-NZcGUa-W5XFk2jQer2E"
+            },
+            {
+                "name": "armadura1",
+                "current": "Armadura Completa",
+                "max": "",
+                "id": "-NZcGUa-W5XFk2jQer2F"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "10",
+                "max": "",
+                "id": "-NZcGUa-W5XFk2jQer2G"
+            },
+            {
+                "name": "armadurapenalidade1",
+                "current": "5",
+                "max": "",
+                "id": "-NZcGUa-W5XFk2jQer2H"
+            },
+            {
+                "name": "armaduradefesa2",
+                "current": "0",
+                "max": "",
+                "id": "-NZcGUa-W5XFk2jQer2I"
+            },
+            {
+                "name": "armadurapenalidade2",
+                "current": "0",
+                "max": "",
+                "id": "-NZcGUa-W5XFk2jQer2J"
+            },
+            {
+                "name": "fortitude_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcGUa-W5XFk2jQer2K"
+            },
+            {
+                "name": "fortitudeoutros",
+                "current": "2",
+                "max": "",
+                "id": "-NZcGUa0g7u0ACvM9zyn"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "0",
+                "max": "",
+                "id": "-NZcGUa0g7u0ACvM9zyo"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_nomeataque",
+                "current": "Mosquete",
+                "max": "",
+                "id": "-NZcGUa0g7u0ACvM9zyp"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-NZcGUa0g7u0ACvM9zyq"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-NZcGUa0g7u0ACvM9zyr"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_danoataque",
+                "current": "2d8",
+                "max": "",
+                "id": "-NZcGUa0g7u0ACvM9zys"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_danocriticoataque",
+                "current": "2d8 + 2d8 + 2d8",
+                "max": "",
+                "id": "-NZcGUa0g7u0ACvM9zyt"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-NZcGUa0g7u0ACvM9zyu"
+            },
+            {
+                "name": "pontaria_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcGUa1ZO7gXbQUTIgX"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_danoextraataque",
+                "current": "2",
+                "max": "",
+                "id": "-NZcGUa1ZO7gXbQUTIgY"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_ataquepericia",
+                "current": "@{pontariatotal}",
+                "max": "",
+                "id": "-NZcGUa1ZO7gXbQUTIgZ"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_ataquedescricao",
+                "current": "Saque Rápido: Recarregar é uma ação de movimento",
+                "max": "",
+                "id": "-NZcGUa1ZO7gXbQUTIg_"
+            },
+            {
+                "name": "armadura2",
+                "current": "Nenhum Escudo",
+                "max": "",
+                "id": "-NZcGUa1ZO7gXbQUTIga"
+            },
+            {
+                "name": "repeating_attacks_-NarBzxQxWAy5EA52qLg_nomeataque",
+                "current": "Espada Curta",
+                "max": "",
+                "id": "-NarC11tIy5gQoS-xOFg"
+            },
+            {
+                "name": "repeating_attacks_-NarBzxQxWAy5EA52qLg_danoataque",
+                "current": "1d6",
+                "max": "",
+                "id": "-NarC2cB-UuLClA09rte"
+            },
+            {
+                "name": "repeating_attacks_-NarBzxQxWAy5EA52qLg_danocriticoataque",
+                "current": "1d6 + 1d6",
+                "max": "",
+                "id": "-NarC2dpm6D-pmre0Wue"
+            },
+            {
+                "name": "repeating_attacks_-NarBzxQxWAy5EA52qLg_margemcriticoataque",
+                "current": "18",
+                "max": "",
+                "id": "-NarC383HiEihKm_2WKr"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-NarC3hkNoysrVkuWSU7"
+            },
+            {
+                "name": "repeating_attacks_-NarBzxQxWAy5EA52qLg_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-NarC5qBeiB54HMy8Pcm"
+            }
+        ],
+        "abilities": [
+            {
+                "name": "Lutar-Em-Formação",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:t20-info}{{infoname=Lutar em Formação}}{{description=Se estiver adjacente a um aliado que também tenha esse poder, recebe +2 em testes de Ataque e em Defesa}}",
+                "order": -1
+            }
+        ]
+    }
+}

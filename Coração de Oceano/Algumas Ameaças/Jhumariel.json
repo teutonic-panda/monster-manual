@@ -1,0 +1,90 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-P6N2q56eqLku6PpyXaX",
+        "name": "Jhumariel",
+        "avatar": "",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "",
+        "tags": "",
+        "controlledby": "",
+        "inplayerjournals": "",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-P6N2rKY6HT3-CAe2dyZ"
+            },
+            {
+                "name": "for_mod",
+                "current": 0,
+                "max": "",
+                "id": "-P6N2rKZMeypaNVffnI9"
+            },
+            {
+                "name": "des_mod",
+                "current": 0,
+                "max": "",
+                "id": "-P6N2rK_YP6SAd7c9Dfv"
+            },
+            {
+                "name": "con_mod",
+                "current": 0,
+                "max": "",
+                "id": "-P6N2rKac_rRngjOShaj"
+            },
+            {
+                "name": "int_mod",
+                "current": 0,
+                "max": "",
+                "id": "-P6N2rKevqQ-8Pl7Iu2V"
+            },
+            {
+                "name": "sab_mod",
+                "current": 0,
+                "max": "",
+                "id": "-P6N2rKfDz_YG4c2VcyM"
+            },
+            {
+                "name": "car_mod",
+                "current": 0,
+                "max": "",
+                "id": "-P6N2rKhoqGtcpPESuDz"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 2,
+                "max": "",
+                "id": "-P6N2rKiY0p-j0dkVn53"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 0,
+                "max": "",
+                "id": "-P6N2rKjlKNVU_DHfDnv"
+            },
+            {
+                "name": "defesatotal",
+                "current": 10,
+                "max": "",
+                "id": "-P6N2rKjlKNVU_DHfDnw"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-P6N2rKnaYFJAsUf3iF9"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-P6N2rKoSR9Gpeov8nkL"
+            }
+        ],
+        "abilities": []
+    }
+}

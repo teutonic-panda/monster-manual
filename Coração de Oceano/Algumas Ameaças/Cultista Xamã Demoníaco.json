@@ -1,0 +1,396 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-P6qX9L4aMI_RWl8M9r-",
+        "name": "Cultista Xamã Demoníaco",
+        "avatar": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhksH7pt8yU2njA3IgZpTuKEeLeuN3kB3Q2onWaCUMWl9E4w_0eJW0EMU-UQoCWTSdmw4S8_trxWh1bAJg0I-BWEePIpVDCzb_gZaHA6iFZxYcbII9K8RzrNMAc_GeOqpk2DQrt1cJC2WMblNKJXnK4FEla9gWxLGVJJ0HgEXu5XxqKuT5-q1j3g-vz9rWI/s256/token_2%20(4).png",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "{\"imgsrc\":\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhksH7pt8yU2njA3IgZpTuKEeLeuN3kB3Q2onWaCUMWl9E4w_0eJW0EMU-UQoCWTSdmw4S8_trxWh1bAJg0I-BWEePIpVDCzb_gZaHA6iFZxYcbII9K8RzrNMAc_GeOqpk2DQrt1cJC2WMblNKJXnK4FEla9gWxLGVJJ0HgEXu5XxqKuT5-q1j3g-vz9rWI/s256/token_2%20(4).png\",\"name\":\"Cultista\",\"showname\":true,\"width\":70,\"height\":70,\"bar1_value\":\"20\",\"bar1_max\":\"20\",\"bar2_value\":\"86\",\"bar2_max\":\"86\",\"showplayers_name\":true,\"showplayers_bar1\":true,\"showplayers_bar2\":true,\"bar1_num_permission\":\"hidden\",\"bar2_num_permission\":\"hidden\"}",
+        "tags": "[]",
+        "controlledby": "",
+        "inplayerjournals": "",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-P6qXAOvIJ3fKScP9kfT"
+            },
+            {
+                "name": "for_mod",
+                "current": -1,
+                "max": "",
+                "id": "-P6qXAOxM2w9V1v49Ztc"
+            },
+            {
+                "name": "des_mod",
+                "current": 3,
+                "max": "",
+                "id": "-P6qXAOyvVujpxGAeTQB"
+            },
+            {
+                "name": "con_mod",
+                "current": 2,
+                "max": "",
+                "id": "-P6qXAOzpzbPHzchLcOj"
+            },
+            {
+                "name": "int_mod",
+                "current": 1,
+                "max": "",
+                "id": "-P6qXAOzpzbPHzchLcOk"
+            },
+            {
+                "name": "sab_mod",
+                "current": 6,
+                "max": "",
+                "id": "-P6qXAP-PFxLStve51gM"
+            },
+            {
+                "name": "car_mod",
+                "current": -1,
+                "max": "",
+                "id": "-P6qXAP0UaCKSp9-Eqst"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 6,
+                "max": "",
+                "id": "-P6qXAP1HMrgsGlpjCm0"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 3,
+                "max": "",
+                "id": "-P6qXAP2gzdizwOUS_9U"
+            },
+            {
+                "name": "defesatotal",
+                "current": 39,
+                "max": "",
+                "id": "-P6qXAPVFZV8W46CvIXt"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-P6qXAPg6oJ8-55GrTr-"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-P6qXAPhgXisrDW3aaUi"
+            },
+            {
+                "name": "sab",
+                "current": "22",
+                "max": "",
+                "id": "-P6qXJUoIC6e2HU8aIOz"
+            },
+            {
+                "name": "for",
+                "current": "8",
+                "max": "",
+                "id": "-P6qXL5f3HyMXvz1Eps4"
+            },
+            {
+                "name": "des",
+                "current": "16",
+                "max": "",
+                "id": "-P6qXMO6Vo7ns0TzE1Hf"
+            },
+            {
+                "name": "con",
+                "current": "14",
+                "max": "",
+                "id": "-P6qXO8MdbWddCTmfA9m"
+            },
+            {
+                "name": "car",
+                "current": "8",
+                "max": "",
+                "id": "-P6qXQS8qHiPrGi052yo"
+            },
+            {
+                "name": "int",
+                "current": "12",
+                "max": "",
+                "id": "-P6qXUTbKQ9lQsg3xt-7"
+            },
+            {
+                "name": "charnivel",
+                "current": "20",
+                "max": "",
+                "id": "-P6qXXK7XYhq5ZlXf7oh"
+            },
+            {
+                "name": "manatotal",
+                "current": "86",
+                "max": "",
+                "id": "-P6qX_fU9_csCHBSVRVd"
+            },
+            {
+                "name": "mana",
+                "current": "86",
+                "max": 86,
+                "id": "-P6qX_hNVpng9uftXyIG"
+            },
+            {
+                "name": "vidatotal",
+                "current": "20",
+                "max": "",
+                "id": "-P6qXd0sQbhkry5J4zPD"
+            },
+            {
+                "name": "vida",
+                "current": "20",
+                "max": 20,
+                "id": "-P6qXd2VJ0ldCXw8riH2"
+            },
+            {
+                "name": "armadura1",
+                "current": "Couraça Reforçada Guardiã",
+                "max": "",
+                "id": "-P6qXlZMi-PX90ImdGOF"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "10",
+                "max": "",
+                "id": "-P6qXmLYVxbZaDZrSiYo"
+            },
+            {
+                "name": "armadurapenalidade1",
+                "current": "3",
+                "max": "",
+                "id": "-P6qXmrnXMOgLnqLzuwc"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "16",
+                "max": "",
+                "id": "-P6qXnkHvn7u-BJe78oG"
+            },
+            {
+                "name": "repeating_abilities_-P6rkTnFns5JbPeWMyhZ_nameability",
+                "current": "Invocar Diabretes [[2]] PMs",
+                "max": "",
+                "id": "-P6rkZcuXXW8kpZLXSQY"
+            },
+            {
+                "name": "repeating_abilities_-P6rkTnFns5JbPeWMyhZ_abilitydescription",
+                "current": " Invoca [[1d4+1]] Capangas Diabretes que causam [[1d12]] de perda de vida ou atuam como familiares cumulativos.\n\nMas não podem exercer os dois papéis ao mesmo tempo numa mesma rodada.\n\n*Como familiar fornecem +1PM para aprimoramentos de magias de Ilusão e veneno*",
+                "max": "",
+                "id": "-P6rl6Wr2utv4JrV9KBC"
+            },
+            {
+                "name": "repeating_spells3_-P6rlSKOA1haXHGh1bCm_namespell",
+                "current": "Manto de Sombras",
+                "max": "",
+                "id": "-P6rlU3Zi-c-THs_DfJg"
+            },
+            {
+                "name": "repeating_spells2_-P6rlUQHNpe3tp6fJTAI_namespell",
+                "current": "Enxame de Pestes",
+                "max": "",
+                "id": "-P6rlb0hvql3TBYj6RFv"
+            },
+            {
+                "name": "repeating_spells2_-P6rlbB1Fa9LzRLA-xFF_namespell",
+                "current": "Miasma Mefítico",
+                "max": "",
+                "id": "-P6rljBKYaa4lzp-mRdO"
+            },
+            {
+                "name": "repeating_spells1_-P6rmP8c400C8SIHLJiy_namespell",
+                "current": "Infortúnio de Sszzass",
+                "max": "",
+                "id": "-P6rmRVP2KLyobFbPEIo"
+            },
+            {
+                "name": "repeating_spells1_-P6rmRdTdFl3EGQPS5Gw_namespell",
+                "current": "Névoa",
+                "max": "",
+                "id": "-P6rmXRYWcioWWLWtOVX"
+            },
+            {
+                "name": "repeating_spells1_-P6rmXZZfHiDgOkOBE4A_namespell",
+                "current": "Perdição",
+                "max": "",
+                "id": "-P6rmcIwnUQ8loFruOiE"
+            },
+            {
+                "name": "proficiencias",
+                "current": "CD 26\nCoração da Selva. \nEfeitos de Veneno +2 em CD (28)\n+ 1 de perda de vida por dado",
+                "max": "",
+                "id": "-P6rmh4ZY0I6i4XC2iMg"
+            },
+            {
+                "name": "religiao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6rmjLDOaZLsrFUXsy2"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6rmkpxPHwNBjjS2wNG"
+            },
+            {
+                "name": "misticismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6rmqTTMbS8eTj2ezul"
+            },
+            {
+                "name": "vontade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6rmqtwifYo2_5G68DY"
+            },
+            {
+                "name": "reflexos_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6rmtSUGSy7x-npeLfB"
+            },
+            {
+                "name": "repeating_attacks_-P6rmySaL7JRMIv3xhtW_nomeataque",
+                "current": "Adaga Longa Maciça de Adamante Cruel Penetrante Magnífica Profana de Arremesso",
+                "max": "",
+                "id": "-P6rn87vgyPmTf39Mlhm"
+            },
+            {
+                "name": "repeating_attacks_-P6rmySaL7JRMIv3xhtW_margemcriticoataque",
+                "current": "18",
+                "max": "",
+                "id": "-P6rn8tAoqjU1w8AFhD5"
+            },
+            {
+                "name": "repeating_attacks_-P6rmySaL7JRMIv3xhtW_multiplicadorcriticoataque",
+                "current": "4",
+                "max": "",
+                "id": "-P6rn9Ksxgj1DI8mRVTN"
+            },
+            {
+                "name": "repeating_attacks_-P6rmySaL7JRMIv3xhtW_danocriticoataque",
+                "current": "d8 + d8 + d8 + d8",
+                "max": "",
+                "id": "-P6rn9MygT1WtlLGt3LJ"
+            },
+            {
+                "name": "repeating_attacks_-P6rmySaL7JRMIv3xhtW_danoataque",
+                "current": "d8",
+                "max": "",
+                "id": "-P6rn9tNIx9iTSxVZKSi"
+            },
+            {
+                "name": "repeating_attacks_-P6rmySaL7JRMIv3xhtW_modatributodano",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P6rnOK35DDTOOP2k-Fm"
+            },
+            {
+                "name": "lutaatributo2",
+                "current": "@{des_mod}",
+                "max": "",
+                "id": "-P6rnP7QOCI-NuPF2C6r"
+            },
+            {
+                "name": "repeating_attacks_-P6rmySaL7JRMIv3xhtW_bonusataque",
+                "current": "2",
+                "max": "",
+                "id": "-P6rnSOixhwDOJllXyEe"
+            },
+            {
+                "name": "repeating_attacks_-P6rmySaL7JRMIv3xhtW_danoextraataque",
+                "current": "5+1+4 + [frio poder] 1d6",
+                "max": "",
+                "id": "-P6rnSyD0mE3Q0LOQBCS"
+            },
+            {
+                "name": "repeating_attacks_-P6rmySaL7JRMIv3xhtW_ataquedescricao",
+                "current": "Ignora 5 de RD e causa + [[2d8]] contra criaturas do bem.",
+                "max": "",
+                "id": "-P6rndRl82iasoiXZV5U"
+            },
+            {
+                "name": "repeating_powers_-P6rowhtTL7VT5s0J4le_namepower",
+                "current": "Força dos Penhascos",
+                "max": "",
+                "id": "-P6royfWGeSb-8Ia9fds"
+            },
+            {
+                "name": "repeating_powers_-P6rowhtTL7VT5s0J4le_powerdescription",
+                "current": "Você recebe +2 em Fortitude. Quando sofre dano enquanto em contato com o solo ou uma superfície de pedra, pode gastar uma quantidade de PM limitada por sua Sabedoria. Para cada PM gasto, reduz esse dano em 10. Pré-requisito: 4º nível de druida. ",
+                "max": "",
+                "id": "-P6rozRb1rddJsmyjsFz"
+            },
+            {
+                "name": "fortitudeoutros",
+                "current": "2",
+                "max": "",
+                "id": "-P6rp0ToXEcN1IYzWv4B"
+            },
+            {
+                "name": "repeating_powers_-P6rpVTOARe5vqSoSYNP_namepower",
+                "current": "Forma Demoníaca 10 PMs",
+                "max": "",
+                "id": "-P6rpXWcYJnAjGnO83Tk"
+            },
+            {
+                "name": "repeating_powers_-P6rpVTOARe5vqSoSYNP_powerdescription",
+                "current": "O Cultista Xamã se torna uma máquina de combate, ficando mais forte, rápido e resistente. Você recebe +6 na Defesa, testes de ataque e rolagens de dano corpo a corpo, e 30 PV temporários. Durante o efeito ele não pode lançar magias, mas seus ataques causam [[3d12+3]] de perda de vida. Fortitude CD [[28]] reduz metade.",
+                "max": "",
+                "id": "-P6rqP_FXARebQ8URcKD"
+            },
+            {
+                "name": "repeating_spells1_-P6rmP8c400C8SIHLJiy_spelldescription",
+                "current": "}}\n&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Divina 1 (Necromancia)*\n**Execução:** padrão;\n**Alcance:** curto;\n**Alvo:** 1 criatura;\n**Duração:** cena;\n**Resistência:** : CD [[ @{cdtotal} ]] Vontade anula;}}\n\n&{template:t20-info}{{infoname=Descrição}}{{description=Esta maldição menor reduz a resiliência da vítima, tornando-a mais suscetível a efeitos nocivos. O alvo sofre –2 em testes de sua resistência originalmente mais baixa.\n\n**+1 PM:** além do normal, a vítima perde imunidade a venenos até o fim da próxima rodada. Requer 2° círculo.\n\n**+2 PM:** aumenta a penalidade em –1 (penalidade máxima limitada pelo círculo máximo de magia que você pode lançar).\n\n**+3 PM:** (Apenas Devotos de Sszzaas): além do normal, quando o alvo morre, deixa para trás um pequeno cristal com memórias e segredos.\n\nAo resolver uma busca (Tormenta20, p. 278), um personagem pode quebrar um desses cristais para receber +2 em um teste de perícia. Requer 3° círculo.",
+                "max": "",
+                "id": "-P6rspFBiaW-iaLEvAB1"
+            },
+            {
+                "name": "cdtotal",
+                "current": "26",
+                "max": "",
+                "id": "-P6rstuarId9PgWNRd10"
+            },
+            {
+                "name": "repeating_spells1_-P6rmRdTdFl3EGQPS5Gw_spelldescription",
+                "current": "}}\n&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Universal 1 (Convocação)*\n**Execução:** padrão;\n**Alcance:** curto;\n**Efeito:** nuvem com 6m de raio e 6m;}}\n\n&{template:t20-info}{{infoname=Descrição}}{{description=de altura; Duração: cena. Uma névoa espessa eleva-se de um ponto a sua escolha, obscurecendo toda a visão — criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total. Um vento forte dispersa a névoa em 4 rodadas e um vendaval a dispersa em 1 rodada. Esta magia não funciona sob a água.\n\n**+1 PM:** a magia também funciona sob a água, criando uma nuvem de tinta.\n\n**+2 PM:** você pode escolher criaturas no alcance ao lançar a magia; elas enxergam através do efeito. Requer 2º círculo.\n\n**+2 PM:** a nuvem tem um cheiro horrível. No início de seus turnos, qualquer criatura dentro dela, ou qualquer criatura com faro em alcance curto da nuvem, deve fazer um teste de Fortitude.\n\nSe falhar, fica enjoada por uma rodada.\n\n**+2 PM:** a nuvem tem um tom esverdeado e se torna cáustica. No início de seus turnos, criaturas dentro dela sofrem 2d4 pontos de dano de ácido.\n\n**+3 PM:** aumenta o dano de ácido em +2d4.\n\n**+5 PM:** além do normal, a nuvem fica espessa, quase sólida. Qualquer criatura dentro dela tem seu deslocamento reduzido para 3m (independentemente de seu deslocamento normal) e sofre –2 em testes de ataque e rolagens de dano.\n",
+                "max": "",
+                "id": "-P6rt4-IdVQ1ufqSvWlc"
+            },
+            {
+                "name": "repeating_spells1_-P6rmXZZfHiDgOkOBE4A_spelldescription",
+                "current": "}}\n&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Divina 1 (Necromancia)*\n**Execução:** padrão;\n**Alcance:** curto;\n**Alvos:** criaturas escolhidas;\n**Duração:** ;}}\n\n&{template:t20-info}{{infoname=Descrição}}{{description=cena; Resistência: nenhuma. Amaldiçoa os alvos, que recebem –1 em testes de ataque e rolagens de dano. Perdição anula Bênção.\n\n**+2 PM:** aumenta as penalidades em –1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).",
+                "max": "",
+                "id": "-P6rt9TwQSbzOIxvXK8V"
+            },
+            {
+                "name": "repeating_spells2_-P6rlUQHNpe3tp6fJTAI_spelldescription",
+                "current": "}}\n&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Divina 2 (Convocação)*\n**Execução:** completa;\n**Alcance:** médio;\n**Efeito:** 1 enxame Médio (quadrado de 1,5m); Duração: sustentada. Resistência: Fortitude reduz à metade;}}\n\n&{template:t20-info}{{infoname=Descrição}}{{description= Você conjura um enxame de criaturas a sua escolha, como besouros, gafanhotos, ratos, morcegos ou serpentes.\n\nO enxame pode passar pelo espaço de outras criaturas e não impede que outras criaturas entrem no espaço dele.\n\nNo final de seus turnos, o enxame causa 2d12 pontos de dano de corte a qualquer criatura em seu espaço (Fortitude reduz à metade). Você pode gastar uma ação de movimento para mover o enxame 12m.\n\n**+2 PM:** aumenta o dano em +1d12.\n\n**+3 PM:** muda a resistência para Reflexos reduz à metade e o enxame para criaturas maiores, como gatos, guaxinins, compsognatos ou kobolds. Ele causa 3d12 pontos de dano (a sua escolha entre corte, impacto ou perfuração). O resto da magia segue normal.\n\n**+5 PM:** aumenta o número de enxames em +1. Eles não podem ocupar o mesmo espaço. Requer 3º círculo.\n\n**+7 PM:** muda a resistência para Reflexos reduz à metade e o enxame para criaturas elementais. Ele causa 5d12 pontos do dano (a sua escolha entre ácido, eletricidade, fogo ou frio). O resto da magia segue normal. Requer 4º círculo.",
+                "max": "",
+                "id": "-P6rtFfOybAFf0yuhSw-"
+            },
+            {
+                "name": "repeating_spells2_-P6rlbB1Fa9LzRLA-xFF_spelldescription",
+                "current": "}}\n&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Divina 2 (Necromancia)*\n**Execução:** padrão;\n**Alcance:** médio;\n**Área:** nuvem com 6m de raio;\n**Duração:** instantânea;\n**Resistência:** : CD [[ @{cdtotal} ]] Fortitude (veja texto);}}\n\n&{template:t20-info}{{infoname=Descrição}}{{description= A área é coberta por emanações letais. Criaturas na área sofrem 5d6 pontos de dano de ácido e ficam enjoadas por 1 rodada. Se passarem na resistência, sofrem metade do dano e não ficam enjoadas.\n\n**Truque:** muda o alcance para toque, a área para alvo (1 criatura com 0 PV ou menos), a duração para instantânea, a resistência para Fortitude anula e adiciona componente material (pó de ônix no valor de T$ 10). Em vez do normal, você canaliza o Miasma contra uma vítima. Se falhar na resistência, ela morre e você recebe +2 na CD de suas magias por um dia. Se passar, fica imune a este truque por um dia.\n\n**+2 PM:** aumenta o dano em +1d6.\n\n**+3 PM:** muda o tipo do dano para trevas.",
+                "max": "",
+                "id": "-P6rthLpIDXRELcjeBnr"
+            },
+            {
+                "name": "repeating_spells3_-P6rlSKOA1haXHGh1bCm_spelldescription",
+                "current": "}}\n&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Universal 3 (Ilusão)*\n**Execução:** padrão;\n**Alcance:** pessoal;\n**Alvo:** você;\n**Duração:** sustentada;}}\n\n&{template:t20-info}{{infoname=Descrição}}{{description=Você fica coberto por um manto de energia sombria. Nesta forma, torna-se incorpóreo (inclui seu equipamento): só pode ser afetado por armas e habilidades mágicas, ou por outras criaturas incorpóreas, e pode atravessar objetos sólidos, mas não manipulá-los. Também não pode atacar criaturas normais (mas ainda pode lançar magias nelas).\n\nAlém disso, se torna vulnerável à luz direta: se exposto a uma fonte de luz, sofre 1 ponto de dano por rodada.\n\nVocê pode gastar uma ação de movimento e 1 PM para “entrar” em uma sombra do seu tamanho ou maior e se teletransportar para outra sombra, também do seu tamanho ou maior, em alcance médio.\n\n**+4 PM:** muda o alcance para toque e o alvo para 1 criatura. Requer 4º círculo.",
+                "max": "",
+                "id": "-P6rtoTlsFqO2pnyEus1"
+            }
+        ],
+        "abilities": []
+    }
+}

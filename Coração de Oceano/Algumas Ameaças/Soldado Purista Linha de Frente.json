@@ -1,0 +1,290 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-NZcGQh3aybFLTPDKySi",
+        "name": "Soldado Purista Linha de Frente",
+        "avatar": "https://s3.amazonaws.com/files.d20.io/images/277427196/yG_U3cdX9_Gfh77HyfuuXQ/max.png?1648272183",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "{\"imgsrc\":\"https://s3.amazonaws.com/files.d20.io/images/277427196/yG_U3cdX9_Gfh77HyfuuXQ/max.png?1648272183\",\"width\":70,\"height\":70}",
+        "tags": "[]",
+        "controlledby": "",
+        "inplayerjournals": "",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-NZcGQinTC_vOs1bJ-3k"
+            },
+            {
+                "name": "for_mod",
+                "current": 4,
+                "max": "",
+                "id": "-NZcGQio9e_q1PHCgahL"
+            },
+            {
+                "name": "des_mod",
+                "current": 1,
+                "max": "",
+                "id": "-NZcGQio9e_q1PHCgahM"
+            },
+            {
+                "name": "con_mod",
+                "current": 3,
+                "max": "",
+                "id": "-NZcGQio9e_q1PHCgahN"
+            },
+            {
+                "name": "int_mod",
+                "current": 0,
+                "max": "",
+                "id": "-NZcGQio9e_q1PHCgahO"
+            },
+            {
+                "name": "sab_mod",
+                "current": -1,
+                "max": "",
+                "id": "-NZcGQio9e_q1PHCgahP"
+            },
+            {
+                "name": "car_mod",
+                "current": 0,
+                "max": "",
+                "id": "-NZcGQipB0AgeIJTsOkA"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 2,
+                "max": "",
+                "id": "-NZcGQipB0AgeIJTsOkB"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 7,
+                "max": "",
+                "id": "-NZcGQipB0AgeIJTsOkC"
+            },
+            {
+                "name": "defesatotal",
+                "current": 22,
+                "max": "",
+                "id": "-NZcGQipB0AgeIJTsOkD"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-NZcGQipB0AgeIJTsOkE"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-NZcGQipB0AgeIJTsOkF"
+            },
+            {
+                "name": "charnivel",
+                "current": "5",
+                "max": "",
+                "id": "-NZcGQipB0AgeIJTsOkG"
+            },
+            {
+                "name": "sab",
+                "current": "8",
+                "max": "",
+                "id": "-NZcGQiq7p89lc9FOCA4"
+            },
+            {
+                "name": "for",
+                "current": "18",
+                "max": "",
+                "id": "-NZcGQiq7p89lc9FOCA5"
+            },
+            {
+                "name": "des",
+                "current": "12",
+                "max": "",
+                "id": "-NZcGQiq7p89lc9FOCA6"
+            },
+            {
+                "name": "con",
+                "current": "16",
+                "max": "",
+                "id": "-NZcGQiq7p89lc9FOCA7"
+            },
+            {
+                "name": "vidatotal",
+                "current": "35",
+                "max": "",
+                "id": "-NZcGQiq7p89lc9FOCA8"
+            },
+            {
+                "name": "vida",
+                "current": "35",
+                "max": 35,
+                "id": "-NZcGQiq7p89lc9FOCA9"
+            },
+            {
+                "name": "manatotal",
+                "current": "10",
+                "max": "",
+                "id": "-NZcGQirqpYex6b8Amxg"
+            },
+            {
+                "name": "mana",
+                "current": "10",
+                "max": 10,
+                "id": "-NZcGQirqpYex6b8Amxh"
+            },
+            {
+                "name": "defesadestreza",
+                "current": "0",
+                "max": "",
+                "id": "-NZcGQirqpYex6b8Amxi"
+            },
+            {
+                "name": "armadura1",
+                "current": "Armadura Completa",
+                "max": "",
+                "id": "-NZcGQisko5b9FGEVweh"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "10",
+                "max": "",
+                "id": "-NZcGQisko5b9FGEVwei"
+            },
+            {
+                "name": "armadurapenalidade1",
+                "current": "5",
+                "max": "",
+                "id": "-NZcGQisko5b9FGEVwej"
+            },
+            {
+                "name": "armaduradefesa2",
+                "current": "2",
+                "max": "",
+                "id": "-NZcGQisko5b9FGEVwek"
+            },
+            {
+                "name": "armadurapenalidade2",
+                "current": "2",
+                "max": "",
+                "id": "-NZcGQisko5b9FGEVwel"
+            },
+            {
+                "name": "fortitude_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcGQisko5b9FGEVwem"
+            },
+            {
+                "name": "fortitudeoutros",
+                "current": "2",
+                "max": "",
+                "id": "-NZcGQisko5b9FGEVwen"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcGQisko5b9FGEVweo"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_nomeataque",
+                "current": "Espada Bastarda Certeira 1M",
+                "max": "",
+                "id": "-NZcGQit7a69AqmXAkd_"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-NZcGQit7a69AqmXAkda"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_bonusataque",
+                "current": "1",
+                "max": "",
+                "id": "-NZcGQit7a69AqmXAkdb"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_danoataque",
+                "current": "1d10",
+                "max": "",
+                "id": "-NZcGQit7a69AqmXAkdc"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_danocriticoataque",
+                "current": "1d10 + 1d10",
+                "max": "",
+                "id": "-NZcGQit7a69AqmXAkdd"
+            },
+            {
+                "name": "repeating_attacks_-NXH09XbNqPu2qa7lvFI_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-NZcGQit7a69AqmXAkde"
+            },
+            {
+                "name": "repeating_attacks_-NXH0hZ9uS3pr1X83z5l_nomeataque",
+                "current": "Espada Bastarda Certeira 2M",
+                "max": "",
+                "id": "-NZcGQit7a69AqmXAkdf"
+            },
+            {
+                "name": "repeating_attacks_-NXH0hZ9uS3pr1X83z5l_bonusataque",
+                "current": "1",
+                "max": "",
+                "id": "-NZcGQiuUsgcjEqgPv13"
+            },
+            {
+                "name": "repeating_attacks_-NXH0hZ9uS3pr1X83z5l_danoataque",
+                "current": "1d12",
+                "max": "",
+                "id": "-NZcGQiuUsgcjEqgPv14"
+            },
+            {
+                "name": "repeating_attacks_-NXH0hZ9uS3pr1X83z5l_danocriticoataque",
+                "current": "1d12 + 1d12",
+                "max": "",
+                "id": "-NZcGQiuUsgcjEqgPv15"
+            },
+            {
+                "name": "repeating_attacks_-NXH0hZ9uS3pr1X83z5l_danoextraataque",
+                "current": "5",
+                "max": "",
+                "id": "-NZcGQiuUsgcjEqgPv16"
+            },
+            {
+                "name": "repeating_attacks_-NXH0hZ9uS3pr1X83z5l_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-NZcGQiuUsgcjEqgPv17"
+            },
+            {
+                "name": "repeating_attacks_-NXH0hZ9uS3pr1X83z5l_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-NZcGQiuUsgcjEqgPv18"
+            },
+            {
+                "name": "reflexosoutros",
+                "current": "0",
+                "max": "",
+                "id": "-NZcGQiuUsgcjEqgPv19"
+            }
+        ],
+        "abilities": [
+            {
+                "name": "Lutar-Em-Formação",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:t20-info}{{infoname=Lutar em Formação}}{{description=Se estiver adjacente a um aliado que também tenha esse poder, recebe +2 em testes de Ataque e em Defesa}}",
+                "order": -1
+            }
+        ]
+    }
+}

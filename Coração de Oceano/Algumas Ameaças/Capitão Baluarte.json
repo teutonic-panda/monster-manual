@@ -1,0 +1,322 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-NZcG1zN1nQOrhbWTTuB",
+        "name": "Capitão Baluarte",
+        "avatar": "https://s3.amazonaws.com/files.d20.io/images/308158801/buYcPw-PGOR45duePyro2A/max.png?1665173753",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "{\"imgsrc\":\"https://s3.amazonaws.com/files.d20.io/images/308158801/buYcPw-PGOR45duePyro2A/max.png?1665173753\",\"width\":70,\"height\":70}",
+        "tags": "[]",
+        "controlledby": "",
+        "inplayerjournals": "",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-NZcG200RZs9R3TqzZ_w"
+            },
+            {
+                "name": "for_mod",
+                "current": 3,
+                "max": "",
+                "id": "-NZcG201uJSthibYwnTp"
+            },
+            {
+                "name": "des_mod",
+                "current": 0,
+                "max": "",
+                "id": "-NZcG201uJSthibYwnTq"
+            },
+            {
+                "name": "con_mod",
+                "current": 4,
+                "max": "",
+                "id": "-NZcG201uJSthibYwnTr"
+            },
+            {
+                "name": "int_mod",
+                "current": 4,
+                "max": "",
+                "id": "-NZcG201uJSthibYwnTs"
+            },
+            {
+                "name": "sab_mod",
+                "current": 1,
+                "max": "",
+                "id": "-NZcG202bAJHPGCIGdyf"
+            },
+            {
+                "name": "car_mod",
+                "current": 4,
+                "max": "",
+                "id": "-NZcG202bAJHPGCIGdyg"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 4,
+                "max": "",
+                "id": "-NZcG202bAJHPGCIGdyh"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 8,
+                "max": "",
+                "id": "-NZcG202bAJHPGCIGdyi"
+            },
+            {
+                "name": "defesatotal",
+                "current": 32,
+                "max": "",
+                "id": "-NZcG202bAJHPGCIGdyj"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-NZcG202bAJHPGCIGdyk"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-NZcG202bAJHPGCIGdyl"
+            },
+            {
+                "name": "charnivel",
+                "current": "11",
+                "max": "",
+                "id": "-NZcG203WaZh07_Ad3sv"
+            },
+            {
+                "name": "trace",
+                "current": "Humano",
+                "max": "",
+                "id": "-NZcG203WaZh07_Ad3sw"
+            },
+            {
+                "name": "for",
+                "current": "16",
+                "max": "",
+                "id": "-NZcG203WaZh07_Ad3sx"
+            },
+            {
+                "name": "des",
+                "current": "10",
+                "max": "",
+                "id": "-NZcG203WaZh07_Ad3sy"
+            },
+            {
+                "name": "con",
+                "current": "18",
+                "max": "",
+                "id": "-NZcG203WaZh07_Ad3sz"
+            },
+            {
+                "name": "int",
+                "current": "18",
+                "max": "",
+                "id": "-NZcG203WaZh07_Ad3t-"
+            },
+            {
+                "name": "sab",
+                "current": "12",
+                "max": "",
+                "id": "-NZcG203WaZh07_Ad3t0"
+            },
+            {
+                "name": "car",
+                "current": "18",
+                "max": "",
+                "id": "-NZcG20463VrjQ5jWkJ_"
+            },
+            {
+                "name": "fortitude_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcG20463VrjQ5jWkJa"
+            },
+            {
+                "name": "fortitudeoutros",
+                "current": "2",
+                "max": "",
+                "id": "-NZcG20463VrjQ5jWkJb"
+            },
+            {
+                "name": "vontade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcG20463VrjQ5jWkJc"
+            },
+            {
+                "name": "vontadeoutros",
+                "current": "3",
+                "max": "",
+                "id": "-NZcG20463VrjQ5jWkJd"
+            },
+            {
+                "name": "vidatotal",
+                "current": "99",
+                "max": "",
+                "id": "-NZcG20463VrjQ5jWkJe"
+            },
+            {
+                "name": "vida",
+                "current": "99",
+                "max": 99,
+                "id": "-NZcG20463VrjQ5jWkJf"
+            },
+            {
+                "name": "manatotal",
+                "current": "33",
+                "max": "",
+                "id": "-NZcG205ws8tLGDLBjki"
+            },
+            {
+                "name": "mana",
+                "current": "33",
+                "max": 33,
+                "id": "-NZcG205ws8tLGDLBjkj"
+            },
+            {
+                "name": "pilotagem_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcG205ws8tLGDLBjkk"
+            },
+            {
+                "name": "guerra_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcG205ws8tLGDLBjkl"
+            },
+            {
+                "name": "guerraoutros",
+                "current": "2",
+                "max": "",
+                "id": "-NZcG205ws8tLGDLBjkm"
+            },
+            {
+                "name": "nobreza_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcG205ws8tLGDLBjkn"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcG205ws8tLGDLBjko"
+            },
+            {
+                "name": "repeating_attacks_-NUgzoVThaZE0G3f1Ar4_nomeataque",
+                "current": "Espada Longa Certeira",
+                "max": "",
+                "id": "-NZcG206paMaIBCKY2q7"
+            },
+            {
+                "name": "repeating_attacks_-NUgzoVThaZE0G3f1Ar4_bonusataque",
+                "current": "1",
+                "max": "",
+                "id": "-NZcG206paMaIBCKY2q8"
+            },
+            {
+                "name": "repeating_attacks_-NUgzoVThaZE0G3f1Ar4_margemcriticoataque",
+                "current": "18",
+                "max": "",
+                "id": "-NZcG206paMaIBCKY2q9"
+            },
+            {
+                "name": "repeating_attacks_-NUgzoVThaZE0G3f1Ar4_danoataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-NZcG2074tpjUMX6Rsri"
+            },
+            {
+                "name": "repeating_attacks_-NUgzoVThaZE0G3f1Ar4_danocriticoataque",
+                "current": "1d8 + 1d8",
+                "max": "",
+                "id": "-NZcG208ei3fZd1HIQAj"
+            },
+            {
+                "name": "repeating_attacks_-NUgzoVThaZE0G3f1Ar4_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-NZcG208ei3fZd1HIQAk"
+            },
+            {
+                "name": "armadura1",
+                "current": "Armadura Completa reforçada",
+                "max": "",
+                "id": "-NZcG208ei3fZd1HIQAl"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "11",
+                "max": "",
+                "id": "-NZcG208ei3fZd1HIQAm"
+            },
+            {
+                "name": "armadurapenalidade1",
+                "current": "5",
+                "max": "",
+                "id": "-NZcG208ei3fZd1HIQAn"
+            },
+            {
+                "name": "armadura2",
+                "current": "Escudo Pesado Reforçado",
+                "max": "",
+                "id": "-NZcG208ei3fZd1HIQAo"
+            },
+            {
+                "name": "armaduradefesa2",
+                "current": "3",
+                "max": "",
+                "id": "-NZcG208ei3fZd1HIQAp"
+            },
+            {
+                "name": "armadurapenalidade2",
+                "current": "3",
+                "max": "",
+                "id": "-NZcG209VlEPkNlHQydy"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "8",
+                "max": "",
+                "id": "-NZcG209VlEPkNlHQydz"
+            },
+            {
+                "name": "tlevel",
+                "current": "ND 5",
+                "max": "",
+                "id": "-NdH8Pg9MOABljVgWyN1"
+            }
+        ],
+        "abilities": [
+            {
+                "name": "Formação-Invencível",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:t20-info}{{infoname=Formação Invencível}}{{description=Os Aliados em alcance curto recebem +2 na defesa }}",
+                "order": -1
+            },
+            {
+                "name": "Inspirar-Confiança-2PM",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:t20-info}{{infoname=Inspirar Confiança}}{{description= Sua presença faz as pessoas darem o melhor de si. Quando um aliado em alcance curto faz um teste, você pode gastar 2 PM para fazer com que ele possa rolar esse teste novamente.  }}",
+                "order": -1
+            },
+            {
+                "name": "Fé-Guerreira",
+                "description": "",
+                "istokenaction": true,
+                "action": "&{template:t20-info}{{infoname= Fé Guerreira}}{{description= Você pode usar Sabedoria para Guerra (em vez de Inteligência). Além disso, em combate, pode gastar 2 PM para substituir um teste de perícia (exceto testes de ataque) por um teste de Guerra.}}",
+                "order": -1
+            }
+        ]
+    }
+}

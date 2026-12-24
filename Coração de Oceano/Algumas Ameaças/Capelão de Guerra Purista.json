@@ -1,0 +1,372 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-NZcGotjZj3EfnFci04H",
+        "name": "Capelão de Guerra Purista",
+        "avatar": "https://s3.amazonaws.com/files.d20.io/images/308158802/iDKhB0WosSTuMQ4rL_VSkA/max.png?1665173753",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "{\"imgsrc\":\"https://s3.amazonaws.com/files.d20.io/images/308158802/iDKhB0WosSTuMQ4rL_VSkA/max.png?1665173753\",\"width\":70,\"height\":70}",
+        "tags": "[]",
+        "controlledby": "",
+        "inplayerjournals": "",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-NZcGp_fjoDKbCT7BSbj"
+            },
+            {
+                "name": "for_mod",
+                "current": 5,
+                "max": "",
+                "id": "-NZcGp_l7a5kdfKvRcLf"
+            },
+            {
+                "name": "des_mod",
+                "current": 0,
+                "max": "",
+                "id": "-NZcGp_mzoV177TBJ7dH"
+            },
+            {
+                "name": "con_mod",
+                "current": 4,
+                "max": "",
+                "id": "-NZcGp_oINQ5nLxGJBUX"
+            },
+            {
+                "name": "int_mod",
+                "current": 1,
+                "max": "",
+                "id": "-NZcGp_p7yh_7MH1dzMl"
+            },
+            {
+                "name": "sab_mod",
+                "current": 4,
+                "max": "",
+                "id": "-NZcGp_sDwZkXV8qs50q"
+            },
+            {
+                "name": "car_mod",
+                "current": -1,
+                "max": "",
+                "id": "-NZcGp_uDCAra6y92KOW"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 4,
+                "max": "",
+                "id": "-NZcGp_zPqft0towj746"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 6,
+                "max": "",
+                "id": "-NZcGpa1fRf75EYam1sm"
+            },
+            {
+                "name": "defesatotal",
+                "current": 21,
+                "max": "",
+                "id": "-NZcGpa2RN2hgtJvS56P"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-NZcGpaDo0s7kflqS34Z"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-NZcGpaF0BnKfIUGGUM2"
+            },
+            {
+                "name": "charnivel",
+                "current": "11",
+                "max": "",
+                "id": "-NZcI90WZ6gjlPmVwmUx"
+            },
+            {
+                "name": "vidatotal",
+                "current": "99",
+                "max": "",
+                "id": "-NZcIAUO3J_DPFPub6Fg"
+            },
+            {
+                "name": "vida",
+                "current": "99",
+                "max": 99,
+                "id": "-NZcIAVzXduCuLdaqLmC"
+            },
+            {
+                "name": "manatotal",
+                "current": "26",
+                "max": "",
+                "id": "-NZcICJ0EAc8vdzLYije"
+            },
+            {
+                "name": "mana",
+                "current": "26",
+                "max": 26,
+                "id": "-NZcICKcfZWMvgb5kPW_"
+            },
+            {
+                "name": "for",
+                "current": "20",
+                "max": "",
+                "id": "-NZcIEOboQN-Qmx3k_yk"
+            },
+            {
+                "name": "des",
+                "current": "10",
+                "max": "",
+                "id": "-NZcIFdX9QT1z1iaZVHo"
+            },
+            {
+                "name": "con",
+                "current": "18",
+                "max": "",
+                "id": "-NZcIQYS_Ipas-nUeDSg"
+            },
+            {
+                "name": "int",
+                "current": "12",
+                "max": "",
+                "id": "-NZcIRltv0FDUwkfXsyK"
+            },
+            {
+                "name": "sab",
+                "current": "18",
+                "max": "",
+                "id": "-NZcISnMyZm-WYTLv3Wj"
+            },
+            {
+                "name": "car",
+                "current": "8",
+                "max": "",
+                "id": "-NZcITrINoaXbdXH8qJc"
+            },
+            {
+                "name": "fortitudeoutros",
+                "current": "2",
+                "max": "",
+                "id": "-NZcIdVPuE__yOti7hy1"
+            },
+            {
+                "name": "reflexosoutros",
+                "current": "2",
+                "max": "",
+                "id": "-NZcIduSkIXfpfPCleEt"
+            },
+            {
+                "name": "vontadeoutros",
+                "current": "7",
+                "max": "",
+                "id": "-NZcIe9lCiHOjBH8w2E4"
+            },
+            {
+                "name": "vontade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcIfCqItNPXSpXNit2"
+            },
+            {
+                "name": "defesadestreza",
+                "current": "0",
+                "max": "",
+                "id": "-NZcImzTUs3W-Cn_QLZL"
+            },
+            {
+                "name": "armadura1",
+                "current": "Armadura Completa Selada",
+                "max": "",
+                "id": "-NZcIpCEwvgA9aK9Hpwa"
+            },
+            {
+                "name": "armadura2",
+                "current": "Escudo Leve",
+                "max": "",
+                "id": "-NZcIv_Wt6Lwya9LiL-t"
+            },
+            {
+                "name": "repeating_equipment_-NZcIywa1rToWQej34CM_equipname",
+                "current": "Símbolo sagrado",
+                "max": "",
+                "id": "-NZcJ-quJeKahdAfmtwc"
+            },
+            {
+                "name": "repeating_equipment_-NZcJ0-VQqHuCRqoGMM9_equipquantity",
+                "current": "4",
+                "max": "",
+                "id": "-NZcJ0_tqNexKh2j1mN2"
+            },
+            {
+                "name": "repeating_equipment_-NZcJ0-VQqHuCRqoGMM9_equipname",
+                "current": "Substratos de Mana",
+                "max": "",
+                "id": "-NZcJ2MYw0KAh8zXyAEw"
+            },
+            {
+                "name": "misticismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcJ7ydRTwuyxf2SPu6"
+            },
+            {
+                "name": "religiao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcJA-_Ys1IC48lDMB2"
+            },
+            {
+                "name": "repeating_attacks_-NZcJC4SYPmzuNqAyD7-_nomeataque",
+                "current": "Martelo de Guerra",
+                "max": "",
+                "id": "-NZcJEpUtza0AfhW5MhI"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcJEqrBoQPkNn8568a"
+            },
+            {
+                "name": "repeating_attacks_-NZcJC4SYPmzuNqAyD7-_danoataque",
+                "current": "1d8",
+                "max": "",
+                "id": "-NZcJH1D8X-NgmP34VD7"
+            },
+            {
+                "name": "repeating_attacks_-NZcJC4SYPmzuNqAyD7-_danocriticoataque",
+                "current": "1d8 + 1d8 + 1d8",
+                "max": "",
+                "id": "-NZcJH3QxU1qgvvbHi8R"
+            },
+            {
+                "name": "repeating_attacks_-NZcJC4SYPmzuNqAyD7-_danoextraataque",
+                "current": "10",
+                "max": "",
+                "id": "-NZcJKDk6mS8_daoW6Q0"
+            },
+            {
+                "name": "repeating_attacks_-NZcJC4SYPmzuNqAyD7-_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-NZcJKflS5zA96mdcvmx"
+            },
+            {
+                "name": "repeating_attacks_-NZcJC4SYPmzuNqAyD7-_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-NZcJLMfRBxBctiaQ4sy"
+            },
+            {
+                "name": "proficiencias",
+                "current": "Magias CD 19\n+2PM: Pode lançar magias divinas em si mesmo como ação de movimento.",
+                "max": "",
+                "id": "-NZcJgjmELV1fdgluUYn"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "10",
+                "max": "",
+                "id": "-NZcJkGv7sEcPfwaceKM"
+            },
+            {
+                "name": "armadurapenalidade1",
+                "current": "5",
+                "max": "",
+                "id": "-NZcJko0klw3j5oijUSp"
+            },
+            {
+                "name": "armaduradefesa2",
+                "current": "1",
+                "max": "",
+                "id": "-NZcJlL7Gmiq9T3VjLZC"
+            },
+            {
+                "name": "armadurapenalidade2",
+                "current": "1",
+                "max": "",
+                "id": "-NZcJljacPTL9r9bgqzU"
+            },
+            {
+                "name": "repeating_spells1_-NZcKhHZ-NRL6jSu1r1J_spelldescription",
+                "current": "Universal 1 (Transmutação)\nExecução: padrão; Alcance: toque; Alvo:\n1 arma empunhada; Duração: cena.\n\nA arma é considerada mágica e fornece +1 nos testes de ataque e rolagens de dano (isso conta como um bônus de encanto). Caso você esteja empunhando a arma, pode usar seu atributo-chave de magias em vez do atributo original nos testes de ataque (não cumulativo com efeitos que somam este atributo).\n\n**+2 PM:** aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n\n**+2 PM:** a arma causa +1d6 de dano de ácido, eletricidade, fogo ou frio, escolhido quando a magia é lançada. Este aprimoramento só pode ser usado uma vez.\n\n**+3 PM:** muda o bônus de dano do aprimoramento acima para +2d6.\n\nTática: Numa distância segura, o capelão irá gastar 3 PM pra ter +2 em testes de ataque e rolagens de dano.",
+                "max": "",
+                "id": "-NZcKigFwQOPgcR2rpox"
+            },
+            {
+                "name": "repeating_spells1_-NZcKhHZ-NRL6jSu1r1J_namespell",
+                "current": "Arma Mágica",
+                "max": "",
+                "id": "-NZcKkcpnusdtmmtckG2"
+            },
+            {
+                "name": "repeating_spells1_-NZcLQUqnrN23Wa77wvi_spelldescription",
+                "current": "Divina 1 (Encantamento)\nExecução: padrão; Alcance: curto;\nAlvos: aliados; Duração: cena.\n\nAbençoa seus aliados, que recebem +1 em testes de ataque e rolagens de dano. Bênção anula Perdição.\n\n**+1 PM:** muda o alvo para 1 cadáver e a duração para 1 semana. O cadáver não se decompõe nem pode ser transformado em morto-vivo.\n\n**+2 PM:** aumenta os bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n\nTática: Uma das primeiras coisas que ele vai fazer no combate é Gastar 3 PMs pra aumentar Ataque/Dano dos aliados em +2/+2",
+                "max": "",
+                "id": "-NZcLS_68_skHwgGMZPV"
+            },
+            {
+                "name": "repeating_spells1_-NZcLQUqnrN23Wa77wvi_namespell",
+                "current": "Bênção *",
+                "max": "",
+                "id": "-NZcLT8BsJYHHYBLHwHj"
+            },
+            {
+                "name": "repeating_spells1_-NZcMVjRZ6SHsI0cInYX_spelldescription",
+                "current": "Divina 1 (Evocação)\nExecução: padrão; Alcance: toque;\nAlvo: 1 criatura; Duração: instantânea.\n\nVocê canaliza luz que recupera 2d8+2 pontos de vida na criatura tocada.\n\nTruque: muda o alvo para 1 morto-vivo. Em vez do normal, causa 1d8 pontos de dano de luz (Vontade reduz à metade).\n\n+1 PM: aumenta a cura em +1d8+1.\n\n+2 PM: também remove uma condição de fadiga do alvo.\n\n+2 PM: muda o alcance para curto.\n\nTáticas:\n 1 - se ele puder tocar no aliado a ser curado, ele gasta 4PMs pra curar 5d8+5 nele\n 2 - se o aliado em questão estiver em alcance curto, ele gasta 4PMs pra curar 3d8+3\n 3 - se o alvo for ele mesmo, ele pode gastar 4PMs pra curar a si mesmo 3d8+3 como ação de movimento, ou ele pode executar a ação 1 em si mesmo",
+                "max": "",
+                "id": "-NZcMWftXcLS4zycTX3D"
+            },
+            {
+                "name": "repeating_spells1_-NZcMVjRZ6SHsI0cInYX_namespell",
+                "current": "Curar Ferimentos",
+                "max": "",
+                "id": "-NZcMYRlfcs_Jlz5-gzK"
+            },
+            {
+                "name": "repeating_spells2_-NZcN6-1dBn0KqA7QZ2C_spelldescription",
+                "current": "Universal 2 (Abjuração)\nExecução: padrão; Alcance: médio;\nAlvo ou Área: 1 criatura ou 1 objeto mágico ou esfera com 3m de raio;\nDuração: instantânea. \n\nVocê dissipa outras magias que estejam ativas, como se sua duração tivesse acabado. Note que efeitos de magias instantâneas não podem ser dissipados (não se pode dissipar uma Bola de Fogo ou Relâmpago depois que já causaram dano...). Se lançar essa magia em uma criatura ou área, faça um teste de Misticismo; você dissipa as magias com CD igual ou menor que o resultado do teste. Se lançada contra um item mágico, o transforma em um item mundano por 1d6 rodadas (Vontade anula).\n\nTática: Se ele perceber que do outro lado há um conjurador em potencial, ele irá preparar ações de dissipar as magias deste",
+                "max": "",
+                "id": "-NZcN6xxuqwGyuJwRJPY"
+            },
+            {
+                "name": "repeating_spells2_-NZcN6-1dBn0KqA7QZ2C_namespell",
+                "current": "Dissipar Magia",
+                "max": "",
+                "id": "-NZcNHaHbF3AR_GXJSsP"
+            },
+            {
+                "name": "repeating_spells2_-NZcOKKQhdYzBwMtwX2D_spelldescription",
+                "current": "Divina 2 (Convocação)\nExecução: padrão; Alcance: médio;\nAlvo: 1 criatura; Duração: instantânea;\nResistência: Fortitude parcial.\n\n*Ninguém sabe se Mestre Arsenal foi realmente o criador desta magia — mas ele foi o primeiro a utilizá-la.*\n\nVocê fecha o punho e gesticula como se estivesse golpeando o alvo, causando dano de impacto igual a 4d6 + sua Força. A vítima é empurrada 3m na direção oposta à sua. Passar no teste de resistência reduz o dano à metade e evita o empurrão.\n\n+1 PM: muda o alcance para pessoal, o alvo para você, a duração para cena e a resistência para nenhuma. Em vez do normal, seus ataques corpo a corpo passam a acertar inimigos distantes. Seu alcance natural aumenta em 3m; uma criatura Média pode atacar adversários a até 4,5m, por exemplo.\n\nTática:\n Ele pode gastar 4PMs pra triplicar o alcance dele dos ataques corpo-a-corpo",
+                "max": "",
+                "id": "-NZcOLeos1Smz3QUV-J2"
+            },
+            {
+                "name": "repeating_spells2_-NZcOKKQhdYzBwMtwX2D_namespell",
+                "current": "Soco de Arsenal*",
+                "max": "",
+                "id": "-NZcON_U_ULdq90gxzmX"
+            },
+            {
+                "name": "guerra_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZcOSYLVpanRDNUGq2J"
+            },
+            {
+                "name": "tlevel",
+                "current": "ND 4",
+                "max": "",
+                "id": "-NdH8U8blu1NGxDIl-ni"
+            }
+        ],
+        "abilities": []
+    }
+}

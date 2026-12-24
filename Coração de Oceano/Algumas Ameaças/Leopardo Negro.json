@@ -1,0 +1,558 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-NZdK5AflHiJKnusnk7d",
+        "name": "Leopardo Negro",
+        "avatar": "https://s3.amazonaws.com/files.d20.io/images/349206040/pCRLTtEXF77NHGpIY0efWw/max.png?1688698606",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "{\"imgsrc\":\"https://s3.amazonaws.com/files.d20.io/images/349206040/pCRLTtEXF77NHGpIY0efWw/med.png?1688698609\",\"width\":70,\"height\":70}",
+        "tags": "[]",
+        "controlledby": "",
+        "inplayerjournals": "",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-NZdK5sYtfYe1unpdhcJ"
+            },
+            {
+                "name": "for_mod",
+                "current": 5,
+                "max": "",
+                "id": "-NZdK5s_QYfQxQEdcqd7"
+            },
+            {
+                "name": "des_mod",
+                "current": 2,
+                "max": "",
+                "id": "-NZdK5savczgXX5YteY-"
+            },
+            {
+                "name": "con_mod",
+                "current": 4,
+                "max": "",
+                "id": "-NZdK5savczgXX5YteY0"
+            },
+            {
+                "name": "int_mod",
+                "current": 4,
+                "max": "",
+                "id": "-NZdK5sbo6sKEccg7KEZ"
+            },
+            {
+                "name": "sab_mod",
+                "current": 0,
+                "max": "",
+                "id": "-NZdK5scuk5u_DqYGa0p"
+            },
+            {
+                "name": "car_mod",
+                "current": 2,
+                "max": "",
+                "id": "-NZdK5sdmQtsLPkf0cNu"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 6,
+                "max": "",
+                "id": "-NZdK5seShm5v2uBDfpH"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 6,
+                "max": "",
+                "id": "-NZdK5shu7eYcoYTjVkC"
+            },
+            {
+                "name": "defesatotal",
+                "current": 47,
+                "max": "",
+                "id": "-NZdK5sj4oluNpw5Eczc"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-NZdK5ssxADz0hAWae06"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-NZdK5stjJXFSf3bCshP"
+            },
+            {
+                "name": "charnivel",
+                "current": "24",
+                "max": "",
+                "id": "-NZdKd6N1OKtZwcMEgtS"
+            },
+            {
+                "name": "for",
+                "current": "20",
+                "max": "",
+                "id": "-NZdKjknYvG71r9l0MLY"
+            },
+            {
+                "name": "des",
+                "current": "14",
+                "max": "",
+                "id": "-NZdKk1LrRlc-_BdcOql"
+            },
+            {
+                "name": "con",
+                "current": "18",
+                "max": "",
+                "id": "-NZdKotwHbVtekwdIVst"
+            },
+            {
+                "name": "int",
+                "current": "18",
+                "max": "",
+                "id": "-NZdKp8juOP9tj1vdPB0"
+            },
+            {
+                "name": "car",
+                "current": "14",
+                "max": "",
+                "id": "-NZdKtBKoNFxYbGI1D38"
+            },
+            {
+                "name": "vontadeoutros",
+                "current": "7",
+                "max": "",
+                "id": "-NZdKu7h3AfP-z5q17Ru"
+            },
+            {
+                "name": "fortitude_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZdL9Qs6OYZt3Qf5y5r"
+            },
+            {
+                "name": "fortitudeoutros",
+                "current": "2",
+                "max": "",
+                "id": "-NZdLBOCIMC-LT3uNKOa"
+            },
+            {
+                "name": "vontade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZdLDPYt09JZ1EHEOF1"
+            },
+            {
+                "name": "proficiencias",
+                "current": "Ataca 2x/ 3x sob velocidade\n+18 PVs + 9 PMs\nDeslocamento 9M\n\nCD 28\n\nEsotérico +2 na CD das magias",
+                "max": "",
+                "id": "-NZdLL5VQFBcmR4GjiPA"
+            },
+            {
+                "name": "vidatotal",
+                "current": "216",
+                "max": "",
+                "id": "-NZdLuYbTYP7LXoNDaTi"
+            },
+            {
+                "name": "vida",
+                "current": "216",
+                "max": 216,
+                "id": "-NZdLu_D9trf-ivBVuui"
+            },
+            {
+                "name": "manatotal",
+                "current": "69",
+                "max": "",
+                "id": "-NZdM1cmrK2Zmg1KOooo"
+            },
+            {
+                "name": "mana",
+                "current": "69",
+                "max": 69,
+                "id": "-NZdM1eOknAh_bYdklEA"
+            },
+            {
+                "name": "repeating_abilities_-NZdMK56GGcCzkG9OXxZ_abilitydescription",
+                "current": "Você pode pagar 3 PM para receber +2 em rolagens de dano e redução de dano 5 até o fim da cena. e",
+                "max": "",
+                "id": "-NZdML8tPbxe4qT1Cbo9"
+            },
+            {
+                "name": "repeating_abilities_-NZdMK56GGcCzkG9OXxZ_nameability",
+                "current": "Sangue de Ferro",
+                "max": "",
+                "id": "-NZdMMsxzGnExHs__wfA"
+            },
+            {
+                "name": "armadura1",
+                "current": "Armadura Completa Reforçada",
+                "max": "",
+                "id": "-NZdM_1dBFuQn_FgMloF"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "11",
+                "max": "",
+                "id": "-NZdM_T9_T6G0RXK3IsN"
+            },
+            {
+                "name": "armadurapenalidade1",
+                "current": "6",
+                "max": "",
+                "id": "-NZdMa0D-5Np1MhPF1_1"
+            },
+            {
+                "name": "defesadestreza",
+                "current": "0",
+                "max": "",
+                "id": "-NZdMaD079FXBhlcJUmH"
+            },
+            {
+                "name": "armadura2",
+                "current": "Broquel Guardião",
+                "max": "",
+                "id": "-NZdMfK9IkVuIN5GmmP6"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "21",
+                "max": "",
+                "id": "-NZdMfxAiQTraNK_I3ON"
+            },
+            {
+                "name": "repeating_spells1_-NZdMpLEHtIKe1jjBI0B_namespell",
+                "current": "Imagem Espelhada",
+                "max": "",
+                "id": "-NZdMsQp5g9Q8C01uvr6"
+            },
+            {
+                "name": "repeating_spells1_-NZdMpLEHtIKe1jjBI0B_spelldescription",
+                "current": "Arcana 1 (Ilusão)\nExecução: padrão; Alcance: pessoal;\nAlvo: você; Duração: cena.\n\nTrês cópias ilusórias suas aparecem. \nAs duplicatas ficam ao seu redor e imitam suas ações, tornando difícil para um inimigo saber quem atacar.\nVocê recebe +6 na Defesa. Cada vez que um ataque contra você erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. \nUm oponente deve ver as cópias para ser confundido. Se você estiver invisível, ou o atacante fechar os olhos, você não recebe o bônus (mas o atacante ainda sofre penalidades normais por não enxergar).\n\n**+2 PM:** aumenta o número de cópias em +1 (e o bônus na Defesa em +2).\n\n**+2 PM:** além do normal, toda vez que uma cópia é destruída, emite um clarão de luz. A criatura que destruiu a cópia fica ofuscada por uma rodada. Requer 2º círculo.\n\nTática: Gartar 9PM para aumentar a defesa em 10 e deixar quem destruir as cópias ofuscado.",
+                "max": "",
+                "id": "-NZdO-w_g1kZHAabh4Cz"
+            },
+            {
+                "name": "repeating_abilities_-NZdO7bJQ-gxXtwq3k-9_nameability",
+                "current": "Cavaleiro Místico",
+                "max": "",
+                "id": "-NZdOBH-P8CYdpt_LOnR"
+            },
+            {
+                "name": "repeating_abilities_-NZdO7bJQ-gxXtwq3k-9_abilitydescription",
+                "current": "Uma vez por rodada, ao usar a ação de agredir, pode lançar uma magia como ação livre, gastando os PMs para tal.",
+                "max": "",
+                "id": "-NZdOMB2JWIxQec_Q-Ea"
+            },
+            {
+                "name": "iniciativa_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZdOPCkqq3P1awvJSZI"
+            },
+            {
+                "name": "percepcao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZdOQB7RJvUehW4UUzT"
+            },
+            {
+                "name": "repeating_abilities_-NZdOTErA2si3OTszUrX_nameability",
+                "current": "Coragem Total",
+                "max": "",
+                "id": "-NZdOWr_pJ8SDOgimH-U"
+            },
+            {
+                "name": "repeating_spells1_-NZdOtSxLHE4EWS1iM8m_namespell",
+                "current": "Concentração de Combate",
+                "max": "",
+                "id": "-NZdOwfkNJfXAQFnaThF"
+            },
+            {
+                "name": "repeating_spells1_-NZdOtSxLHE4EWS1iM8m_spelldescription",
+                "current": "Arcana 1 (Adivinhação)\nExecução: livre; Alcance: pessoal;\nAlvo: você; Duração: 1 rodada.\n\nVocê amplia sua percepção, antecipando movimentos dos inimigos e achando brechas em sua defesa. Quando faz um teste de ataque, você rola dois dados e usa o melhor resultado.\n\n**+2 PM:** muda a execução para padrão e a duração para cena. Requer 2º círculo.\n\n+5 PM: além do normal, ao atacar você, um inimigo deve rolar dois dados e usar o pior resultado. Requer 3º círculo.\n\nTática: Ele irá lançar esta magia somente quando já tiver lançado imagem espelhada e enquanto usa o Poder \"Cavaleiro Místico\"\nMas, se ele ver que a imagem espelhada não está adiantando muito, ele irá apelar para o uso defensivo desta magia.",
+                "max": "",
+                "id": "-NZdPL0vSlT7e6aE5nL6"
+            },
+            {
+                "name": "charnotes",
+                "current": "",
+                "max": "",
+                "id": "-NZdQ1_8BelXWs3KCbxx"
+            },
+            {
+                "name": "repeating_spells3_-NZdQ1wRCXW5XM66MxGg_spelldescription",
+                "current": "Universal 3 (Transmutação)\nExecução: padrão; Alcance: pessoal;\nAlvo: você; Duração: cena.\n\nSua pele ganha aspecto e dureza de rocha. Você recebe redução de dano 5.\n\n**+1 PM:** muda o alcance para toque e o alvo para 1 criatura.\n\nTática: Situacional. Ele usa essa magia se não tiver nada pra fazer em um colega. Mas poderá usar em si mesmo se já tiver se bufado o bastante, ou se a situação começar a ficar feia para ele.",
+                "max": "",
+                "id": "-NZdQ3QCJDAxs0hGfd7i"
+            },
+            {
+                "name": "repeating_spells3_-NZdQ1wRCXW5XM66MxGg_namespell",
+                "current": "Pele de Pedra",
+                "max": "",
+                "id": "-NZdQ51cF5SmC_dYjAxu"
+            },
+            {
+                "name": "repeating_spells1_-NZdR-xhEnAI15ICy7iN_spelldescription",
+                "current": "Arcana 1 (Evocação)\nExecução: padrão; Alcance: toque;\nAlvo: 1 criatura; Duração: instantânea; Resistência: Fortitude reduz à\nmetade.\n\nArcos elétricos envolvem sua mão, causando 2d8+2 pontos de dano de eletricidade. Se o alvo usa armadura de metal (ou carrega muito metal, a critério do mestre), sofre uma penalidade de –5 no teste de resistência.\n\n**+1 PM:** aumenta o dano em 1d8+1.\n\n**+2 PM:** muda a resistências para nenhum. Como parte da execução da magia, você faz um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia.\n\n**+2 PM:** muda o alcance para pessoal e o alvo para área: esfera com 6m de raio. Você dispara raios pelas pontas dos dedos que afetam todas as criaturas na área.\n\nTática: 9PM, Kreitinho neles +8d8+8 de dano aplicado no ataque",
+                "max": "",
+                "id": "-NZdR0oZopCzc7Aaadst"
+            },
+            {
+                "name": "repeating_spells1_-NZdR-xhEnAI15ICy7iN_namespell",
+                "current": "Toque Chocante",
+                "max": "",
+                "id": "-NZdR2MSCM5kKejuzbhW"
+            },
+            {
+                "name": "repeating_spells2_-NZdR3ykvnrRadkVRfWL_namespell",
+                "current": "Velocidade",
+                "max": "",
+                "id": "-NZdR7JUNlnWeNMUCAS2"
+            },
+            {
+                "name": "repeating_spells2_-NZdR3ykvnrRadkVRfWL_spelldescription",
+                "current": "Arcana 2 (Transmutação)\nExecução: padrão; Alcance: curto;\nAlvo: 1 criatura; Duração: sustentada. \n\nO alvo pode realizar uma ação padrão ou de movimento adicional por turno. Esta ação não pode ser usada para lançar magias e ativar engenhocas.\n\n**+0 PM:** muda a duração para cena. A ação adicional que você pode fazer é apenas de movimento. Uma criatura só pode receber uma ação adicional por turno como efeito de Velocidade.\n\nTática: Caso se sinta confiante, ele irá usar essa magia de forma ofensiva pra liquidar com o grupo o quanto antes. Caso contrário, ele vai usar o efeito +0 para permitir um recuo estratégico",
+                "max": "",
+                "id": "-NZdRfuVSv3_RlvoiAjC"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-NZdRsUv1VWzjBfTO6VF"
+            },
+            {
+                "name": "repeating_attacks_-NZdSnvHJuqEKSkHhTED_nomeataque",
+                "current": "Espada Bastarda Pungente Rúnica Poderosa de Adamante",
+                "max": "",
+                "id": "-NZdStDuHnJDFkBQQebx"
+            },
+            {
+                "name": "repeating_attacks_-NZdSnvHJuqEKSkHhTED_bonusataque",
+                "current": "5",
+                "max": "",
+                "id": "-NZdTSzAC4-eoorZlIQB"
+            },
+            {
+                "name": "repeating_attacks_-NZdSnvHJuqEKSkHhTED_danoataque",
+                "current": "3d6",
+                "max": "",
+                "id": "-NZdTVVdvEXY5d5HVEsp"
+            },
+            {
+                "name": "repeating_attacks_-NZdSnvHJuqEKSkHhTED_danocriticoataque",
+                "current": "3d6 + 3d6",
+                "max": "",
+                "id": "-NZdTVXryTIJFMLo7x3S"
+            },
+            {
+                "name": "repeating_attacks_-NZdSnvHJuqEKSkHhTED_margemcriticoataque",
+                "current": "18",
+                "max": "",
+                "id": "-NZdTWAzj8HMHxLmE4na"
+            },
+            {
+                "name": "repeating_attacks_-NZdSnvHJuqEKSkHhTED_danoextraataque",
+                "current": "10",
+                "max": "",
+                "id": "-NZdTX4w0Lc1myLyo0XZ"
+            },
+            {
+                "name": "repeating_attacks_-NZdSnvHJuqEKSkHhTED_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-NZdTXorn2i_QXBOQ_Ym"
+            },
+            {
+                "name": "repeating_attacks_-NZdSnvHJuqEKSkHhTED_ataquedescricao",
+                "current": "",
+                "max": "",
+                "id": "-NZdTd7XhpHEmBnemgze"
+            },
+            {
+                "name": "playername",
+                "current": "ND 12",
+                "max": "",
+                "id": "-NdH8BXx84GpcauxWveB"
+            },
+            {
+                "name": "repeating_spells1_-P6owK-E-UyKINkwRZd4_namespell",
+                "current": "Punhos de Mitral",
+                "max": "",
+                "id": "-P6owNlwwHkDwMl63RAo"
+            },
+            {
+                "name": "repeating_spells2_-P6owNvmTQ9ZEIO4EPAW_namespell",
+                "current": "Dissipar Magia",
+                "max": "",
+                "id": "-P6owSLkNxnpfjn5nkLh"
+            },
+            {
+                "name": "repeating_spells2_-P6owy5jROsgIy-2WKdl_namespell",
+                "current": "Salto Dimensional",
+                "max": "",
+                "id": "-P6ox1M6xTIxGvM_9k0b"
+            },
+            {
+                "name": "repeating_spells1_-P6ox1bxi847x7nETQDm_namespell",
+                "current": "Primor Atlético",
+                "max": "",
+                "id": "-P6ox3ZBvyriJy41dRbD"
+            },
+            {
+                "name": "repeating_spells3_-P6ox4fVIToeejWvb1ma_namespell",
+                "current": "Toque Álgido",
+                "max": "",
+                "id": "-P6oxMyV1TkbwSABxx5v"
+            },
+            {
+                "name": "repeating_spells3_-P6ox4fVIToeejWvb1ma_spelldescription",
+                "current": "Sua mão emite uma energia congelante que causa 6d8 pontos de dano de frio e recobre o alvo com uma camada de gelo, deixando-o paralisado por 1d4 rodadas. O alvo pode refazer o teste de Fortitude no final de seus turnos para quebrar o gelo e se livrar da condição. Passar no teste de resistência reduz o dano pela metade e deixa o alvo enredado por uma rodada.\n\n**+1 PM:** como parte da execução da magia, você pode fazer um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do ataque e da magia.\n\n**+2 PM:** aumenta o dano em +2d8.\n\n**+1 PM:** muda a resistência para Reflexos (eletricidade, fogo) ou Fortitude (frio) parcial. Se falha, a criatura sofre uma condição de acordo com o elemento da magia: arrefecido (frio), eletrificado (eletricidade) ou em chamas (fogo). (DB #219)",
+                "max": "",
+                "id": "-P6oxZilz5zoHjtEgMXz"
+            },
+            {
+                "name": "repeating_spells3_-P6ox4fVIToeejWvb1ma_spellexecucao",
+                "current": "Padrão",
+                "max": "",
+                "id": "-P6oxcA6C-2SfPJJqg2c"
+            },
+            {
+                "name": "repeating_spells3_-P6ox4fVIToeejWvb1ma_spellalcance",
+                "current": "toque",
+                "max": "",
+                "id": "-P6oxd2-uPTKjVlp8j-U"
+            },
+            {
+                "name": "repeating_spells3_-P6ox4fVIToeejWvb1ma_spellduracao",
+                "current": "instantânea",
+                "max": "",
+                "id": "-P6oxeaIQ26AU_uIXceL"
+            },
+            {
+                "name": "repeating_spells3_-P6ox4fVIToeejWvb1ma_spellalvoarea",
+                "current": "1 Criatura",
+                "max": "",
+                "id": "-P6oxh6LcYFxdZCyRLiT"
+            },
+            {
+                "name": "repeating_spells3_-P6ox4fVIToeejWvb1ma_spellresistencia",
+                "current": "Fortitude Parcial",
+                "max": "",
+                "id": "-P6oxiuZMvlERZWqeDgg"
+            },
+            {
+                "name": "repeating_spells2_-P6owNvmTQ9ZEIO4EPAW_spelldescription",
+                "current": "}}\n&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Universal 2 (Abjuração)*\n**Execução:** padrão;\n**Alcance:** médio;\nAlvo ou Área: 1 criatura ou 1 objeto mágico ou esfera com 3m de raio;\nDuração: instantânea.}}\n\n&{template:t20-info}{{infoname=Descrição}}{{description=Você dissipa outras magias que estejam ativas, como se sua duração tivesse acabado. Note que efeitos de magias instantâneas não podem ser dissipados (não se pode dissipar uma Bola de Fogo ou Relâmpago depois que já causaram dano...). Se lançar essa magia em uma criatura ou área, faça um teste de Misticismo; você dissipa as magias com CD igual ou menor que o resultado do teste. Se lançada contra um item mágico, o transforma em um item mundano por 1d6 rodadas (Vontade anula).\n\n**+12 PM:** muda a área para esfera com 9m de raio. Em vez do normal, cria um efeito de disjunção. Todas as magias na área são automaticamente dissipadas e todos os itens mágicos na área, exceto aqueles que você estiver carregando, viram itens mundanos por uma cena (com direito a um teste de Vontade para evitar esse efeito). Requer 5º círculo.",
+                "max": "",
+                "id": "-P6oxxdYFgNHhnxwtt3i"
+            },
+            {
+                "name": "repeating_spells1_-P6ox1bxi847x7nETQDm_spelldescription",
+                "current": "}}\n&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 1 (Transmutação)*\n**Execução:** padrão;\n**Alcance:** toque;\n**Alvo:** 1 criatura;\n**Duração:** cena;}}\n\n&{template:t20-info}{{infoname=Descrição}}{{description=Você modifica os limites físicos do alvo, que recebe deslocamento +9m e +10 em testes de Atletismo.\n\n**+1 PM:** além do normal, o alvo recebe um bônus adicional de +20 em testes de Atletismo para saltar (para um bônus total de +30).\n\n**+1 PM:** além do normal, o alvo pode escalar paredes e tetos sem precisar fazer testes de Atletismo. Para isso, precisa estar com as mãos livres, mas pode usar uma única mão se ficar parado no lugar. O alvo não fica desprevenido enquanto escala.\n\n**+1 PM:** muda a execução para ação de movimento, o alcance para pessoal, o alvo para você e a duração para instantânea. Você salta muito alto e pousa em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua arma causa um dado extra de dano do mesmo tipo durante este ataque.\n\n**+3 PM:** além do normal, ao fazer testes de perícias baseadas em Força, Destreza ou Constituição, o alvo pode rolar dois dados e escolher o melhor.\n\nNão afeta testes de ataque ou resistência. Requer 2º círculo.",
+                "max": "",
+                "id": "-P6ozGQGxQd5AEP7OHJx"
+            },
+            {
+                "name": "repeating_spells1_-P6owK-E-UyKINkwRZd4_spelldescription",
+                "current": "}}\n&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 1 (Transmutação)*\n**Execução:** padrão;\n**Alcance:** pessoal;\n**Alvo:** você;\n**Duração:** cena;}}\n\n&{template:t20-info}{{infoname=Descrição}}{{description=Esta magia transforma uma de suas mãos em mitral, tornando-a prateada como esse metal. A mão continua capaz de realizar movimentos normais e segurar objetos — mas também pode golpear ou esmagar. Se não estiver segurando nada com essa mão, você recebe +1 em testes de ataque e na margem de ameaça com ataques desarmados, e pode causar dano letal ou não letal com eles. Por fim, você pode manipular venenos com essa mão sem chance de se envenenar acidentalmente.\n\n**+2 PM:** muda o bônus em testes de ataque e na margem de ameaça para +2.\n\n**+2 PM:** muda o alcance para toque e o alvo para 1 criatura. Requer 2º círculo.\n\n**+5 PM:** além do normal, se você estiver empunhando uma arma ou um item esotérico com essa mão, ele recebe os benefícios do material especial mitral (mesmo que já possua outro material especial). Requer 2° círculo.",
+                "max": "",
+                "id": "-P6ozUWOgnj1asUW9NzI"
+            },
+            {
+                "name": "repeating_spells2_-P6owy5jROsgIy-2WKdl_spelldescription",
+                "current": "}}\n&{template:t20-info}{{infoname=Cabeçalho}}{{description=*Arcana 2 (Convocação)*\n**Execução:** padrão;\n**Alcance:** curto;\n**Alvo:** você;\n**Duração:** instantânea;}}\n\n&{template:t20-info}{{infoname=Descrição}}{{description=Esta magia transporta você para outro lugar dentro do alcance. Você não precisa perceber nem ter linha de efeito ao seu destino, podendo simplesmente imaginá-lo. Por exemplo, pode se transportar 3m adiante para ultrapassar uma porta fechada. Uma vez transportadas, criaturas não podem agir até a rodada seguinte. Esta magia não permite que você apareça dentro de um corpo sólido; se o ponto de chegada não tem espaço livre, você ressurge na área vazia mais próxima.\n\n**+1 PM:** muda o alcance para médio.\n\n**+1 PM:** muda o alvo para você e uma criatura voluntária. Você pode escolher este aprimoramento mais vezes para aumentar o número de alvos adicionais em +1, mas deve estar tocando todos os alvos.\n\n**+2 PM:** muda a execução para reação. Em vez do normal, você recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, salta para um espaço adjacente (1,5m).\n\n**+3 PM:** muda o alcance para longo.",
+                "max": "",
+                "id": "-P6ozoJE5E5Y-1pUPaAP"
+            },
+            {
+                "name": "misticismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6p-1co6qyLqK1I_cuX"
+            },
+            {
+                "name": "repeating_attacks_-P6p-8JUTmg2w73WkdeO_nomeataque",
+                "current": "PM: Espada Bastarda Pungente Rúnica Poderosa de Adamante",
+                "max": "",
+                "id": "-P6p-AlnC5rl-aRlic1P"
+            },
+            {
+                "name": "repeating_attacks_-P6p-8JUTmg2w73WkdeO_bonusataque",
+                "current": "5",
+                "max": "",
+                "id": "-P6p-BngyMwOraLaP_1e"
+            },
+            {
+                "name": "repeating_attacks_-P6p-8JUTmg2w73WkdeO_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P6p-CKozMcW-WtvJZ4b"
+            },
+            {
+                "name": "repeating_attacks_-P6p-8JUTmg2w73WkdeO_danoextraataque",
+                "current": "10",
+                "max": "",
+                "id": "-P6p-EmQSaptUE2WuaJT"
+            },
+            {
+                "name": "repeating_attacks_-P6p-8JUTmg2w73WkdeO_danoataque",
+                "current": "3d6",
+                "max": "",
+                "id": "-P6p-FjHQ_o2pxDDtZw6"
+            },
+            {
+                "name": "repeating_attacks_-P6p-8JUTmg2w73WkdeO_danocriticoataque",
+                "current": "3d6 + 3d6",
+                "max": "",
+                "id": "-P6p-FlB9XRZ3ciGll16"
+            },
+            {
+                "name": "repeating_attacks_-P6p-8JUTmg2w73WkdeO_margemcriticoataque",
+                "current": "17",
+                "max": "",
+                "id": "-P6p-djAwm7qgu0xKbeD"
+            },
+            {
+                "name": "repeating_attacks_-P6p03-5s8zciZlYH4Tl_nomeataque",
+                "current": "Broquel Magnífico Guardião",
+                "max": "",
+                "id": "-P6p06gJa685zhgZbYs1"
+            },
+            {
+                "name": "repeating_attacks_-P6p03-5s8zciZlYH4Tl_bonusataque",
+                "current": "7",
+                "max": "",
+                "id": "-P6p080kwcufBAYdYacy"
+            },
+            {
+                "name": "repeating_attacks_-P6p03-5s8zciZlYH4Tl_multiplicadorcriticoataque",
+                "current": "1",
+                "max": "",
+                "id": "-P6p08XK-RLb1jBgOkqL"
+            },
+            {
+                "name": "repeating_attacks_-P6p03-5s8zciZlYH4Tl_danocriticoataque",
+                "current": "0",
+                "max": "",
+                "id": "-P6p08ZF-hubsQo68zXl"
+            },
+            {
+                "name": "repeating_attacks_-P6p03-5s8zciZlYH4Tl_ataquedescricao",
+                "current": "Guarda Enarmesada. Você pode receber –2 de penalidade de armadura adicionais para empunhar um Escudo Leve ou um Broquel enquanto empunha uma Espada de duas mãos.  Pré-requisito: Foco em Grupo de Armas (Espadas).",
+                "max": "",
+                "id": "-P6p0OISp89IThwbbZzi"
+            },
+            {
+                "name": "armaduradefesa2",
+                "current": "5",
+                "max": "",
+                "id": "-P6p0bJ9wkBVCVhgbZP2"
+            }
+        ],
+        "abilities": []
+    }
+}

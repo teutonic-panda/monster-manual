@@ -1,0 +1,426 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-P6qSpCG25hAN7V0FCOJ",
+        "name": "Guerreiro de Chifres",
+        "avatar": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIltLU0trBr-BoMxle3ksXZRZG6ZeBtvdJlEwJuZNcQG_QoBGsasMUrH7jkPBUOnAELcEjhexyTsZr9pu5rXpOl0yN1Pt5LlNe6UpQ_dXsv05Y7NhL5aA4luhB-IQ2hfyUwc4pDBTTZ8GpEn_lypzb70VFWDYwkCsUS5V-M6db3R9S-nE3KbfhGp3MkPit/s256/token_3%20(2).png",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "{\"imgsrc\":\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIltLU0trBr-BoMxle3ksXZRZG6ZeBtvdJlEwJuZNcQG_QoBGsasMUrH7jkPBUOnAELcEjhexyTsZr9pu5rXpOl0yN1Pt5LlNe6UpQ_dXsv05Y7NhL5aA4luhB-IQ2hfyUwc4pDBTTZ8GpEn_lypzb70VFWDYwkCsUS5V-M6db3R9S-nE3KbfhGp3MkPit/s256/token_3%20(2).png\",\"bar1_value\":\"100\",\"bar1_max\":\"100\",\"bar2_value\":\"40\",\"bar2_max\":\"40\",\"showplayers_name\":true,\"showplayers_bar1\":true,\"showplayers_bar2\":true,\"width\":70,\"height\":70,\"name\":\"Caprino\",\"showname\":true}",
+        "tags": "[]",
+        "controlledby": "",
+        "inplayerjournals": "",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-P6qSsw16W_gZU-0NdYT"
+            },
+            {
+                "name": "for_mod",
+                "current": 5,
+                "max": "",
+                "id": "-P6qSswBouMUVpTIJo00"
+            },
+            {
+                "name": "des_mod",
+                "current": 3,
+                "max": "",
+                "id": "-P6qSswCoksq7_Folb28"
+            },
+            {
+                "name": "con_mod",
+                "current": 4,
+                "max": "",
+                "id": "-P6qSswCoksq7_Folb29"
+            },
+            {
+                "name": "int_mod",
+                "current": -2,
+                "max": "",
+                "id": "-P6qSswDv_hZ39V8PBd0"
+            },
+            {
+                "name": "sab_mod",
+                "current": 1,
+                "max": "",
+                "id": "-P6qSswDv_hZ39V8PBd1"
+            },
+            {
+                "name": "car_mod",
+                "current": -1,
+                "max": "",
+                "id": "-P6qSswDv_hZ39V8PBd2"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 6,
+                "max": "",
+                "id": "-P6qSswDv_hZ39V8PBd3"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 3,
+                "max": "",
+                "id": "-P6qSswDv_hZ39V8PBd4"
+            },
+            {
+                "name": "defesatotal",
+                "current": 36,
+                "max": "",
+                "id": "-P6qSswDv_hZ39V8PBd5"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-P6qSswEEAG1ucbXqOrO"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-P6qSswF5mh-jShUGK_d"
+            },
+            {
+                "name": "charnivel",
+                "current": "20",
+                "max": "",
+                "id": "-P6qSxCg2eiqekcH8_1M"
+            },
+            {
+                "name": "for",
+                "current": "20",
+                "max": "",
+                "id": "-P6qT4VHOjdnC-ue4r0z"
+            },
+            {
+                "name": "des",
+                "current": "16",
+                "max": "",
+                "id": "-P6qT5oCxYMnznzfVaei"
+            },
+            {
+                "name": "con",
+                "current": "18",
+                "max": "",
+                "id": "-P6qT8HniaciWunItNoN"
+            },
+            {
+                "name": "int",
+                "current": "6",
+                "max": "",
+                "id": "-P6qTA7f_bS0sawcMJl0"
+            },
+            {
+                "name": "sab",
+                "current": "12",
+                "max": "",
+                "id": "-P6qTCL4P7mDLoo2KxxI"
+            },
+            {
+                "name": "car",
+                "current": "8",
+                "max": "",
+                "id": "-P6qTD4wvAhY64BhVVzH"
+            },
+            {
+                "name": "repeating_powers_-P6qTLY-Fvwj9rfmZ4NB_namepower",
+                "current": "Tática de Bando",
+                "max": "",
+                "id": "-P6qTOL0RNr2zJdBgI30"
+            },
+            {
+                "name": "repeating_powers_-P6qTLY-Fvwj9rfmZ4NB_powerdescription",
+                "current": "Se um Guerreiro de Chifre Erra um Ataque, o teste de Ataque dele vira ajuda para o Guerreiro de Chifre ao lado",
+                "max": "",
+                "id": "-P6qTX3w6AEMlrnphXmG"
+            },
+            {
+                "name": "repeating_powers_-P6qTY3ILdVu16sRox9d_namepower",
+                "current": "Lutar em Formação",
+                "max": "",
+                "id": "-P6qTZp7Rpvxxhr6_0M_"
+            },
+            {
+                "name": "vidatotal",
+                "current": "100",
+                "max": "",
+                "id": "-P6qTjzNh5T9wX_l1agS"
+            },
+            {
+                "name": "vida",
+                "current": "100",
+                "max": 100,
+                "id": "-P6qTk-z7bDZc4D3z4MQ"
+            },
+            {
+                "name": "manatotal",
+                "current": "40",
+                "max": "",
+                "id": "-P6qTlF32dm8JevwMqUu"
+            },
+            {
+                "name": "mana",
+                "current": "40",
+                "max": 40,
+                "id": "-P6qTlGvlQqbH-BhryEv"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6qTnmBjk7Bn-VIgnTn"
+            },
+            {
+                "name": "repeating_attacks_-P6qTomni2NxRO6S6Wjx_nomeataque",
+                "current": "Machado de Guerra Atroz Maciço de Couro de Kaiju Formidável Veloz Profano Excruciante",
+                "max": "",
+                "id": "-P6qU-MKanP3QH7I5ya1"
+            },
+            {
+                "name": "repeating_attacks_-P6qTomni2NxRO6S6Wjx_danoextraataque",
+                "current": "2+5",
+                "max": "",
+                "id": "-P6qUJYDvjUCCF-VzoqM"
+            },
+            {
+                "name": "repeating_attacks_-P6qTomni2NxRO6S6Wjx_multiplicadorcriticoataque",
+                "current": "5",
+                "max": "",
+                "id": "-P6qUKBOKBVzdZ4Cz-rm"
+            },
+            {
+                "name": "repeating_attacks_-P6qTomni2NxRO6S6Wjx_danocriticoataque",
+                "current": "3d6 + 3d6 + 3d6 + 3d6 + 3d6",
+                "max": "",
+                "id": "-P6qUKD197qQiwY7Auc5"
+            },
+            {
+                "name": "repeating_attacks_-P6qTomni2NxRO6S6Wjx_ataquedescricao",
+                "current": "Ignora Efeitos que reduziriam o dano à metade, como Durão, Rolamento Defensivo etc. Causa +[[2d8]] contra criaturas do bem. A arma inflige dor terrível. Uma criatura viva atingida fica fraca. Se já estiver fraca, fica debilitada (a condição máxima que esta arma pode causar). Se um Guerreiro de Chifre Erra um Ataque, o teste de Ataque dele vira ajuda para o Guerreiro de Chifre que estiver atacando o mesmo alvo.",
+                "max": "",
+                "id": "-P6qURrzFV4DJusYi3Pt"
+            },
+            {
+                "name": "repeating_attacks_-P6qTomni2NxRO6S6Wjx_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P6qUSBJ72Lsgm0eLCmW"
+            },
+            {
+                "name": "repeating_attacks_-P6qTomni2NxRO6S6Wjx_bonusataque",
+                "current": "-2",
+                "max": "",
+                "id": "-P6qUThTNKoV3HnZezYO"
+            },
+            {
+                "name": "repeating_attacks_-P6qTomni2NxRO6S6Wjx_danoataque",
+                "current": "3d6",
+                "max": "",
+                "id": "-P6qUpbmg1jinWtTgt8b"
+            },
+            {
+                "name": "repeating_attacks_-P6qVcjxNc-DkRdl0nPf_nomeataque",
+                "current": "Em Formação :: Machado de Guerra Atroz Maciço de Couro de Kaiju Formidável Veloz Profano Excruciante",
+                "max": "",
+                "id": "-P6qVhBxkIsRZ-Dt0n1P"
+            },
+            {
+                "name": "repeating_attacks_-P6qVcjxNc-DkRdl0nPf_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-P6qViQ-VZy48B0mcL6Z"
+            },
+            {
+                "name": "repeating_attacks_-P6qVcjxNc-DkRdl0nPf_danoataque",
+                "current": "3d6",
+                "max": "",
+                "id": "-P6qVjUasxTs9OumhYId"
+            },
+            {
+                "name": "repeating_attacks_-P6qVcjxNc-DkRdl0nPf_danocriticoataque",
+                "current": "3d6 + 3d6 + 3d6 + 3d6 + 3d6",
+                "max": "",
+                "id": "-P6qVjWW-hC3m5PpV5io"
+            },
+            {
+                "name": "repeating_attacks_-P6qVcjxNc-DkRdl0nPf_danoextraataque",
+                "current": "2+5",
+                "max": "",
+                "id": "-P6qVlIadhAE_TKvdyEa"
+            },
+            {
+                "name": "repeating_attacks_-P6qVcjxNc-DkRdl0nPf_multiplicadorcriticoataque",
+                "current": "5",
+                "max": "",
+                "id": "-P6qVll_XQC6_OJNBDOz"
+            },
+            {
+                "name": "repeating_attacks_-P6qVcjxNc-DkRdl0nPf_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P6qVmayIxWJxgU8MStj"
+            },
+            {
+                "name": "repeating_attacks_-P6qVcjxNc-DkRdl0nPf_ataquedescricao",
+                "current": "Ignora Efeitos que reduziriam o dano à metade, como Durão, Rolamento Defensivo etc. Causa +[[2d8]] contra criaturas do bem. A arma inflige dor terrível. Uma criatura viva atingida fica fraca. Se já estiver fraca, fica debilitada (a condição máxima que esta arma pode causar). Se um Guerreiro de Chifre Erra um Ataque, o teste de Ataque dele vira ajuda para o Guerreiro de Chifre que estiver atacando o mesmo alvo.",
+                "max": "",
+                "id": "-P6qVo2SwGZPFDawWYCl"
+            },
+            {
+                "name": "armadura1",
+                "current": "Couraça Macabra",
+                "max": "",
+                "id": "-P6qW6lCxBM--f33jaUz"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "5",
+                "max": "",
+                "id": "-P6qW7NKDB7_6A6b76Pc"
+            },
+            {
+                "name": "armadurapenalidade1",
+                "current": "3",
+                "max": "",
+                "id": "-P6qW7vSeWAQ8QzW9cNS"
+            },
+            {
+                "name": "intimidacao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6qW9qDfMwG4M4vhj7z"
+            },
+            {
+                "name": "intimidacaooutros",
+                "current": "2",
+                "max": "",
+                "id": "-P6qWAf40Cd6X5juXc4_"
+            },
+            {
+                "name": "intimidacaoatributo2",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P6qWBPMke56Men3V-2h"
+            },
+            {
+                "name": "diplomaciaoutros",
+                "current": "-2",
+                "max": "",
+                "id": "-P6qWE2TzvA_9thWJXNN"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "16",
+                "max": "",
+                "id": "-P6qWGR1WzKpprFhDPPg"
+            },
+            {
+                "name": "armadura2",
+                "current": "Formação",
+                "max": "",
+                "id": "-P6qWKMYFbnDUXsOf1Y4"
+            },
+            {
+                "name": "armaduradefesa2",
+                "current": "2",
+                "max": "",
+                "id": "-P6qWKgA7_jnOMn5eYva"
+            },
+            {
+                "name": "repeating_attacks_-P6qWNLVhyMDvEoqhXau_nomeataque",
+                "current": "Manobra: Derrubar, Sufocar, Quebrar",
+                "max": "",
+                "id": "-P6qWSZdeStneTgIo5M8"
+            },
+            {
+                "name": "repeating_attacks_-P6qWNLVhyMDvEoqhXau_bonusataque",
+                "current": "-2",
+                "max": "",
+                "id": "-P6qWTcy-lJjO6NIWVUc"
+            },
+            {
+                "name": "repeating_attacks_-P6qWNLVhyMDvEoqhXau_multiplicadorcriticoataque",
+                "current": "1",
+                "max": "",
+                "id": "-P6qWUSRiYHRExpcWCRH"
+            },
+            {
+                "name": "repeating_attacks_-P6qWNLVhyMDvEoqhXau_danocriticoataque",
+                "current": "0",
+                "max": "",
+                "id": "-P6qWUUKczVUhclrV2qr"
+            },
+            {
+                "name": "repeating_attacks_-P6qWUv4X4wJ5xoJZFqG_nomeataque",
+                "current": "Demais Manobras",
+                "max": "",
+                "id": "-P6qWWWykpE1pwX1WEYB"
+            },
+            {
+                "name": "repeating_attacks_-P6qWUv4X4wJ5xoJZFqG_bonusataque",
+                "current": "-5",
+                "max": "",
+                "id": "-P6qWXEberTG3bjpaLTx"
+            },
+            {
+                "name": "repeating_attacks_-P6qWUv4X4wJ5xoJZFqG_multiplicadorcriticoataque",
+                "current": "1",
+                "max": "",
+                "id": "-P6qWXkQt9H_YEZtc0Iy"
+            },
+            {
+                "name": "repeating_attacks_-P6qWUv4X4wJ5xoJZFqG_danocriticoataque",
+                "current": "0",
+                "max": "",
+                "id": "-P6qWXm2Gsi5xjS4tri7"
+            },
+            {
+                "name": "repeating_attacks_-P6qWNLVhyMDvEoqhXau_ataquedescricao",
+                "current": "Se um Guerreiro de Chifre Erra um Ataque, o teste de Ataque dele vira ajuda para o Guerreiro de Chifre ao lado",
+                "max": "",
+                "id": "-P6qWc_5HWUDIFlsB1f7"
+            },
+            {
+                "name": "repeating_attacks_-P6qWUv4X4wJ5xoJZFqG_ataquedescricao",
+                "current": "Se um Guerreiro de Chifre Erra um Ataque, o teste de Ataque dele vira ajuda para o Guerreiro de Chifre ao lado",
+                "max": "",
+                "id": "-P6qWdLqwnht8mCFcZkb"
+            },
+            {
+                "name": "tlevel",
+                "current": "ND 10",
+                "max": "",
+                "id": "-P6qWo6fMDmMKJB4D37m"
+            },
+            {
+                "name": "atletismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6qWqTYgCgGqm-cmcG-"
+            },
+            {
+                "name": "fortitude_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6qWrwkNAxvY103Jxq2"
+            },
+            {
+                "name": "reflexos_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6qWsm1kmY8kSRovt6H"
+            },
+            {
+                "name": "vontade_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6qWxBw0NdRHA3c7chR"
+            }
+        ],
+        "abilities": []
+    }
+}

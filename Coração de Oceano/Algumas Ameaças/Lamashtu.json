@@ -1,0 +1,821 @@
+{
+    "schema_version": 3,
+    "type": "character",
+    "character": {
+        "oldId": "-P6MOQKacYDA5EOldNYB",
+        "name": "Lamashtu",
+        "avatar": "",
+        "bio": "",
+        "gmnotes": "",
+        "defaulttoken": "",
+        "tags": "",
+        "controlledby": "",
+        "inplayerjournals": "",
+        "attribs": [
+            {
+                "name": "created_by_linki",
+                "current": "",
+                "max": "",
+                "id": "-P6MOR1NIduU8PhNYsbr"
+            },
+            {
+                "name": "for_mod",
+                "current": 18,
+                "max": "",
+                "id": "-P6MOR1O-40RErH46Oht"
+            },
+            {
+                "name": "des_mod",
+                "current": 6,
+                "max": "",
+                "id": "-P6MOR1P39B30s3-Zoti"
+            },
+            {
+                "name": "con_mod",
+                "current": 16,
+                "max": "",
+                "id": "-P6MOR1P39B30s3-Zotj"
+            },
+            {
+                "name": "int_mod",
+                "current": 6,
+                "max": "",
+                "id": "-P6MOR1QqnTxDHmq-FwH"
+            },
+            {
+                "name": "sab_mod",
+                "current": 4,
+                "max": "",
+                "id": "-P6MOR1RSabDq8KlzEJT"
+            },
+            {
+                "name": "car_mod",
+                "current": 10,
+                "max": "",
+                "id": "-P6MOR1RSabDq8KlzEJU"
+            },
+            {
+                "name": "bonus_treino",
+                "current": 6,
+                "max": "",
+                "id": "-P6MOR1SJdQuIveIBPk5"
+            },
+            {
+                "name": "penalidades_armadura",
+                "current": 0,
+                "max": "",
+                "id": "-P6MOR1TPwHw3zTsDNwx"
+            },
+            {
+                "name": "defesatotal",
+                "current": 68,
+                "max": "",
+                "id": "-P6MOR1VbuCcuWdDynx3"
+            },
+            {
+                "name": "penalidades_armadura_carga",
+                "current": 0,
+                "max": "",
+                "id": "-P6MOR1VbuCcuWdDynx4"
+            },
+            {
+                "name": "carga",
+                "current": "0 kg",
+                "max": "",
+                "id": "-P6MOR1WlFeGHr9RxVi7"
+            },
+            {
+                "name": "for",
+                "current": "46",
+                "max": "",
+                "id": "-P6MdaXeG4zA_JL5mVt8"
+            },
+            {
+                "name": "des",
+                "current": "22",
+                "max": "",
+                "id": "-P6Mdawmen_wAp_UobdX"
+            },
+            {
+                "name": "con",
+                "current": "42",
+                "max": "",
+                "id": "-P6Mdjxe1eJp41KAAM40"
+            },
+            {
+                "name": "int",
+                "current": "22",
+                "max": "",
+                "id": "-P6MdnHXGaRKUrW-rVHH"
+            },
+            {
+                "name": "sab",
+                "current": "18",
+                "max": "",
+                "id": "-P6MdqhmvExHL4jD-BNL"
+            },
+            {
+                "name": "car",
+                "current": "30",
+                "max": "",
+                "id": "-P6MdrTPg3bVl4aj6ve8"
+            },
+            {
+                "name": "charnivel",
+                "current": "36",
+                "max": "",
+                "id": "-P6MeMEHZV3X6LkPABlf"
+            },
+            {
+                "name": "repeating_attacks_-P6MeTruvK3GnUqWRMca_nomeataque",
+                "current": "Cimitarra Maciça Atroz Energética Flamejante Congelante de Mitral",
+                "max": "",
+                "id": "-P6MeV5ikhdQLqreian8"
+            },
+            {
+                "name": "repeating_attacks_-P6MeTruvK3GnUqWRMca_bonusataque",
+                "current": "4",
+                "max": "",
+                "id": "-P6MeVXL_Kq2ozN84KXh"
+            },
+            {
+                "name": "luta_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MeXjhfgpe3JLvAPML"
+            },
+            {
+                "name": "proficiencias",
+                "current": "BT: +12\nEla tem 3x mais vida do que consta na ficha (2592)\nEla começa acompanhada de 1d6+1 jhumariel\n\nSe ela errar, aplicar Furacão de Lâminas\n\n- O teste da manobra quebrar com o Mangual é igual ao da arma. Fazer isso com as demais armas tem uma penalidade de -2",
+                "max": "",
+                "id": "-P6Men8vrBiEKxB-Lp2L"
+            },
+            {
+                "name": "fortitude_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfC7oMwW-RlDDBBvK"
+            },
+            {
+                "name": "reflexos_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfCdZGA33x_Dbxko7"
+            },
+            {
+                "name": "misticismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfDVBW4jNwuc-h1C4"
+            },
+            {
+                "name": "percepcao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfHxTIS_hsTT4jyWn"
+            },
+            {
+                "name": "intimidacao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfMCvSzKCLsN0VHeR"
+            },
+            {
+                "name": "atletismo_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfONZH33Nt0Fg9xcJ"
+            },
+            {
+                "name": "acrobacia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfP6ZrdoUqcrHkW4X"
+            },
+            {
+                "name": "conhecimento_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfPewmk_06iDoczE-"
+            },
+            {
+                "name": "religiao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfQK3Ctu0K2MXzLH0"
+            },
+            {
+                "name": "sobrevivencia_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfQowcBC7lRuFxQ5t"
+            },
+            {
+                "name": "intuicao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfRmMa8I-t2xpmfKM"
+            },
+            {
+                "name": "enganacao_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6MfT5E0w0UC1m3uvQM"
+            },
+            {
+                "name": "vidatotal",
+                "current": "864",
+                "max": "",
+                "id": "-P6Mfc96p46pWkBSjd1w"
+            },
+            {
+                "name": "vida",
+                "current": "864",
+                "max": 864,
+                "id": "-P6MfcAkeUDgE0SYDlKp"
+            },
+            {
+                "name": "manatotal",
+                "current": "154",
+                "max": "",
+                "id": "-P6MfwaD3jOJ9VAvQr84"
+            },
+            {
+                "name": "mana",
+                "current": "154",
+                "max": 154,
+                "id": "-P6MfwbpHi9F6WP1zGlr"
+            },
+            {
+                "name": "defesaoutros",
+                "current": "28",
+                "max": "",
+                "id": "-P6Mg85DwdJHahdID1QR"
+            },
+            {
+                "name": "armadura1",
+                "current": "Couro dela mesma",
+                "max": "",
+                "id": "-P6MgFv3Cx87yaM6peiW"
+            },
+            {
+                "name": "armaduradefesa1",
+                "current": "24",
+                "max": "",
+                "id": "-P6MgGTZtev9u3XLTcSj"
+            },
+            {
+                "name": "armadura2",
+                "current": "Escudo",
+                "max": "",
+                "id": "-P6MgIv-d5iVoCLMQE9p"
+            },
+            {
+                "name": "armaduradefesa2",
+                "current": "0",
+                "max": "",
+                "id": "-P6MgM1ZBuerTLOUn0f2"
+            },
+            {
+                "name": "charnotes",
+                "current": "Quando você faz um acerto crítico, a vítima fica atordoada por uma rodada (apenas uma vez por cena; Fort CD [[10+ floor(@{charnivel} / 2) + @{for_mod} ]], a sua escolha, evita).\n\n",
+                "max": "",
+                "id": "-P6MgXt5QDJQfAzzrhaZ"
+            },
+            {
+                "name": "repeating_attacks_-P6MgXuwR9E-ZAx2m4pF_nomeataque",
+                "current": "Espada Bastarda Atroz Precisa Sanguinária Trovejante Ameaçadora Tumular de Adamante",
+                "max": "",
+                "id": "-P6Mg_WSRDPoFRA4Q6C1"
+            },
+            {
+                "name": "repeating_attacks_-P6MgZeZictdSkqSSNRn_nomeataque",
+                "current": "Espada Longa Pungente Maciça Anticriatura de Adamante (Humanoide, Constructo, Monstro e Morto-vivo)",
+                "max": "",
+                "id": "-P6MgebSZsbIGGcqwIL1"
+            },
+            {
+                "name": "repeating_attacks_-P6MgeleQtiREc6xDRSW_nomeataque",
+                "current": "Mangual Magnífico Elástico Equilibrado (Quebrar) Cravejado de Gemas Destruidor Cristalino e Reflexivo de Mitral",
+                "max": "",
+                "id": "-P6Mgi47coJnsi2J98S7"
+            },
+            {
+                "name": "repeating_attacks_-P6MgiEIZCzyHIRa1HYO_nomeataque",
+                "current": "Martelo de Guerra Pungente Maciço Magnífico Drenante Lancinante de Matéria Vermelha",
+                "max": "",
+                "id": "-P6Mgkyh_PhI6WrdEwgj"
+            },
+            {
+                "name": "repeating_attacks_-P6Mgl78P7D0emUjtFOR_nomeataque",
+                "current": "Tridente Pungente Atroz Formidável Venenoso de Arremesso Conjurador",
+                "max": "",
+                "id": "-P6MgmyqVEKlq3bfOhVB"
+            },
+            {
+                "name": "repeating_attacks_-P6MgeleQtiREc6xDRSW_bonusataque",
+                "current": "4",
+                "max": "",
+                "id": "-P6MgodB4ZJBixQOA9s6"
+            },
+            {
+                "name": "repeating_attacks_-P6MgeleQtiREc6xDRSW_danoextraataque",
+                "current": "4+5",
+                "max": "",
+                "id": "-P6MgpAwj5AuzpkESKEo"
+            },
+            {
+                "name": "repeating_attacks_-P6MeTruvK3GnUqWRMca_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P6Mh0zL6_M-SnuNlfml"
+            },
+            {
+                "name": "repeating_attacks_-P6MgXuwR9E-ZAx2m4pF_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P6Mh1kx33gZffnjSl9y"
+            },
+            {
+                "name": "repeating_attacks_-P6MgZeZictdSkqSSNRn_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P6Mh2iJxtm44eD4oV4A"
+            },
+            {
+                "name": "repeating_attacks_-P6MgeleQtiREc6xDRSW_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P6Mh4IqRHEHAo40KIau"
+            },
+            {
+                "name": "repeating_attacks_-P6MgiEIZCzyHIRa1HYO_modatributodano",
+                "current": "0",
+                "max": "",
+                "id": "-P6Mh5MCirciVRnC0OMn"
+            },
+            {
+                "name": "repeating_attacks_-P6Mgl78P7D0emUjtFOR_modatributodano",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P6Mh6C_lBuNpaDpat12"
+            },
+            {
+                "name": "repeating_attacks_-P6MeTruvK3GnUqWRMca_danoataque",
+                "current": "d8",
+                "max": "",
+                "id": "-P6MhCfsiIasX3jhN55G"
+            },
+            {
+                "name": "repeating_attacks_-P6MeTruvK3GnUqWRMca_danocriticoataque",
+                "current": "d8 + d8 + d8 + d8",
+                "max": "",
+                "id": "-P6MhCi4wrKz9N16sPsg"
+            },
+            {
+                "name": "repeating_attacks_-P6MeTruvK3GnUqWRMca_margemcriticoataque",
+                "current": "16",
+                "max": "",
+                "id": "-P6MhDKxW7DA4B2zgfm4"
+            },
+            {
+                "name": "repeating_attacks_-P6MgXuwR9E-ZAx2m4pF_danoataque",
+                "current": "3d6",
+                "max": "",
+                "id": "-P6MhIlphcbDPJVlAz7E"
+            },
+            {
+                "name": "repeating_attacks_-P6MgXuwR9E-ZAx2m4pF_danocriticoataque",
+                "current": "3d6 + 3d6 + 3d6",
+                "max": "",
+                "id": "-P6MhIo3_kYy0zpvTuu3"
+            },
+            {
+                "name": "repeating_attacks_-P6MgXuwR9E-ZAx2m4pF_margemcriticoataque",
+                "current": "16",
+                "max": "",
+                "id": "-P6MhJZxRTOL-KVZIcC2"
+            },
+            {
+                "name": "repeating_attacks_-P6MgZeZictdSkqSSNRn_danoataque",
+                "current": "d12",
+                "max": "",
+                "id": "-P6MhMFSFPePXk1wiqGx"
+            },
+            {
+                "name": "repeating_attacks_-P6MgZeZictdSkqSSNRn_danocriticoataque",
+                "current": "d12 + d12 + d12 + d12",
+                "max": "",
+                "id": "-P6MhMHTByH7saa-2SZR"
+            },
+            {
+                "name": "repeating_attacks_-P6MgZeZictdSkqSSNRn_margemcriticoataque",
+                "current": "17",
+                "max": "",
+                "id": "-P6MhOCX5X__B2x7RO0X"
+            },
+            {
+                "name": "repeating_attacks_-P6MgeleQtiREc6xDRSW_danoataque",
+                "current": "d10",
+                "max": "",
+                "id": "-P6MhP-3kAW-RiyJVfqv"
+            },
+            {
+                "name": "repeating_attacks_-P6MgeleQtiREc6xDRSW_danocriticoataque",
+                "current": "d10 + d10 + d10",
+                "max": "",
+                "id": "-P6MhP1FVCWodnwysnBK"
+            },
+            {
+                "name": "repeating_attacks_-P6MgiEIZCzyHIRa1HYO_danoataque",
+                "current": "d10 + [força] @{for_mod}",
+                "max": "",
+                "id": "-P6MhThbBTr_iT7x1kZ9"
+            },
+            {
+                "name": "repeating_attacks_-P6MgiEIZCzyHIRa1HYO_danocriticoataque",
+                "current": "d10 + [força] @{for_mod} + d10 + [força] @{for_mod} + d10 + [força] @{for_mod} + d10 + [força] @{for_mod}",
+                "max": "",
+                "id": "-P6MhTjeam8kUEuWkJej"
+            },
+            {
+                "name": "repeating_attacks_-P6MgiEIZCzyHIRa1HYO_multiplicadorcriticoataque",
+                "current": "4",
+                "max": "",
+                "id": "-P6MhUD_b51QixjA6PXk"
+            },
+            {
+                "name": "repeating_attacks_-P6Mgl78P7D0emUjtFOR_danoataque",
+                "current": "d10",
+                "max": "",
+                "id": "-P6MhXlqvoPc5460Pg25"
+            },
+            {
+                "name": "repeating_attacks_-P6Mgl78P7D0emUjtFOR_danocriticoataque",
+                "current": "d10 + d10 + d10",
+                "max": "",
+                "id": "-P6MhXnyWhZIxT74iURQ"
+            },
+            {
+                "name": "repeating_attacks_-P6Mgl78P7D0emUjtFOR_danoextraataque",
+                "current": "4",
+                "max": "",
+                "id": "-P6Mh_PCwMm9wSn-tQ-f"
+            },
+            {
+                "name": "repeating_attacks_-P6MeTruvK3GnUqWRMca_danoextraataque",
+                "current": "4+5",
+                "max": "",
+                "id": "-P6MhaJ_uEnvLZAfw2Ms"
+            },
+            {
+                "name": "repeating_attacks_-P6MeTruvK3GnUqWRMca_multiplicadorcriticoataque",
+                "current": "4",
+                "max": "",
+                "id": "-P6MhlATnOG2Fe-gXQRb"
+            },
+            {
+                "name": "repeating_attacks_-P6MgXuwR9E-ZAx2m4pF_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P6MhmIiy5uFmCvVU6Xw"
+            },
+            {
+                "name": "repeating_attacks_-P6MgZeZictdSkqSSNRn_multiplicadorcriticoataque",
+                "current": "4",
+                "max": "",
+                "id": "-P6MhntpkTBCrF09bcro"
+            },
+            {
+                "name": "repeating_attacks_-P6MgeleQtiREc6xDRSW_margemcriticoataque",
+                "current": "18",
+                "max": "",
+                "id": "-P6MhoSqoJ5DrN2P8Tp2"
+            },
+            {
+                "name": "repeating_attacks_-P6MgeleQtiREc6xDRSW_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P6MhpfHeavrbHYf2AuS"
+            },
+            {
+                "name": "repeating_attacks_-P6MgiEIZCzyHIRa1HYO_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-P6MhqDM0giQ_-8e7azJ"
+            },
+            {
+                "name": "repeating_attacks_-P6Mgl78P7D0emUjtFOR_margemcriticoataque",
+                "current": "19",
+                "max": "",
+                "id": "-P6Mhs952sjCtzrHViwk"
+            },
+            {
+                "name": "repeating_attacks_-P6Mgl78P7D0emUjtFOR_multiplicadorcriticoataque",
+                "current": "3",
+                "max": "",
+                "id": "-P6Mhsa9kP7rI-rSbqts"
+            },
+            {
+                "name": "repeating_attacks_-P6MeTruvK3GnUqWRMca_ataquedescricao",
+                "current": " ignora 20 pontos de redução de dano, converte todo o dano causado para essência; Causa [[1d6]] de dano de Fogo e [[1d6]] de dano de gelo.",
+                "max": "",
+                "id": "-P6MjumiMFgoxJljyyOA"
+            },
+            {
+                "name": "repeating_attacks_-P6MgXuwR9E-ZAx2m4pF_ataquedescricao",
+                "current": "Uma criatura viva atingida fica sangrando. Dano de sangramento causado pela arma é cumulativo — uma criatura atingida duas vezes perde 2d6 PV por sangramento por rodada. Quando você faz um acerto crítico, a vítima fica atordoada por uma rodada (apenas uma vez por cena; Fort CD [[10+ floor(@{charnivel} / 2) + @{for_mod} ]], a sua escolha, evita). Causa [[1d8]] de dano de trevas.",
+                "max": "",
+                "id": "-P6MkTc-ealQKm2ePUca"
+            },
+            {
+                "name": "repeating_attacks_-P6MgXuwR9E-ZAx2m4pF_bonusataque",
+                "current": "0",
+                "max": "",
+                "id": "-P6MmD61UQNNaTWmTZ9a"
+            },
+            {
+                "name": "repeating_attacks_-P6MgXuwR9E-ZAx2m4pF_danoextraataque",
+                "current": "2+5",
+                "max": "",
+                "id": "-P6MmDaKDgX4mat1QtNw"
+            },
+            {
+                "name": "repeating_attacks_-P6MgZeZictdSkqSSNRn_danoextraataque",
+                "current": "5",
+                "max": "",
+                "id": "-P6MmRmeTBPjUZnWFEn_"
+            },
+            {
+                "name": "repeating_attacks_-P6MgZeZictdSkqSSNRn_bonusataque",
+                "current": "2",
+                "max": "",
+                "id": "-P6MmhRorp4MHBJmUKgu"
+            },
+            {
+                "name": "repeating_attacks_-P6MgZeZictdSkqSSNRn_ataquedescricao",
+                "current": "2PM: + [[4d8]] de dano contra criaturas dos tipos listados.",
+                "max": "",
+                "id": "-P6Mn8EogSj4dsnO7F5o"
+            },
+            {
+                "name": "repeating_attacks_-P6MgeleQtiREc6xDRSW_ataquedescricao",
+                "current": "Alcance +1.5m. + [[2]] em ataque contra objetos e constructos e em manobra Quebrar, + [[2d8]]  de dano contra objetos e constructos.  Causa +[[1d6]] de dano de luz. Uma vez por rodada, quando ataca, você pode gastar 1 PM. Se fizer isso e acertar o ataque, a criatura atingida fica ofuscada por 1 rodada.  A arma tem uma superfície brilhante. Uma vez por rodada, quando é alvo de uma magia, você pode gastar uma quantidade de PM igual ao círculo da magia para refleti-la de volta ao conjurador. As características da magia (efeitos, CD...) se mantêm, mas você toma qualquer decisão exigida por ela.",
+                "max": "",
+                "id": "-P6MuePH8IwPGkOkYaN8"
+            },
+            {
+                "name": "enganacaooutros",
+                "current": "2",
+                "max": "",
+                "id": "-P6Mx4ue_fz1AkUJzxQK"
+            },
+            {
+                "name": "repeating_attacks_-P6MgiEIZCzyHIRa1HYO_danoextraataque",
+                "current": "4+5+[Matéria Vermelha] d6",
+                "max": "",
+                "id": "-P6MxnEILUSebAl2uNRD"
+            },
+            {
+                "name": "repeating_attacks_-P6MgiEIZCzyHIRa1HYO_ataquedescricao",
+                "current": "Quando você faz um acerto crítico em uma criatura viva, a criatura fica fraca e você ganha [[2d10]] pontos de vida temporários. Uma arma drenante emite um brilho púrpura. Lamashtu Perde 1 PV",
+                "max": "",
+                "id": "-P6My3mxnzJu_NjMN7QM"
+            },
+            {
+                "name": "repeating_attacks_-P6MgiEIZCzyHIRa1HYO_bonusataque",
+                "current": "4",
+                "max": "",
+                "id": "-P6My6indOMkXP7Qk4-b"
+            },
+            {
+                "name": "repeating_attacks_-P6Mgl78P7D0emUjtFOR_bonusataque",
+                "current": "4",
+                "max": "",
+                "id": "-P6MyxDASvFwxZCGu9Xk"
+            },
+            {
+                "name": "pontaria_treinada",
+                "current": "1",
+                "max": "",
+                "id": "-P6Mz-QbddVxYKaPfAR_"
+            },
+            {
+                "name": "pontariaatributo2",
+                "current": "@{for_mod}",
+                "max": "",
+                "id": "-P6Mz-yjxqM3FX9mMOCa"
+            },
+            {
+                "name": "repeating_attacks_-P6Mgl78P7D0emUjtFOR_ataquepericia",
+                "current": "@{pontariatotal}",
+                "max": "",
+                "id": "-P6Mz0erIwJ6zU_ixDwz"
+            },
+            {
+                "name": "repeating_abilities_-P6MzQF5kZGJjyNiIu7m_nameability",
+                "current": "Item Conjurador",
+                "max": "",
+                "id": "-P6MzSGw5baa62vucI-w"
+            },
+            {
+                "name": "repeating_abilities_-P6MzQF5kZGJjyNiIu7m_abilitydescription",
+                "current": "Um conjurador pode lançar na arma uma magia que tenha como alvo uma criatura ou que afete uma área. A magia não gera efeito na hora; em vez disso, fica guardada no item. Quando acerta um ataque com a arma, você pode descarregar a magia guardada como uma ação livre e sem pagar seu custo. Ela tem como alvo (ou como centro de sua área) a criatura ou ponto atingido pelo ataque. Uma vez que a magia seja descarregada, outra pode ser armazenada.",
+                "max": "",
+                "id": "-P6MzTV3cmZrZyj8KpUn"
+            },
+            {
+                "name": "repeating_attacks_-P6Mgl78P7D0emUjtFOR_ataquedescricao",
+                "current": "Pode ser arremessado em alcance médio. Pode voltar pra mão como ação livre, caso o item esteja livre.  Uma vez por rodada, quando ataca, você pode gastar 2 PM. Se fizer isso e acertar o ataque, a vítima fica envenenada, perdendo 1d12 pontos de vida por rodada durante 3 rodadas. Uma arma venenosa verte um líquido verde e viscoso.",
+                "max": "",
+                "id": "-P6MzqtcVEG1ndJFjTfs"
+            },
+            {
+                "name": "repeating_attacks_-P6N-eFpUvwxgQ9Q8ERq_nomeataque",
+                "current": "Ignora RD",
+                "max": "",
+                "id": "-P6N-gVaRqVcuBey2DRR"
+            },
+            {
+                "name": "_reporder_repeating_attacks",
+                "current": "-P6N-eFpUvwxgQ9Q8ERq,-P6MeTruvK3GnUqWRMca,-P6MgXuwR9E-ZAx2m4pF,-P6MgZeZictdSkqSSNRn,-P6MgeleQtiREc6xDRSW,-P6MgiEIZCzyHIRa1HYO,-P6Mgl78P7D0emUjtFOR",
+                "max": "",
+                "id": "-P6N-hBfIIy7J9RVYK3U"
+            },
+            {
+                "name": "repeating_attacks_-P6N0JL1iFK4c4dZmAmJ_nomeataque",
+                "current": "Ataque Mágico (Livre)",
+                "max": "",
+                "id": "-P6N0K3j4LXDyRd-EVS4"
+            },
+            {
+                "name": "repeating_attacks_-P6N0JL1iFK4c4dZmAmJ_ataquedescricao",
+                "current": "Uma vez por rodada, quando usa a ação agredir, Lamashtu lança uma magia com tempo de execução de ação padrão ou menor além de todos os seus ataques.",
+                "max": "",
+                "id": "-P6N0M-Oqjz0kRftgLUH"
+            },
+            {
+                "name": "repeating_powers_-P6N0tlqRFNQP6cgETbp_namepower",
+                "current": "Furacão de Lâminas",
+                "max": "",
+                "id": "-P6N0vvyScqL0-e8wvE3"
+            },
+            {
+                "name": "repeating_powers_-P6N0tlqRFNQP6cgETbp_powerdescription",
+                "current": "Quando erra um ataque corpo a corpo, Lamashtu pode repetir esse ataque contra outra criatura ao seu alcance.\n\nEssa Criatura deve realizar um teste de reflexos contra [[d20 + @{enganacaototal} ]] ou estará desprevenida contra esse ataque",
+                "max": "",
+                "id": "-P6N1CrUvLy7WY4ZEs-K"
+            },
+            {
+                "name": "repeating_powers_-P6N2NJFj02Il5x-azVL_namepower",
+                "current": "Investida Implacável",
+                "max": "",
+                "id": "-P6N2Pxurw54uXxVTDqj"
+            },
+            {
+                "name": "repeating_powers_-P6N2NJFj02Il5x-azVL_powerdescription",
+                "current": "Quando faz uma investida, Lamashtu causa +[[1d10]] pontos de dano de fogo e pode continuar se movimentando depois do ataque.",
+                "max": "",
+                "id": "-P6N2Yu3dFrMxaU0ClCS"
+            },
+            {
+                "name": "repeating_powers_-P6N2ZAN-ngo6E4Az5sH_namepower",
+                "current": "Atropelar Aprimorado",
+                "max": "",
+                "id": "-P6N2apIfey6QhqKZ3nL"
+            },
+            {
+                "name": "repeating_powers_-P6N2ZAN-ngo6E4Az5sH_powerdescription",
+                "current": "A penalidade do teste de atropelar é apenas -2, e o alvo não pode escolher desviar",
+                "max": "",
+                "id": "-P6N2iH-DYWhH969b53Q"
+            },
+            {
+                "name": "repeating_attacks_-P6N0JL1iFK4c4dZmAmJ_margemcriticoataque",
+                "current": "21",
+                "max": "",
+                "id": "-P6N31qWrLZ2qhIn2fdZ"
+            },
+            {
+                "name": "repeating_spells1_-P6N3lTA--Wv4r9ou16J_namespell",
+                "current": "Perdição",
+                "max": "",
+                "id": "-P6N3n1K4ZY9M6Icze-S"
+            },
+            {
+                "name": "repeating_spells2_-P6N3nLKskon3tU1-euo_namespell",
+                "current": "Bola de Fogo",
+                "max": "",
+                "id": "-P6N3ol8F-Bg-60bhUQa"
+            },
+            {
+                "name": "repeating_spells3_-P6N3ouWr5oXnhL67FTy_namespell",
+                "current": "Ferver Sangue",
+                "max": "",
+                "id": "-P6N3rEoLUFn5Tn4_0h-"
+            },
+            {
+                "name": "repeating_spells4_-P6N3rvtCJzvXuEPUYnJ_namespell",
+                "current": "Assassinato Fantasmagórico",
+                "max": "",
+                "id": "-P6N3u_v67mbKuA9Wrtt"
+            },
+            {
+                "name": "repeating_spells5_-P6N40YKfQIog2HXQPnH_namespell",
+                "current": "Toque da Morte",
+                "max": "",
+                "id": "-P6N419SBLmpDUzNjNEg"
+            },
+            {
+                "name": "repeating_spells3_-P6N47hJ3hWuWDqUKHsE_namespell",
+                "current": "Teletransporte",
+                "max": "",
+                "id": "-P6N49hPHOxbrOcla5ce"
+            },
+            {
+                "name": "repeating_spells1_-P6N49qh3L-kZe0otenG_namespell",
+                "current": "Arma Mágica",
+                "max": "",
+                "id": "-P6N4CPe_FoZ9pESzc0H"
+            },
+            {
+                "name": "repeating_spells2_-P6N4CsJwlPatk9FHEf2_namespell",
+                "current": "Crânio Voador de Vladslav",
+                "max": "",
+                "id": "-P6N4KIPBjzMTKoPvnun"
+            },
+            {
+                "name": "repeating_spells2_-P6N4MXldxLVjT5cEQbv_namespell",
+                "current": "Relâmpago",
+                "max": "",
+                "id": "-P6N4OoxKFH5OryN9ur2"
+            },
+            {
+                "name": "repeating_spells1_-P6N4ezH0AqbcZuun3c7_namespell",
+                "current": "Primor Atlético",
+                "max": "",
+                "id": "-P6N4gxmkcZnaMQt8gw4"
+            },
+            {
+                "name": "repeating_spells1_-P6N4hIIismTgqNixAsg_namespell",
+                "current": "Queda Suave",
+                "max": "",
+                "id": "-P6N4ilYqOFO2-cqlsJB"
+            },
+            {
+                "name": "repeating_spells1_-P6N4n7xPGYFgFzncEyl_namespell",
+                "current": "Teia",
+                "max": "",
+                "id": "-P6N4o5vdgxpaqyzK0_t"
+            },
+            {
+                "name": "repeating_spells2_-P6N4qTh0LHpqsFvEhUB_namespell",
+                "current": "Sopro das Uivantes",
+                "max": "",
+                "id": "-P6N4tC1_U6HawzWV-PU"
+            },
+            {
+                "name": "repeating_spells3_-P6N500X-O3HJCLGUr0P_namespell",
+                "current": "Selo de Mana",
+                "max": "",
+                "id": "-P6N52sxLOqWUixSkKa5"
+            },
+            {
+                "name": "repeating_spells4_-P6N55zPrm2RnEm1H614_namespell",
+                "current": "Libertação",
+                "max": "",
+                "id": "-P6N5A_g2ZtGlcnHE3Bv"
+            }
+        ],
+        "abilities": [
+            {
+                "name": "Evasão-Aprimorada",
+                "description": "",
+                "istokenaction": true,
+                "action": "",
+                "order": -1
+            },
+            {
+                "name": "Ataques-Ignoram-RD",
+                "description": "",
+                "istokenaction": true,
+                "action": "",
+                "order": -1
+            },
+            {
+                "name": "RD-30",
+                "description": "",
+                "istokenaction": true,
+                "action": "",
+                "order": -1
+            },
+            {
+                "name": "Furacão-de-Lâminas",
+                "description": "",
+                "istokenaction": true,
+                "action": "",
+                "order": -1
+            }
+        ]
+    }
+}
